@@ -547,8 +547,8 @@ struct CompanyFinancesWindow : Window {
 		/* Was 'cancel' pressed or nothing entered? */
 		if (!str.has_value() || str->empty()) return;
 
-		auto llvalue = ParseInteger<uint64_t>(*str);
-		if (!llvalue.has_value()) return;
+		auto llvalue = ParseInteger<int64_t>(*str);
+		if (!llvalue.has_value() || *llvalue < 0) return;
 
 		if (this->query_widget == WID_CF_INCREASE_LOAN) {
 			const Company *c = Company::Get((CompanyID)this->window_number);
@@ -2522,7 +2522,7 @@ struct CompanyWindow : Window
 			case WID_C_GIVE_MONEY: {
 				auto value = ParseInteger<uint64_t>(*str, 10, true);
 				if (!value.has_value()) return;
-				Money money = *value / GetCurrency().rate;
+				Money money = ClampTo<int64_t>(*value / GetCurrency().rate);
 				Command<Commands::GiveMoney>::Post(STR_ERROR_CAN_T_GIVE_MONEY, CommandCallback::GiveMoney, money, (CompanyID)this->window_number);
 				break;
 			}

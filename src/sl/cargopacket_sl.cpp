@@ -228,7 +228,7 @@ void Load_CPDP()
 	for (uint i = 0; i < count; i++) {
 		uint64_t k = SlReadUint64();
 		uint64_t v = SlReadUint64();
-		_cargo_packet_deferred_payments[k] = v;
+		_cargo_packet_deferred_payments[k] = static_cast<int64_t>(v);
 		if (k >> 32 != last_cargo_packet_id) {
 			last_cargo_packet_id = k >> 32;
 			CargoPacket::Get(last_cargo_packet_id)->flags |= CargoPacket::CPF_HAS_DEFERRED_PAYMENT;
