@@ -213,7 +213,7 @@ void Save_CPDP()
 
 	for (auto &it : _cargo_packet_deferred_payments) {
 		SlWriteUint64(it.first);
-		SlWriteUint64(it.second);
+		SlWriteUint64(it.second.base());
 	}
 }
 

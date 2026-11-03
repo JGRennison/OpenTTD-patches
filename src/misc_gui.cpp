@@ -569,7 +569,7 @@ void ShowCostOrIncomeAnimation(int x, int y, int z, Money cost)
 		cost = -cost;
 		msg = STR_INCOME_FLOAT_INCOME;
 	}
-	AddTextEffect(msg, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, cost);
+	AddTextEffect(msg, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, cost.base());
 }
 
 /**
@@ -587,14 +587,14 @@ void ShowFeederIncomeAnimation(int x, int y, int z, Money transfer, Money income
 	Point pt = RemapCoords(x, y, z);
 
 	if (income == 0) {
-		AddTextEffect(STR_FEEDER, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, transfer);
+		AddTextEffect(STR_FEEDER, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, transfer.base());
 	} else {
 		StringID msg = STR_FEEDER_COST;
 		if (income < 0) {
 			income = -income;
 			msg = STR_FEEDER_INCOME;
 		}
-		AddTextEffect(msg, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, transfer, income);
+		AddTextEffect(msg, pt.x, pt.y, DAY_TICKS, TextEffectMode::Rising, transfer.base(), income.base());
 	}
 }
 

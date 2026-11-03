@@ -422,7 +422,7 @@ struct CompanyFinancesWindow : Window {
 			case WID_CF_BALANCE_VALUE:
 			case WID_CF_LOAN_VALUE:
 			case WID_CF_OWN_VALUE: {
-				uint64_t max_value = GetParamMaxValue(this->max_money);
+				uint64_t max_value = GetParamMaxValue(this->max_money.base());
 				size.width = std::max(GetStringBoundingBox(GetString(STR_FINANCES_NEGATIVE_INCOME, max_value)).width, GetStringBoundingBox(GetString(STR_FINANCES_POSITIVE_INCOME, max_value)).width);
 				size.width += padding.width;
 				break;

@@ -1652,8 +1652,8 @@ void StateGameLoop()
 
 			RecordSyncEvent(NSRE_PRE_COMPANY_STATE);
 			for (Company *c : Company::Iterate()) {
-				DEBUG_UPDATESTATECHECKSUM("Company: {}, Money: {}", c->index, (int64_t)c->money);
-				UpdateStateChecksum(c->money);
+				DEBUG_UPDATESTATECHECKSUM("Company: {}, Money: {}", c->index, c->money);
+				UpdateStateChecksum(c->money.base());
 
 				for (uint i = 0; i < ROADTYPE_END; i++) {
 					DEBUG_UPDATESTATECHECKSUM("Company: {}, road[{}]: {}", c->index, i, c->infrastructure.road[i]);
