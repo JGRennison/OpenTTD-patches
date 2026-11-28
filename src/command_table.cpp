@@ -774,9 +774,16 @@ struct PayloadOpsBuilder {
 			}
 		}
 
+		CommandPayloadBase::DeleterFn deleter;
+		if constexpr (std::is_trivially_destructible_v<T>) {
+			deleter = &TrivialDeleter;
+		} else {
+			deleter = &Deleter<T>;
+		}
+
 		return {
 			&Cloner<T>,
-			&Deleter<T>,
+			deleter,
 			serialise,
 			sanitise_strings,
 			GetFormatDebugSummary<T, false>(),
@@ -795,7 +802,11 @@ struct PayloadOpsBuilder {
 		CommandPayloadBase::DeleterFn deleter;
 		if constexpr (!PayloadHasValueTupleCmdDataTag<T>) {
 			cloner = &Cloner<T>; // Need to use instantiated clone method
-			deleter = &Deleter<T>;
+			if constexpr (std::is_trivially_destructible_v<T>) {
+				deleter = &TrivialDeleter;
+			} else {
+				deleter = &Deleter<T>;
+			}
 		} else {
 			static_assert(IsPayloadBaseAtStart<T>());
 			static_assert(sizeof(typename T::TupleCmdDataType) == sizeof(T));
@@ -803,6 +814,7 @@ struct PayloadOpsBuilder {
 				cloner = &SimpleCloner;
 				deleter = &SimpleDeleter;
 			} else {
+				static_assert(std::is_trivially_destructible_v<T>);
 				cloner = &TrivialCloner;
 				deleter = &TrivialDeleter;
 			}
