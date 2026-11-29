@@ -234,16 +234,18 @@ static bool IsValidCompanyManagerFace(CompanyManagerFace cmf)
 }
 
 static CompanyMask _dirty_company_finances{}; ///< Bitmask of company finances that should be marked dirty.
+static CompanyMask _dirty_company_finances_loan{}; ///< Bitmask of company finance (loan information) that should be marked dirty.
 
 /**
  * Mark all finance windows owned by a company as needing a refresh.
  * The actual refresh is deferred until the end of the gameloop to reduce duplicated work.
  * @param company Company that changed, and needs its windows refreshed.
  */
-void InvalidateCompanyWindows(const Company *company)
+void InvalidateCompanyWindows(const Company *company, bool loan_changed)
 {
 	CompanyID cid = company->index;
 	_dirty_company_finances.Set(cid);
+	if (loan_changed) _dirty_company_finances_loan.Set(cid);
 }
 
 /**
@@ -257,13 +259,18 @@ void ProcessInvalidatedCompanyWindows()
 		if (w != nullptr) {
 			w->SetWidgetDirty(WID_CF_EXPS_PRICE3);
 			w->SetWidgetDirty(WID_CF_OWN_VALUE);
-			w->SetWidgetDirty(WID_CF_LOAN_VALUE);
 			w->SetWidgetDirty(WID_CF_BALANCE_VALUE);
-			w->SetWidgetDirty(WID_CF_MAXLOAN_VALUE);
+			if (_dirty_company_finances_loan.Test(cid)) {
+				w->SetWidgetDirty(WID_CF_LOAN_VALUE);
+				w->SetWidgetDirty(WID_CF_MAXLOAN_VALUE);
+				w->SetWidgetDirty(WID_CF_INCREASE_LOAN);
+				w->SetWidgetDirty(WID_CF_REPAY_LOAN);
+			}
 		}
 		SetWindowWidgetDirty(WindowClass::Company, cid, WID_C_DESC_COMPANY_VALUE);
 	}
 	_dirty_company_finances = {};
+	_dirty_company_finances_loan = {};
 }
 
 /**
