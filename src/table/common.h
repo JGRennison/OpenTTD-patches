@@ -10,7 +10,7 @@
 #ifndef TABLE_COMMON_H
 #define TABLE_COMMON_H
 
-#if defined(__GNUC__) && !defined(_MSC_VER)
+#if defined(__GNUC__) && !defined(_MSC_VER) && !defined(_GLIBCXX_DEBUG) && !defined(_GLIBCXX_DEBUG_PEDANTIC)
 #define CONSTINIT_TABLE constinit
 #else
 #define CONSTINIT_TABLE
