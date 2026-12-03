@@ -223,7 +223,7 @@ private:
 class FVideoDriver_Win32D3D11 : public DriverFactoryBase {
 public:
 	/** Constructor for the D3D11 video driver factory. */
-	FVideoDriver_Win32D3D11() : DriverFactoryBase(Driver::Type::Video, 10, "win32-d3d11", "Win32 D3D11 Video Driver")
+	FVideoDriver_Win32D3D11() : DriverFactoryBase(Driver::Type::Video, 7, "win32-d3d11", "Win32 D3D11 Video Driver") // Temporarily reduce priority from 10 to 7
 	{
 	}
 
