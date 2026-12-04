@@ -7162,7 +7162,7 @@ void Train::OnPeriodic()
 			DirtyVehicleListWindowForVehicle(this);
 		}
 	}
-	if (IsEngine() || IsMultiheaded()) {
+	if (this->IsEngine() || this->IsMultiheaded()) {
 		CheckVehicleBreakdown(this);
 	}
 }

@@ -3447,7 +3447,7 @@ struct VehicleDetailsWindow : Window {
 				tr.top += GetCharacterHeight(FontSize::Normal);
 
 				/* Draw breakdown & reliability */
-				if (v->type == VehicleType::Train) {
+				if (v->type == VehicleType::Train && _settings_game.vehicle.improved_breakdowns) {
 					/* we want to draw the average reliability and total number of breakdowns */
 					uint32_t total_reliability = 0;
 					uint32_t total_max_reliability = 0;

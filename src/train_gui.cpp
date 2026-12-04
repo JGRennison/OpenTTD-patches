@@ -387,7 +387,7 @@ int GetTrainDetailsWndVScroll(VehicleID veh_id, TrainDetailsWindowTabs det_tab)
 			uint length = GetLengthOfArticulatedVehicle(v);
 			if (length > (uint)ScaleSpriteTrad(TRAIN_DETAILS_MAX_INDENT)) num++;
 		}
-		if (det_tab == TDW_TAB_INFO) num += 2 * Train::Get(veh_id)->tcache.cached_num_engines;
+		if (det_tab == TDW_TAB_INFO && _settings_game.vehicle.improved_breakdowns) num += 2 * Train::Get(veh_id)->tcache.cached_num_engines;
 	}
 
 	return num;
@@ -471,7 +471,7 @@ void DrawTrainDetails(const Train *v, const Rect &r, int vscroll_pos, uint16_t v
 						default: NOT_REACHED();
 					}
 				}
-				if (det_tab != TDW_TAB_INFO || line_number >= (Train::From(v)->IsWagon() ? 0 : 2)) {
+				if (det_tab != TDW_TAB_INFO || line_number >= (Train::From(v)->IsWagon() || !_settings_game.vehicle.improved_breakdowns ? 0 : 2)) {
 					line_number = 0;
 					i++;
 				} else {

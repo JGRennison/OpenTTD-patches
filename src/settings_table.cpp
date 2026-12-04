@@ -1203,6 +1203,8 @@ static void MaxVehiclesChanged(int32_t new_value)
 
 static void ImprovedBreakdownsSettingChanged(int32_t new_value)
 {
+	InvalidateWindowClassesData(WindowClass::VehicleDetails);
+
 	if (!_settings_game.vehicle.improved_breakdowns) return;
 
 	for (Vehicle *v : Vehicle::IterateFrontOnly()) {
