@@ -3716,12 +3716,32 @@ VehicleOrderID ProcessConditionalOrder(const Order *order, const Vehicle *v, Pro
 	OrderConditionComparator occ = order->GetConditionComparator();
 	uint16_t value = order->GetConditionValue();
 
+	auto get_reliability_field = [&]<typename F>(F get_field) -> uint {
+		uint field = get_field(v);
+		if (v->type != VehicleType::Train || !_settings_game.vehicle.improved_breakdowns || Train::From(v)->tcache.cached_num_engines <= 1) {
+			/* Simple case, not a train, not using improved breakdowns, or only one engine. */
+			return field;
+		}
+		for (const Vehicle *u = v->Next(); u != nullptr; u = u->Next()) {
+			if (Train::From(u)->IsEngine() || Train::From(u)->IsMultiheaded()) {
+				field += get_field(u);
+			}
+		}
+		return field / Train::From(v)->tcache.cached_num_engines;
+	};
+	auto get_reliability = [&]() -> uint {
+		return get_reliability_field([](const Vehicle *u) { return u->reliability; });
+	};
+	auto get_max_reliability = [&]() -> uint {
+		return get_reliability_field([](const Vehicle *u) { return u->GetEngine()->reliability; });
+	};
+
 	// OrderConditionCompare ignores the last parameter for occ == OrderConditionComparator::IsTrue or occ == OrderConditionComparator::IsFalse.
 	switch (order->GetConditionVariable()) {
 		case OrderConditionVariable::LoadPercentage:      skip_order = OrderConditionCompare(occ, CalcPercentVehicleFilled(v, nullptr), value); break;
 		case OrderConditionVariable::CargoLoadPercentage: skip_order = OrderConditionCompare(occ, CalcPercentVehicleFilledOfCargo(v, (CargoType)value), order->GetXData()); break;
-		case OrderConditionVariable::Reliability:         skip_order = OrderConditionCompare(occ, ToPercent16(v->reliability),       value); break;
-		case OrderConditionVariable::MaxReliability:      skip_order = OrderConditionCompare(occ, ToPercent16(v->GetEngine()->reliability),   value); break;
+		case OrderConditionVariable::Reliability:         skip_order = OrderConditionCompare(occ, ToPercent16(get_reliability()), value); break;
+		case OrderConditionVariable::MaxReliability:      skip_order = OrderConditionCompare(occ, ToPercent16(get_max_reliability()), value); break;
 		case OrderConditionVariable::MaxSpeed:            skip_order = OrderConditionCompare(occ, v->GetDisplayMaxSpeed() * 10 / 16, value); break;
 		case OrderConditionVariable::Age:                 skip_order = OrderConditionCompare(occ, DateDeltaToYearDelta(v->age).base(), value); break;
 		case OrderConditionVariable::RequiresService:     skip_order = OrderConditionCompare(occ, v->NeedsServicing(),               value); break;
