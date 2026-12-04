@@ -262,8 +262,22 @@ bool Vehicle::NeedsServicing() const
 	bool service_not_due;
 	/* Service intervals can be measured in different units, which we handle individually. */
 	if (this->ServiceIntervalIsPercent()) {
-		/* Service interval is in percents. */
-		service_not_due = (this->reliability >= this->GetEngine()->reliability * (100 - this->GetServiceInterval()) / 100);
+		/* Service interval is in percents, check all engines when using improved breakdowns. */
+		const auto interval = this->GetServiceInterval();
+		bool is_due = (this->reliability < this->GetEngine()->reliability * (100 - interval) / 100);
+
+		if (!is_due && this->type == VehicleType::Train && _settings_game.vehicle.improved_breakdowns && Train::From(this)->tcache.cached_num_engines > 1) {
+			for (const Vehicle *u = this->Next(); u != nullptr; u = u->Next()) {
+				if (Train::From(u)->IsEngine() || Train::From(u)->IsMultiheaded()) {
+					if (u->reliability < u->GetEngine()->reliability * (100 - interval) / 100) {
+						is_due = true;
+						break;
+					}
+				}
+			}
+		}
+
+		service_not_due = !is_due;
 	} else if (EconTime::UsingWallclockUnits()) {
 		/* Service interval is in minutes. */
 		service_not_due = (this->date_of_last_service + (this->GetServiceInterval() * EconTime::DAYS_IN_ECONOMY_WALLCLOCK_MONTH) >= EconTime::CurDate());
