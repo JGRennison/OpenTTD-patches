@@ -3359,6 +3359,13 @@ void InputLoop()
 
 	CheckSoftLimit();
 
+	/* Process scheduled invalidations before input.
+	 * This is to avoid any stale/dangling state which would be refreshed/removed by invalidation handlers from being read
+	 * when handling input events. */
+	for (Window *w : Window::Iterate()) {
+		w->ProcessScheduledInvalidations();
+	}
+
 	Window::DeleteClosedWindows();
 
 	/* HandleMouseEvents was already called for this tick */
