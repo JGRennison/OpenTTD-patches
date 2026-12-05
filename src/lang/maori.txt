@@ -4720,9 +4720,9 @@ STR_ORDER_DROP_FULL_LOAD_ANY                                    :Uta katoa i tē
 STR_ORDER_DROP_NO_LOADING                                       :Kaua e uta
 STR_ORDER_TOOLTIP_FULL_LOAD                                     :{BLACK}Panoni i te whanonga utauta o te mahi e miramiratia nei
 
-STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}Tuku katoatia te utanga
+STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}Mea kia tuku katoa i te utanga
 STR_ORDER_DROP_UNLOAD_IF_ACCEPTED                               :Tuku i te utanga mēnā ka whiwhi
-STR_ORDER_DROP_UNLOAD                                           :Tuku katoatia te utanga
+STR_ORDER_DROP_UNLOAD                                           :Tuku katoa i te utanga mēnā kāore hoki e whiwhi
 STR_ORDER_DROP_TRANSFER                                         :Whakawhiti atu i te utanga
 STR_ORDER_DROP_NO_UNLOADING                                     :Kaua e tuku
 STR_ORDER_TOOLTIP_UNLOAD                                        :{BLACK}Panoni i te whanonga tukutuku o te mahi e miramiratia nei
@@ -4825,10 +4825,10 @@ STR_ORDER_IMPLICIT                                              :{SPACE}(Matahun
 STR_ORDER_FULL_LOAD                                             :{SPACE}(Uta katoatia)
 STR_ORDER_FULL_LOAD_ANY                                         :{SPACE}(Uta katoa i tētahi momo utanga)
 STR_ORDER_NO_LOAD                                               :{SPACE}(Kaua e uta)
-STR_ORDER_UNLOAD                                                :{SPACE}(Tukuna atu, uta mai)
-STR_ORDER_UNLOAD_FULL_LOAD                                      :{SPACE}(Tukuna atu, tatari kia kī katoa)
-STR_ORDER_UNLOAD_FULL_LOAD_ANY                                  :{SPACE}(Tukuna atu, tatari kia kī i tētahi momo utanga)
-STR_ORDER_UNLOAD_NO_LOAD                                        :{SPACE}(Tukuna atu kia hemahema)
+STR_ORDER_UNLOAD                                                :{SPACE}(Mea kia tuku atu, uta mai)
+STR_ORDER_UNLOAD_FULL_LOAD                                      :{SPACE}(Mea kia tuku atu, tatari kia kī katoa)
+STR_ORDER_UNLOAD_FULL_LOAD_ANY                                  :{SPACE}(Mea kia tuku atu, tatari kia kī i tētahi momo utanga)
+STR_ORDER_UNLOAD_NO_LOAD                                        :{SPACE}(Mea kia tuku atu kia hemahema)
 STR_ORDER_TRANSFER                                              :{SPACE}(Whakawhiti atu, uta mai)
 STR_ORDER_TRANSFER_FULL_LOAD                                    :{SPACE}(Whakawhiti atu, tatari kia kī katoa)
 STR_ORDER_TRANSFER_FULL_LOAD_ANY                                :{SPACE}(Whakawhiti atu, tatari kia kī i tētahi momo utanga)
@@ -4841,9 +4841,9 @@ STR_ORDER_NO_UNLOAD_NO_LOAD                                     :{SPACE}(Kaua e 
 STR_ORDER_AUTO_REFIT                                            :{SPACE}(Urutau ki te {STRING})
 STR_ORDER_FULL_LOAD_REFIT                                       :{SPACE}(Uta katoa, urutau ki te {STRING})
 STR_ORDER_FULL_LOAD_ANY_REFIT                                   :{SPACE}(Uta katoa i tētahi momo utanga, urutau ki te {STRING})
-STR_ORDER_UNLOAD_REFIT                                          :{SPACE}(Tukuna atu, uta mai, urutau ki te {STRING})
-STR_ORDER_UNLOAD_FULL_LOAD_REFIT                                :{SPACE}(Tukuna atu, tatari kia kī katoa, urutau ki te {STRING})
-STR_ORDER_UNLOAD_FULL_LOAD_ANY_REFIT                            :{SPACE}(Tukuna atu, tatari kia kī i tētahi momo utanga, urutau ki te {STRING})
+STR_ORDER_UNLOAD_REFIT                                          :{SPACE}(Mea kia tuku atu, uta mai, urutau ki te {STRING})
+STR_ORDER_UNLOAD_FULL_LOAD_REFIT                                :{SPACE}(Mea kia tuku atu, tatari kia kī katoa, urutau ki te {STRING})
+STR_ORDER_UNLOAD_FULL_LOAD_ANY_REFIT                            :{SPACE}(Mea kia tuku atu, tatari kia kī i tētahi momo utanga, urutau ki te {STRING})
 STR_ORDER_TRANSFER_REFIT                                        :{SPACE}(Whakawhiti atu, uta mai, urutau ki te {STRING})
 STR_ORDER_TRANSFER_FULL_LOAD_REFIT                              :{SPACE}(Whakawhiti atu, tatari kia kī katoa, urutau ki te {STRING})
 STR_ORDER_TRANSFER_FULL_LOAD_ANY_REFIT                          :{SPACE}(Whakawhiti atu, tatari kia kī i tētahi momo utanga, urutau ki te {STRING})

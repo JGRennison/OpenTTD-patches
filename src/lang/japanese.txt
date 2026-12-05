@@ -428,9 +428,9 @@ STR_SCENEDIT_TOOLBAR_TOWN_GENERATION_TOOLTIP                    :{BLACK}街を�
 STR_SCENEDIT_TOOLBAR_INDUSTRY_GENERATION_TOOLTIP                :{BLACK}産業を生成します
 STR_SCENEDIT_TOOLBAR_ROAD_CONSTRUCTION_TOOLTIP                  :{BLACK}道路を敷設します
 STR_SCENEDIT_TOOLBAR_TRAM_CONSTRUCTION_TOOLTIP                  :{BLACK}軌道敷設
-STR_SCENEDIT_TOOLBAR_PLANT_TREES_TOOLTIP                        :{BLACK}木を植えます。Ctrlで斜めに選択できます。Shiftキーを押しながら決定すると費用を見積もります
+STR_SCENEDIT_TOOLBAR_PLANT_TREES_TOOLTIP                        :{BLACK}木を植えます。Ctrl+ドラッグで斜めに植林できます。Shift+クリックで費用の見積が出ます
 STR_SCENEDIT_TOOLBAR_PLACE_SIGN_TOOLTIP                         :{BLACK}標識を設置します
-STR_SCENEDIT_TOOLBAR_PLACE_OBJECT_TOOLTIP                       :{BLACK}オブジェクトを設置します。Ctrlで斜めに選択できます。Shiftを押しながら決定すると費用を見積もります
+STR_SCENEDIT_TOOLBAR_PLACE_OBJECT_TOOLTIP                       :{BLACK}オブジェクトを配置します。Ctrl+ドラッグで斜めに配置できます。Shift+クリックで費用の見積が出ます
 
 # Scenario editor file menu
 ###length 7
@@ -460,7 +460,7 @@ STR_SETTINGS_MENU_STATION_NAMES_BUS                             :バス停
 STR_SETTINGS_MENU_STATION_NAMES_SHIP                            :埠頭
 STR_SETTINGS_MENU_STATION_NAMES_PLANE                           :空港
 STR_SETTINGS_MENU_STATION_NAMES_GHOST                           :撤去された駅
-STR_SETTINGS_MENU_WAYPOINTS_DISPLAYED                           :中継駅名を表示
+STR_SETTINGS_MENU_WAYPOINTS_DISPLAYED                           :中継点名を表示
 STR_SETTINGS_MENU_SIGNS_DISPLAYED                               :標識を表示
 STR_SETTINGS_MENU_SHOW_COMPETITOR_SIGNS                         :他社の標識と駅名を表示
 STR_SETTINGS_MENU_FULL_ANIMATION                                :アニメーションをフル表示
@@ -1112,6 +1112,7 @@ STR_GAME_OPTIONS_PARTICIPATE_SURVEY_LINK_TOOLTIP                :これをクリ
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_PREVIEW                     :調査データをプレビューする
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_PREVIEW_TOOLTIP             :現在進行中のゲームの調査データを表示します
 
+STR_GAME_OPTIONS_DISPLAY                                        :画面
 
 STR_GAME_OPTIONS_REFRESH_RATE                                   :画面リフレッシュレート
 STR_GAME_OPTIONS_REFRESH_RATE_TOOLTIP                           :使用する画面のリフレッシュレートを選択します
@@ -1545,6 +1546,8 @@ STR_CONFIG_SETTING_WARN_INCOME_LESS                             :赤字車両の
 STR_CONFIG_SETTING_WARN_INCOME_LESS_HELPTEXT                    :有効にすると、輸送機器が一年(1/1～12/31)の間全く利益を上げていない場合、メッセージで知らせてくるようになります
 STR_CONFIG_SETTING_WARN_INCOME_LESS_HELPTEXT_PERIOD             :有効にすると、輸送機器が一期の間全く利益を上げていない場合、メッセージで知らせてくるようになります
 
+STR_CONFIG_SETTING_WARN_OLD_VEHICLE                             :輸送機器の老朽化警告表示: {STRING}
+STR_CONFIG_SETTING_WARN_OLD_VEHICLE_HELPTEXT                    :有効にすると、輸送機器が老朽化している場合、メッセージで知らせてくるようになります
 
 STR_CONFIG_SETTING_NEVER_EXPIRE_VEHICLES                        :輸送機器の旧式化撤廃: {STRING}
 STR_CONFIG_SETTING_NEVER_EXPIRE_VEHICLES_HELPTEXT               :有効にすると、いずれの種類の輸送機器であっても、その開発後であれば永久に購入が可能になります
@@ -2069,7 +2072,7 @@ STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_HELPTEXT                :ゲーム中、
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_NO_SPREAD               :成長はするが広がらない {RED}(製材所の機能を止めます)
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_SPREAD_RAINFOREST       :成長するが、熱帯雨林にのみ広がる
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_SPREAD_ALL              :成長し、どこにでも広がる
-STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_NO_GROWTH_NO_SPREAD     :成長はするが広がらない {RED}(製材所の機能を止めます)
+STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_NO_GROWTH_NO_SPREAD     :成長せず広がらない {RED}(製材所の機能を止めます)
 
 STR_CONFIG_SETTING_TOOLBAR_POS                                  :メインツールバーの位置: {STRING}
 STR_CONFIG_SETTING_TOOLBAR_POS_HELPTEXT                         :画面上のメインツールバーの位置を決めます
@@ -2257,6 +2260,7 @@ STR_VIDEO_DRIVER_ERROR_HARDWARE_ACCELERATION_CRASH              :{WHITE}... GPU�
 
 # Intro window
 STR_INTRO_CAPTION                                               :{WHITE}OpenTTD
+STR_INTRO_VERSION                                               :OpenTTD {REV}
 
 STR_INTRO_NEW_GAME                                              :{BLACK}新しいゲーム
 STR_INTRO_LOAD_GAME                                             :{BLACK}ロード
@@ -2285,6 +2289,7 @@ STR_INTRO_TOOLTIP_TOYLAND_LANDSCAPE                             :{BLACK}地域�
 
 STR_INTRO_TOOLTIP_GAME_OPTIONS                                  :{BLACK}ゲームの設定を表示します
 STR_INTRO_TOOLTIP_HIGHSCORE                                     :{BLACK}ハイスコアを表示します
+STR_INTRO_TOOLTIP_HELP                                          :{BLACK}ドキュメントやオンラインリソースにアクセスできます
 STR_INTRO_TOOLTIP_ONLINE_CONTENT                                :{BLACK}公式オンラインコンテンツのデータベースからデータの確認・追加・更新ができます
 STR_INTRO_TOOLTIP_QUIT                                          :{BLACK}OpenTTD を終了します
 
@@ -2310,6 +2315,7 @@ STR_HELP_WINDOW_README                                          :{BLACK}Readme
 STR_HELP_WINDOW_CHANGELOG                                       :{BLACK}変更履歴
 STR_HELP_WINDOW_KNOWN_BUGS                                      :{BLACK}既知のバグ
 STR_HELP_WINDOW_LICENSE                                         :{BLACK}ライセンス
+STR_HELP_WINDOW_FONTS                                           :{BLACK}フォント
 STR_HELP_WINDOW_MAIN_WEBSITE                                    :{BLACK}OpenTTD
 STR_HELP_WINDOW_MANUAL_WIKI                                     :{BLACK}マニュアル / ウィキ
 STR_HELP_WINDOW_BUGTRACKER                                      :{BLACK}バグを報告する
@@ -2327,6 +2333,7 @@ STR_CHEAT_EDIT_MAX_HL_QUERY_CAPT                                :{WHITE}マッ�
 STR_CHEAT_CHANGE_DATE                                           :{LTBLUE}日付を変更: {ORANGE}{DATE_SHORT}
 STR_CHEAT_CHANGE_DATE_QUERY_CAPT                                :{WHITE}現在日時を変更
 STR_CHEAT_SETUP_PROD                                            :{LTBLUE}産業の生産量の変更を有効化: {ORANGE}{STRING}
+STR_CHEAT_STATION_RATING                                        :{LTBLUE}駅の評価を100%に固定: {ORANGE}{STRING}
 
 # Livery window
 STR_LIVERY_CAPTION                                              :{WHITE}{COMPANY} - 配色
@@ -2336,9 +2343,17 @@ STR_LIVERY_TRAIN_TOOLTIP                                        :{BLACK}列車�
 STR_LIVERY_ROAD_VEHICLE_TOOLTIP                                 :{BLACK}車両の塗装色を表示します
 STR_LIVERY_SHIP_TOOLTIP                                         :{BLACK}船舶用の塗装色を表示します
 STR_LIVERY_AIRCRAFT_TOOLTIP                                     :{BLACK}航空機用の塗装色を表示します
+STR_LIVERY_TRAIN_GROUP_TOOLTIP                                  :{BLACK}列車のグループごとの塗装色を表示します
+STR_LIVERY_ROAD_VEHICLE_GROUP_TOOLTIP                           :{BLACK}車両のグループごとの塗装色を表示します
+STR_LIVERY_SHIP_GROUP_TOOLTIP                                   :{BLACK}船舶のグループごとの塗装色を表示します
+STR_LIVERY_AIRCRAFT_GROUP_TOOLTIP                               :{BLACK}航空機のグループごとの塗装色を表示します
 STR_LIVERY_PRIMARY_TOOLTIP                                      :{BLACK}選択した輸送機器に使用する塗装のメインカラーを選択します。Ctrl+クリックで、このタブの輸送機器すべてのメインカラーをこの色にします
 STR_LIVERY_SECONDARY_TOOLTIP                                    :{BLACK}選択した輸送機器に使う、塗装のサブカラーを選択します。Ctrl+クリックで、このタブの輸送機器すべてのサブカラーをこの色にします
 STR_LIVERY_PANEL_TOOLTIP                                        :{BLACK}塗装を変更する輸送機器を選択します。Ctrl+クリックで複数の輸送機器を選択できます。適用状況を切り替えるにはチェックボックスをクリックします
+STR_LIVERY_TRAIN_GROUP_EMPTY                                    :列車グループは設定されていません
+STR_LIVERY_ROAD_VEHICLE_GROUP_EMPTY                             :車両グループは設定されていません
+STR_LIVERY_SHIP_GROUP_EMPTY                                     :船舶グループは設定されていません
+STR_LIVERY_AIRCRAFT_GROUP_EMPTY                                 :航空機グループは設定されていません
 
 ###length 23
 STR_LIVERY_DEFAULT                                              :通常の塗装色
@@ -2387,8 +2402,11 @@ STR_FACE_FACECODE_ERR                                           :{WHITE}顔番�
 STR_FACE_SAVE                                                   :{BLACK}保存
 STR_FACE_SAVE_TOOLTIP                                           :{BLACK}お気に入りの顔として保存します
 STR_FACE_SAVE_DONE                                              :{WHITE}この顔をお気に入りの顔として、OpenTTDの設定ファイルに保存します
+STR_FACE_SETTING_TOGGLE                                         :{STRING} {ORANGE}{STRING}
+STR_FACE_SETTING_NUMERIC                                        :{STRING} {ORANGE}{NUM} / {NUM}
 STR_FACE_YES                                                    :あり
 STR_FACE_NO                                                     :なし
+STR_FACE_STYLE                                                  :スタイル:
 STR_FACE_HAIR                                                   :髪型:
 STR_FACE_EYEBROWS                                               :まゆ:
 STR_FACE_EYECOLOUR                                              :瞳の色:
@@ -2419,10 +2437,13 @@ STR_NETWORK_SERVER_LIST_GENERAL_ONLINE                          :{BLACK}{COMMA}/
 STR_NETWORK_SERVER_LIST_CLIENTS_CAPTION                         :{BLACK}クライアント
 STR_NETWORK_SERVER_LIST_CLIENTS_CAPTION_TOOLTIP                 :{BLACK}オンラインのクライアント数/最大クライアント数{}オンラインの会社数/最大会社数
 STR_NETWORK_SERVER_LIST_MAP_SIZE_SHORT                          :{BLACK}{COMMA}×{COMMA}
-STR_NETWORK_SERVER_LIST_MAP_SIZE_CAPTION                        :{BLACK}地図サイズ
-STR_NETWORK_SERVER_LIST_MAP_SIZE_CAPTION_TOOLTIP                :{BLACK}ゲームの地図サイズです{}クリックすると地域順に並べ替えます
+STR_NETWORK_SERVER_LIST_MAP_SIZE_CAPTION                        :{BLACK}マップサイズ
+STR_NETWORK_SERVER_LIST_MAP_SIZE_CAPTION_TOOLTIP                :{BLACK}ゲームのマップサイズです{}クリックするとサイズ順に並べ替えます
 STR_NETWORK_SERVER_LIST_DATE_CAPTION                            :{BLACK}日付
 STR_NETWORK_SERVER_LIST_DATE_CAPTION_TOOLTIP                    :{BLACK}ゲームの現在の日付を示します
+STR_NETWORK_SERVER_LIST_PLAY_TIME_SHORT                         :{BLACK}{NUM}時間 {NUM}分
+STR_NETWORK_SERVER_LIST_PLAY_TIME_CAPTION                       :{BLACK}プレイ時間
+STR_NETWORK_SERVER_LIST_PLAY_TIME_CAPTION_TOOLTIP               :{BLACK}一時停止時間を除く{}ゲームプレイ時間
 STR_NETWORK_SERVER_LIST_INFO_ICONS_TOOLTIP                      :{BLACK}言語、サーバーバージョンなど
 
 STR_NETWORK_SERVER_LIST_CLICK_GAME_TO_SELECT                    :{BLACK}選択するにはリスト内のゲームをクリックします
@@ -2432,12 +2453,13 @@ STR_NETWORK_SERVER_LIST_CLICK_TO_SELECT_LAST_TOOLTIP            :{BLACK}クリ�
 STR_NETWORK_SERVER_LIST_GAME_INFO                               :{SILVER}ゲーム情報
 STR_NETWORK_SERVER_LIST_CLIENTS                                 :{SILVER}クライアント: {WHITE}{COMMA} / {COMMA} - {COMMA} / {COMMA}
 STR_NETWORK_SERVER_LIST_LANDSCAPE                               :{SILVER}地域: {WHITE}{STRING}
-STR_NETWORK_SERVER_LIST_MAP_SIZE                                :{SILVER}地図サイズ: {WHITE}{COMMA}×{COMMA}
+STR_NETWORK_SERVER_LIST_MAP_SIZE                                :{SILVER}マップサイズ: {WHITE}{COMMA}×{COMMA}
 STR_NETWORK_SERVER_LIST_SERVER_VERSION                          :{SILVER}サーバーバージョン: {WHITE}{STRING}
 STR_NETWORK_SERVER_LIST_SERVER_ADDRESS                          :{SILVER}サーバーアドレス: {WHITE}{STRING}
-STR_NETWORK_SERVER_LIST_INVITE_CODE                             :{SILVER}招待コード：{WHITE}{STRING}
+STR_NETWORK_SERVER_LIST_INVITE_CODE                             :{SILVER}招待コード: {WHITE}{STRING}
 STR_NETWORK_SERVER_LIST_START_DATE                              :{SILVER}開始日: {WHITE}{DATE_SHORT}
-STR_NETWORK_SERVER_LIST_CURRENT_DATE                            :{SILVER}現在の日付：{WHITE}{DATE_SHORT}
+STR_NETWORK_SERVER_LIST_CURRENT_DATE                            :{SILVER}現在の日付: {WHITE}{DATE_SHORT}
+STR_NETWORK_SERVER_LIST_PLAY_TIME                               :{SILVER}プレイ時間: {WHITE}{NUM}時間 {NUM}分
 STR_NETWORK_SERVER_LIST_GAMESCRIPT                              :{SILVER}ゲームスクリプト: {WHITE}{STRING} (v{NUM})
 STR_NETWORK_SERVER_LIST_PASSWORD                                :{SILVER}パスワード保護有!
 STR_NETWORK_SERVER_LIST_SERVER_OFFLINE                          :{SILVER}サーバーがオフラインです
@@ -2493,7 +2515,7 @@ STR_NETWORK_CONNECTING_DOWNLOADING_2                            :{BLACK}{1:BYTES
 STR_NETWORK_CONNECTING_1                                        :{BLACK}(1/6) 接続中
 STR_NETWORK_CONNECTING_2                                        :{BLACK}(2/6) 認証中
 STR_NETWORK_CONNECTING_3                                        :{BLACK}(3/6) 待機中
-STR_NETWORK_CONNECTING_4                                        :{BLACK}(4/6) 地図をダウンロード中
+STR_NETWORK_CONNECTING_4                                        :{BLACK}(4/6) マップをダウンロード中
 STR_NETWORK_CONNECTING_5                                        :{BLACK}(5/6) データ処理中
 STR_NETWORK_CONNECTING_6                                        :{BLACK}(6/6) 登録中
 
@@ -2526,6 +2548,7 @@ STR_NETWORK_CLIENT_LIST_PLAYER_NAME_QUERY_CAPTION               :あなたのプ
 STR_NETWORK_CLIENT_LIST_ADMIN_CLIENT_TOOLTIP                    :{BLACK}このクライアントに対して実行する管理アクション
 STR_NETWORK_CLIENT_LIST_ADMIN_COMPANY_TOOLTIP                   :{BLACK}この会社に対して実行する管理アクション
 STR_NETWORK_CLIENT_LIST_JOIN_TOOLTIP                            :{BLACK}この会社に参画する
+STR_NETWORK_CLIENT_LIST_COMPANY_AUTHORIZE_TOOLTIP               :{BLACK}このクライアントが自社に参加することを許可する
 STR_NETWORK_CLIENT_LIST_CHAT_CLIENT_TOOLTIP                     :{BLACK}このプレイヤーにメッセージを送信する
 STR_NETWORK_CLIENT_LIST_CHAT_COMPANY_TOOLTIP                    :{BLACK}この会社のすべてのプレイヤーにメッセージを送信する
 STR_NETWORK_CLIENT_LIST_CHAT_SPECTATOR_TOOLTIP                  :{BLACK}すべての観客にメッセージを送信する
@@ -2543,11 +2566,13 @@ STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_UNKNOWN          :{BLACK}ロー�
 STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_ISOLATED         :{RED}リモートプレイヤーが接続できません
 STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_DIRECT           :{BLACK}公開
 STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_STUN             :{BLACK}NATの向こう側
-STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_TURN             :{BLACK}中継サービスて
+STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE_TURN             :{BLACK}中継サービス利用
 
 STR_NETWORK_CLIENT_LIST_ADMIN_CLIENT_KICK                       :キック
 STR_NETWORK_CLIENT_LIST_ADMIN_CLIENT_BAN                        :BAN
 STR_NETWORK_CLIENT_LIST_ADMIN_COMPANY_RESET                     :削除
+STR_NETWORK_CLIENT_LIST_ADMIN_COMPANY_ALLOW_ANY                 :全てのクライアントを許可
+STR_NETWORK_CLIENT_LIST_ADMIN_COMPANY_ALLOW_LISTED              :リストに登録されているクライアントを許可
 
 STR_NETWORK_CLIENT_LIST_ASK_CAPTION                             :{WHITE}管理者アクション
 STR_NETWORK_CLIENT_LIST_ASK_CLIENT_KICK                         :{YELLOW}'{STRING}'をキックしてもよろしいですか?
@@ -2561,6 +2586,11 @@ STR_NETWORK_ASK_RELAY_YES_ONCE                                  :{BLACK}一度�
 STR_NETWORK_ASK_RELAY_YES_ALWAYS                                :{BLACK}はい、二度と聞かないでください
 
 STR_NETWORK_ASK_SURVEY_CAPTION                                  :自動的な調査に協力しますか?
+STR_NETWORK_ASK_SURVEY_TEXT                                     :自動的な調査に協力しますか？{}OpenTTDはゲームを終了する際に調査データを送信します。{}この設定は、「ゲームオプション」からいつでも変更できます。
+STR_NETWORK_ASK_SURVEY_PREVIEW                                  :調査データをプレビューする
+STR_NETWORK_ASK_SURVEY_LINK                                     :調査とプライバシーについて
+STR_NETWORK_ASK_SURVEY_NO                                       :いいえ
+STR_NETWORK_ASK_SURVEY_YES                                      :はい
 
 STR_NETWORK_SPECTATORS                                          :観覧者
 
@@ -2595,10 +2625,11 @@ STR_NETWORK_ERROR_BAD_PLAYER_NAME                               :{WHITE}あな�
 STR_NETWORK_ERROR_BAD_SERVER_NAME                               :{WHITE}サーバー名が設定されていません。名前はマルチプレイヤーウィンドウの上部で設定できます
 STR_NETWORK_ERROR_WRONG_REVISION                                :{WHITE}クライアントバージョンがサーバーバージョンと一致していません
 STR_NETWORK_ERROR_WRONG_PASSWORD                                :{WHITE}不正なパスワードです
+STR_NETWORK_ERROR_NOT_ON_ALLOW_LIST                             :許可されたクライアントのリストに登録されていません
 STR_NETWORK_ERROR_SERVER_FULL                                   :{WHITE}サーバが満員です
 STR_NETWORK_ERROR_SERVER_BANNED                                 :{WHITE}サーバー側であなたの参加が禁止されています
 STR_NETWORK_ERROR_KICKED                                        :{WHITE}ゲームから追放されました
-STR_NETWORK_ERROR_KICK_MESSAGE                                  :{WHITE}理由：{STRING}
+STR_NETWORK_ERROR_KICK_MESSAGE                                  :理由: {STRING}
 STR_NETWORK_ERROR_CHEATER                                       :{WHITE}このサーバーではチート行為は許可されていません
 STR_NETWORK_ERROR_TOO_MANY_COMMANDS                             :{WHITE}サーバーに送ったコマンド数が過剰です
 STR_NETWORK_ERROR_TIMEOUT_PASSWORD                              :{WHITE}パスワード入力時間切れです
@@ -2622,6 +2653,8 @@ STR_NETWORK_ERROR_CLIENT_NOT_EXPECTED                           :不正・予期
 STR_NETWORK_ERROR_CLIENT_WRONG_REVISION                         :不正なバージョン
 STR_NETWORK_ERROR_CLIENT_NAME_IN_USE                            :プレイヤー名が重複
 STR_NETWORK_ERROR_CLIENT_WRONG_PASSWORD                         :不正なパスワード
+STR_NETWORK_ERROR_CLIENT_NOT_ON_ALLOW_LIST                      :許可リストに登録されていません
+STR_NETWORK_ERROR_CLIENT_NO_AUTHENTICATION_METHOD_AVAILABLE     :要求された認証方式はいずれも使用できません
 STR_NETWORK_ERROR_CLIENT_COMPANY_MISMATCH                       :DoCommand内に不正な会社
 STR_NETWORK_ERROR_CLIENT_KICKED                                 :サーバーが追放
 STR_NETWORK_ERROR_CLIENT_CHEATER                                :がチートを使用しようとしました
@@ -2745,7 +2778,7 @@ STR_MISSING_GRAPHICS_NO_QUIT                                    :{BLACK}いい�
 
 STR_MISSING_GRAPHICS_ERROR_TITLE                                :{WHITE}ダウンロードに失敗しました
 STR_MISSING_GRAPHICS_ERROR                                      :{BLACK}グラフィックのダウンロードに失敗しました。{}手動でダウンロードしてください。
-STR_MISSING_GRAPHICS_ERROR_QUIT                                 :{BLACK}OpenTTDをやめる
+STR_MISSING_GRAPHICS_ERROR_QUIT                                 :{BLACK}OpenTTDを終了
 
 # Transparency settings window
 STR_TRANSPARENCY_CAPTION                                        :{WHITE}透過表示設定
@@ -2757,6 +2790,7 @@ STR_TRANSPARENT_BUILDINGS_TOOLTIP                               :{BLACK}社有�
 STR_TRANSPARENT_BRIDGES_TOOLTIP                                 :{BLACK}橋の透過表示を切り替えます。{}Ctrl+クリックでロックします
 STR_TRANSPARENT_STRUCTURES_TOOLTIP                              :{BLACK}灯台、電波塔などの透過表示を切り替えます。{}Ctrl+クリックでロックします
 STR_TRANSPARENT_CATENARY_TOOLTIP                                :{BLACK}架線の透過表示を切り替えます。{}Ctrl+クリックでロックします
+STR_TRANSPARENT_TEXT_TOOLTIP                                    :{BLACK}積載および収益に関するテキストの透過表示を切り替えます。{}Ctrl+クリックでロックします
 STR_TRANSPARENT_INVISIBLE_TOOLTIP                               :{BLACK}透過表示でなく表示オフにする
 
 # Linkgraph legend window
@@ -2772,8 +2806,10 @@ STR_LINKGRAPH_LEGEND_SATURATED                                  :{TINY_FONT}{BLA
 STR_LINKGRAPH_LEGEND_OVERLOADED                                 :{TINY_FONT}{BLACK}供給過多
 
 # Linkgraph tooltip
-STR_LINKGRAPH_STATS_TOOLTIP_RETURN_EXTENSION                    :{}復路の輸送需要 {CARGO_LONG}/月 (輸送力{COMMA}%)
-STR_LINKGRAPH_STATS_TOOLTIP_TIME_EXTENSION                      :{}平均移動時間: {UNITS_DAYS_OR_SECONDS}
+STR_LINKGRAPH_STATS_TOOLTIP_MONTH                               :{BLACK}1ヶ月に{CARGO_LONG}を{STATION}から{STATION}に輸送しています (収容量の{COMMA}%){STRING}
+STR_LINKGRAPH_STATS_TOOLTIP_MINUTE                              :{BLACK}1分間に{CARGO_LONG}を{STATION}から{STATION}に輸送しています (収容量の{COMMA}%){STRING}
+STR_LINKGRAPH_STATS_TOOLTIP_RETURN_EXTENSION                    :{}復路の輸送量は{CARGO_LONG} (収容量の{COMMA}%) です
+STR_LINKGRAPH_STATS_TOOLTIP_TIME_EXTENSION                      :{}平均輸送時間: {UNITS_DAYS_OR_SECONDS}
 
 # Base for station construction window(s)
 STR_STATION_BUILD_COVERAGE_AREA_TITLE                           :{BLACK}集荷範囲のハイライト
@@ -2783,12 +2819,14 @@ STR_STATION_BUILD_COVERAGE_AREA_OFF_TOOLTIP                     :{BLACK}停留�
 STR_STATION_BUILD_COVERAGE_AREA_ON_TOOLTIP                      :{BLACK}停留施設の旅客・貨物集荷範囲をハイライトします
 STR_STATION_BUILD_ACCEPTS_CARGO                                 :{BLACK}受入貨物: {GOLD}{CARGO_LIST}
 STR_STATION_BUILD_SUPPLIES_CARGO                                :{BLACK}供給貨物: {GOLD}{CARGO_LIST}
+STR_STATION_BUILD_INFRASTRUCTURE_COST_YEAR                      :{BLACK}維持費: {GOLD}{CURRENCY_SHORT}/年
+STR_STATION_BUILD_INFRASTRUCTURE_COST_PERIOD                    :{BLACK}維持費: {GOLD}{CURRENCY_SHORT}/期
 
 # Join station window
 STR_JOIN_STATION_CAPTION                                        :{WHITE}停留施設を統合
 STR_JOIN_STATION_CREATE_SPLIT_STATION                           :{YELLOW}統合せずに建設
 
-STR_JOIN_WAYPOINT_CAPTION                                       :{WHITE}通過点を統合
+STR_JOIN_WAYPOINT_CAPTION                                       :{WHITE}中継点を統合
 STR_JOIN_WAYPOINT_CREATE_SPLIT_WAYPOINT                         :{YELLOW}統合せずに建設
 
 # Generic toolbar
@@ -2800,16 +2838,16 @@ STR_RAIL_TOOLBAR_ELRAIL_CONSTRUCTION_CAPTION                    :電気鉄道の
 STR_RAIL_TOOLBAR_MONORAIL_CONSTRUCTION_CAPTION                  :モノレール敷設
 STR_RAIL_TOOLBAR_MAGLEV_CONSTRUCTION_CAPTION                    :リニア線路を敷設
 
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_TRACK                   :{BLACK}線路を敷設します。Ctrlで敷設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_AUTORAIL                         :{BLACK}自動的に線路を敷設します。Ctrlで建設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_TRAIN_DEPOT_FOR_BUILDING         :{BLACK}列車庫を建設します(列車の購入・整備施設になります)。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_CONVERT_RAIL_TO_WAYPOINT               :{BLACK}線路に通過点を設置します。Ctrlを押しながら決定すると通過点同士を結合できます。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_STATION                 :{BLACK}駅を建設します。Ctrlを押しながら決定すると離れた駅等と結合できます。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_SIGNALS                 :{BLACK}鉄道信号を建設します。Ctrlで腕木式と色灯式を切り替えられます。{}ドラックして決定するとその区間に一定間隔で信号が配置されます。このときCtrlを押しておくと、その先分岐か信号に行き着くまで連続配置します。{}Ctrl+クリックで信号種類を選ぶウィンドウが出ます(「信号のGUIを使用」設定オフ時のみ)。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_BRIDGE                  :{BLACK}鉄道橋を建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_TUNNEL                  :{BLACK}鉄道トンネルを建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_RAIL_TOOLBAR_TOOLTIP_TOGGLE_BUILD_REMOVE_FOR                :{BLACK}線路・信号・駅・中継駅の建設/撤去を切り替えます。{}Ctrlを押したままにすると駅・通過点の撤去時に線路ごと撤去されます
-STR_RAIL_TOOLBAR_TOOLTIP_CONVERT_RAIL                           :{BLACK}既設の線路をこのレール種に変更します。Shiftを押しながら決定すると費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_TRACK                   :{BLACK}線路を敷設します。Ctrl+クリックで線路を撤去できます。また、Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_AUTORAIL                         :{BLACK}自動的に線路を敷設します。Ctrl+クリックで線路を撤去できます。また、Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_TRAIN_DEPOT_FOR_BUILDING         :{BLACK}列車庫を建設します(列車の購入・整備施設になります)。Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_CONVERT_RAIL_TO_WAYPOINT               :{BLACK}線路に中継駅を設置します。Ctrl+クリックで中継駅同士を結合できます。また、Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_STATION                 :{BLACK}駅を建設します。Ctrl+クリックで離れた駅等と結合できます。また、Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_SIGNALS                 :{BLACK}鉄道信号を建設します。Ctrl+クリックで別のスタイルの信号を設置できます。{}ドラックして決定するとその区間に一定間隔で信号が配置されます。このときCtrlを押しておくと、その先分岐・駅・信号に行き着くまで連続配置します。また、Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_BRIDGE                  :{BLACK}鉄道橋を建設します。Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_BUILD_RAILROAD_TUNNEL                  :{BLACK}鉄道トンネルを建設します。Shift+クリックで費用の見積が出ます
+STR_RAIL_TOOLBAR_TOOLTIP_TOGGLE_BUILD_REMOVE_FOR                :{BLACK}線路・信号・駅・中継駅の建設/撤去を切り替えます。{}Ctrl+クリックで駅・中継駅の撤去時に線路ごと撤去します
+STR_RAIL_TOOLBAR_TOOLTIP_CONVERT_RAIL                           :{BLACK}既設の線路をこのレール種に変更します。Shift+クリックで費用の見積が出ます
 
 STR_RAIL_NAME_RAILROAD                                          :鉄道 (非電化)
 STR_RAIL_NAME_ELRAIL                                            :電気鉄道
@@ -2835,17 +2873,78 @@ STR_STATION_BUILD_DRAG_DROP                                     :{BLACK}任意�
 STR_STATION_BUILD_DRAG_DROP_TOOLTIP                             :{BLACK}ドラッグ&ドロップで任意のサイズの駅を建設します
 
 STR_PICKER_MODE_ALL                                             :すべて
+STR_PICKER_MODE_ALL_TOOLTIP                                     :すべての種類のオブジェクトを表示するように切り替えます
+STR_PICKER_MODE_USED                                            :使用
+STR_PICKER_MODE_USED_TOOLTIP                                    :存在するオブジェクトのみを表示するように切り替えます
+STR_PICKER_MODE_SAVED                                           :お気に入り
+STR_PICKER_MODE_SAVED_TOOLTIP                                   :お気に入りのオブジェクトのみを表示するように切り替えます
 
+STR_PICKER_PREVIEW_SHRINK                                       :-
+STR_PICKER_PREVIEW_SHRINK_TOOLTIP                               :プレビュー画像の高さを小さくします。Ctrlを押しながらクリックすると、最小サイズになります
+STR_PICKER_PREVIEW_EXPAND                                       :+
+STR_PICKER_PREVIEW_EXPAND_TOOLTIP                               :プレビュー画像の高さを大きくします。Ctrlを押しながらクリックすると、最大サイズになります
 
+STR_PICKER_DEFAULT_COLLECTION                                   :デフォルトコレクション
+STR_PICKER_SELECT_COLLECTION_TOOLTIP                            :コレクションを選択してください
+STR_PICKER_COLLECTION_ADD                                       :追加
+STR_PICKER_COLLECTION_ADD_TOOLTIP                               :コレクションを作成します
+STR_PICKER_COLLECTION_RENAME                                    :名前変更
+STR_PICKER_COLLECTION_RENAME_TOOLTIP                            :コレクションの名称を変更します
+STR_PICKER_COLLECTION_DELETE                                    :削除
+STR_PICKER_COLLECTION_DELETE_TOOLTIP                            :コレクションを削除します
 
+STR_PICKER_COLLECTION_RENAME_QUERY                              :コレクションの名前変更
+STR_PICKER_COLLECTION_DELETE_QUERY                              :コレクションを削除
+STR_PICKER_COLLECTION_DELETE_QUERY_TEXT                         :{YELLOW}このコレクションを削除してもよろしいですか?
+STR_PICKER_COLLECTION_DELETE_QUERY_DISABLED_TEXT                :{YELLOW}このコレクションを削除してもよろしいですか?無効化されたNewGRFのアイテムが含まれています!
 
+STR_PICKER_STATION_CLASS_TOOLTIP                                :表示する駅の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_STATION_TYPE_TOOLTIP                                 :配置する駅の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_STATION_COLLECTION_TOOLTIP                           :表示する駅のコレクションを選択してください
+STR_PICKER_WAYPOINT_CLASS_TOOLTIP                               :表示する中継点の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_WAYPOINT_TYPE_TOOLTIP                                :配置する中継点の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_WAYPOINT_COLLECTION_TOOLTIP                          :表示する中継点のコレクションを選択してください
+STR_PICKER_ROADSTOP_BUS_CLASS_TOOLTIP                           :表示するバス停の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_ROADSTOP_BUS_TYPE_TOOLTIP                            :配置するバス停の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_ROADSTOP_BUS_COLLECTION_TOOLTIP                      :表示するバス停のコレクションを選択してください
+STR_PICKER_ROADSTOP_TRUCK_CLASS_TOOLTIP                         :表示する荷役所の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_ROADSTOP_TRUCK_TYPE_TOOLTIP                          :配置する荷役所の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_ROADSTOP_TRUCK_COLLECTION_TOOLTIP                    :表示する荷役所のコレクションを選択してください
+STR_PICKER_OBJECT_CLASS_TOOLTIP                                 :表示するオブジェクトの種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_OBJECT_TYPE_TOOLTIP                                  :配置するオブジェクトの種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます。Ctrlを押しながらドラッグすると、斜めに配置できます。また、Shiftを押しながらクリックすると費用を見積もります
+STR_PICKER_OBJECT_COLLECTION_TOOLTIP                            :表示するオブジェクトのコレクションを選択してください
+STR_PICKER_HOUSE_CLASS_TOOLTIP                                  :表示する街エリアを選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_HOUSE_TYPE_TOOLTIP                                   :配置する建物の種類を選択してください。Ctrlを押しながらクリックすると、お気に入りへの追加または削除ができます
+STR_PICKER_HOUSE_COLLECTION_TOOLTIP                             :表示する建物のコレクションを選択してください
 
+STR_HOUSE_PICKER_CAPTION                                        :建物を選択
+STR_HOUSE_PICKER_NAME                                           :{BLACK}名称: {GOLD}{STRING}
+STR_HOUSE_PICKER_POPULATION                                     :{BLACK}人口: {GOLD}{NUM}
+STR_HOUSE_PICKER_YEARS                                          :{BLACK}建築年: {GOLD}{NUM} ～ {NUM}
+STR_HOUSE_PICKER_YEARS_ANY                                      :{BLACK}建築年: {GOLD}いつでも
+STR_HOUSE_PICKER_YEARS_FROM                                     :{BLACK}建築年: {GOLD}{NUM} ～
+STR_HOUSE_PICKER_YEARS_UNTIL                                    :{BLACK}建築年: {GOLD}～ {NUM}
+STR_HOUSE_PICKER_SIZE                                           :{BLACK}サイズ: {GOLD}{NUM}x{NUM} タイル
+STR_HOUSE_PICKER_CARGO_ACCEPTED                                 :{BLACK}受入れ貨物: {GOLD}{STRING}
+STR_HOUSE_PICKER_CARGO_PRODUCED                                 :{BLACK}供給貨物: {GOLD}{CARGO_LIST}
 
+STR_HOUSE_PICKER_CLASS_ZONE1                                    :外縁
+STR_HOUSE_PICKER_CLASS_ZONE2                                    :郊外
+STR_HOUSE_PICKER_CLASS_ZONE3                                    :市街外側
+STR_HOUSE_PICKER_CLASS_ZONE4                                    :市街内側
+STR_HOUSE_PICKER_CLASS_ZONE5                                    :都心
 
+STR_HOUSE_PICKER_PROTECT                                        :建て替えを防止
+STR_HOUSE_PICKER_PROTECT_TOOLTIP                                :街が発展する中で、この建物を建て替えから保護するかどうかを選択してください
 
+STR_HOUSE_PICKER_REPLACE                                        :既存建物を置き換え
+STR_HOUSE_PICKER_REPLACE_TOOLTIP                                :この建物を配置するタイル上に既存の建物がある場合、それを自動的に撤去するかどうかを選択してください
 
-STR_STATION_CLASS_DFLT                                          :標準駅
-STR_STATION_CLASS_WAYP                                          :中継駅
+STR_STATION_CLASS_DFLT                                          :デフォルト
+STR_STATION_CLASS_DFLT_STATION                                  :デフォルトの駅
+STR_STATION_CLASS_DFLT_ROADSTOP                                 :デフォルトのバス停
+STR_STATION_CLASS_WAYP                                          :中継点
+STR_STATION_CLASS_WAYP_WAYPOINT                                 :デフォルトの中継点
 
 # Signal window
 STR_BUILD_SIGNAL_CAPTION                                        :{WHITE}信号種類の選択
@@ -2887,33 +2986,35 @@ STR_BRIDGE_TUBULAR_SILICON                                      :管状橋(シ�
 # Road construction toolbar
 STR_ROAD_TOOLBAR_ROAD_CONSTRUCTION_CAPTION                      :{WHITE}道路敷設
 STR_ROAD_TOOLBAR_TRAM_CONSTRUCTION_CAPTION                      :{WHITE}軌道敷設
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_SECTION                     :{BLACK}道路を建設します。Ctrlで建設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_SECTION                  :{BLACK}路面電車の軌道を敷設します。Ctrlで敷設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_AUTOROAD                         :{BLACK}自動的に道路を敷設します。Ctrlで建設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_AUTOTRAM                         :{BLACK}自動的に軌道を敷設します。Ctrlで建設/撤去を切り替えられます。Shiftを押しながら決定すると費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_SECTION                     :{BLACK}道路を建設します。Ctrl+クリックで道路を撤去できます。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_SECTION                  :{BLACK}路面電車の軌道を敷設します。Ctrl+クリックで軌道を撤去できます。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_AUTOROAD                         :{BLACK}自動的に道路を建設します。Ctrl+クリックで道路を撤去できます。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_AUTOTRAM                         :{BLACK}自動的に路面電車の軌道を敷設します。Ctrl+クリックで軌道を撤去できます。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_VEHICLE_DEPOT               :{BLACK}車庫を建設します(バス・トラックの購入・整備施設になります)。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAM_VEHICLE_DEPOT               :{BLACK}路面電車庫を建設します(路面電車の購入・修理施設になります)。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_ROAD_TO_WAYPOINT               :{BLACK}道路上に中継点を建設します。Ctrl+クリックで中継点同士を結合できます。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_TRAM_TO_WAYPOINT               :{BLACK}軌道上に中継点を建設します。Ctrl+クリックで中継点同士を結合できます。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_BUS_STATION                      :{BLACK}バス停を建設します。Ctrl+クリックで離れた停留施設と結合可能です。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_PASSENGER_TRAM_STATION           :{BLACK}旅客用電停を建設します。Ctrl+クリックで離れた停留施設と結合可能です。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRUCK_LOADING_BAY                :{BLACK}荷役所を建設します。Ctrl+クリックで離れた停留施設と結合可能です。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_BUILD_CARGO_TRAM_STATION               :{BLACK}貨物用電停を建設します。Ctrl+クリックで離れた停留施設と結合可能です。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_TOGGLE_ONE_WAY_ROAD                    :{BLACK}一方通行路にするかどうかを切り替えます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_BRIDGE                      :{BLACK}道路橋を建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_BRIDGE                   :{BLACK}軌道用橋を建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_TUNNEL                      :{BLACK}道路トンネルを建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_TUNNEL                   :{BLACK}軌道用トンネルを建設します。Shiftを押しながら決定すると費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_BRIDGE                      :{BLACK}道路橋を建設します。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_BRIDGE                   :{BLACK}軌道用橋を建設します。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_ROAD_TUNNEL                      :{BLACK}道路トンネルを建設します。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_BUILD_TRAMWAY_TUNNEL                   :{BLACK}軌道用トンネルを建設します。Shift+クリックで費用の見積が出ます
 STR_ROAD_TOOLBAR_TOOLTIP_TOGGLE_BUILD_REMOVE_FOR_ROAD           :{BLACK}道路の敷設/撤去を切り替えます
 STR_ROAD_TOOLBAR_TOOLTIP_TOGGLE_BUILD_REMOVE_FOR_TRAMWAYS       :{BLACK}軌道の敷設/撤去を切り替えます
-STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_ROAD                           :{BLACK}道路の種類を変更/アップグレードします。Shift を押しながら決定するとコスト見積もりの作成/表示を切り替えられます
-STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_TRAM                           :{BLACK}軌道の種類を変更・アップグレードします。Shift を押しながら決定するとコスト見積もりの作成/表示を切り替えられます
+STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_ROAD                           :{BLACK}道路の種類を変更・アップグレードします。Shift+クリックで費用の見積が出ます
+STR_ROAD_TOOLBAR_TOOLTIP_CONVERT_TRAM                           :{BLACK}軌道の種類を変更・アップグレードします。Shift+クリックで費用の見積が出ます
 
 STR_ROAD_NAME_ROAD                                              :道路
-STR_ROAD_NAME_TRAM                                              :トラムウェイ
+STR_ROAD_NAME_TRAM                                              :軌道
 
 # Road depot construction window
 STR_BUILD_DEPOT_ROAD_ORIENTATION_CAPTION                        :{WHITE}車庫建設
 STR_BUILD_DEPOT_ROAD_ORIENTATION_SELECT_TOOLTIP                 :{BLACK}車庫の向きを選択します
-STR_BUILD_DEPOT_TRAM_ORIENTATION_CAPTION                        :{WHITE}トラム車庫建設
+STR_BUILD_DEPOT_TRAM_ORIENTATION_CAPTION                        :{WHITE}路面電車庫建設
 STR_BUILD_DEPOT_TRAM_ORIENTATION_SELECT_TOOLTIP                 :{BLACK}路面電車庫の向きを選択します
 
 # Road vehicle station construction window
@@ -2929,14 +3030,14 @@ STR_STATION_BUILD_CARGO_TRAM_ORIENTATION_TOOLTIP                :{BLACK}貨物�
 # Waterways toolbar (last two for SE only)
 STR_WATERWAYS_TOOLBAR_CAPTION                                   :{WHITE}運河・港湾建設
 STR_WATERWAYS_TOOLBAR_CAPTION_SE                                :{WHITE}水域・港湾建設
-STR_WATERWAYS_TOOLBAR_BUILD_CANALS_TOOLTIP                      :{BLACK}運河を建設します。Shiftを押しながら決定すると費用を見積もります
-STR_WATERWAYS_TOOLBAR_BUILD_LOCKS_TOOLTIP                       :{BLACK}水門を建設します。Shiftを押しながら決定すると費用を見積もります
+STR_WATERWAYS_TOOLBAR_BUILD_CANALS_TOOLTIP                      :{BLACK}運河を建設します。Ctrl+ドラッグで斜めに建設できます。Shift+クリックで費用の見積が出ます
+STR_WATERWAYS_TOOLBAR_BUILD_LOCKS_TOOLTIP                       :{BLACK}水門を建設します。Shift+クリックで費用の見積が出ます
 STR_WATERWAYS_TOOLBAR_BUILD_DEPOT_TOOLTIP                       :{BLACK}造船所を建設します(船舶の購入・修理施設になります)。Shift+クリックで費用の見積が出ます
 STR_WATERWAYS_TOOLBAR_BUILD_DOCK_TOOLTIP                        :{BLACK}埠頭を建設します。Ctrl+クリックで離れた停留施設との結合が可能です。Shift+クリックで費用の見積が出ます
 STR_WATERWAYS_TOOLBAR_BUOY_TOOLTIP                              :{BLACK}通過点として使えるブイを設置します。Shift+クリックで費用の見積が出ます
-STR_WATERWAYS_TOOLBAR_BUILD_AQUEDUCT_TOOLTIP                    :{BLACK}水路橋を建設します。Shiftを押しながら決定すると費用の見積が出ます
-STR_WATERWAYS_TOOLBAR_CREATE_LAKE_TOOLTIP                       :{BLACK}水域を作成します。{}通常操作では運河を建設しますが、海水位にある地域でCtrl+クリックするとその地域を水域にします
-STR_WATERWAYS_TOOLBAR_CREATE_RIVER_TOOLTIP                      :{BLACK}川を造成します。Ctrlで斜めに選択できます。
+STR_WATERWAYS_TOOLBAR_BUILD_AQUEDUCT_TOOLTIP                    :{BLACK}水路橋を建設します。Shift+クリックで費用の見積が出ます
+STR_WATERWAYS_TOOLBAR_CREATE_LAKE_TOOLTIP                       :{BLACK}運河を建設します。海水位でCtrl+クリックすると、その地域を水域にします
+STR_WATERWAYS_TOOLBAR_CREATE_RIVER_TOOLTIP                      :{BLACK}川を造成します。Ctrl+クリックで斜めに造成できます
 
 # Ship depot construction window
 STR_DEPOT_BUILD_SHIP_CAPTION                                    :{WHITE}造船所建設
@@ -2974,10 +3075,10 @@ STR_STATION_BUILD_NOISE                                         :{BLACK}騒音�
 
 # Landscaping toolbar
 STR_LANDSCAPING_TOOLBAR                                         :{WHITE}地形
-STR_LANDSCAPING_TOOLTIP_LOWER_A_CORNER_OF_LAND                  :{BLACK}土地の角を下げます。ドラッグで範囲選択すると最初に選択した土地の高度より一段低い高さに土地をならします。Ctrlで斜めに選択できます。またShiftを押しながら決定すると工事費用を見積もります
-STR_LANDSCAPING_TOOLTIP_RAISE_A_CORNER_OF_LAND                  :{BLACK}土地の角を上げます。ドラッグで範囲選択すると最初に選択した土地の高度より一段高い高さに土地をならします。Ctrlで斜めに選択できます。またShiftを押しながら決定すると工事費用を見積もります
-STR_LANDSCAPING_LEVEL_LAND_TOOLTIP                              :{BLACK}最初に選択した土地の高さに選択範囲をならします。Ctrlで斜めに選択できます。またShiftを押しながら決定すると工事費用を見積もります
-STR_LANDSCAPING_TOOLTIP_PURCHASE_LAND                           :{BLACK}将来用に土地を購入します。Ctrlで斜めに選択できます。Shiftを押しながら決定すると費用を見積もります
+STR_LANDSCAPING_TOOLTIP_LOWER_A_CORNER_OF_LAND                  :{BLACK}土地の角を下げます。ドラッグで範囲選択すると最初に選択した土地の高度より一段低い高さに土地をならします。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
+STR_LANDSCAPING_TOOLTIP_RAISE_A_CORNER_OF_LAND                  :{BLACK}土地の角を上げます。ドラッグで範囲選択すると最初に選択した土地の高度より一段高い高さに土地をならします。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
+STR_LANDSCAPING_LEVEL_LAND_TOOLTIP                              :{BLACK}最初に選択した土地の高さに選択範囲をならします。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
+STR_LANDSCAPING_TOOLTIP_PURCHASE_LAND                           :{BLACK}将来用に土地を購入します。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
 
 # Object construction window
 STR_OBJECT_BUILD_CAPTION                                        :{WHITE}オブジェクトを配置
@@ -2991,7 +3092,7 @@ STR_OBJECT_CLASS_TRNS                                           :電波塔
 STR_PLANT_TREE_CAPTION                                          :{WHITE}植林
 STR_PLANT_TREE_TOOLTIP                                          :{BLACK}植林する樹類を選択します。既に木がある場合は追加で植林されます
 STR_TREES_RANDOM_TYPE                                           :{BLACK}ランダムな樹類
-STR_TREES_RANDOM_TYPE_TOOLTIP                                   :{BLACK}ランダムな樹類で植林します。Ctrlで斜めに選択できます。Shift+クリックで費用を見積もります
+STR_TREES_RANDOM_TYPE_TOOLTIP                                   :{BLACK}ランダムな樹類で植林します。Ctrl+ドラッグで斜めに植林できます。Shift+クリックで費用の見積が出ます
 STR_TREES_RANDOM_TREES_BUTTON                                   :{BLACK}ランダムに広域植林
 STR_TREES_RANDOM_TREES_TOOLTIP                                  :{BLACK}地表全体にランダムに植林します
 STR_TREES_MODE_NORMAL_BUTTON                                    :{BLACK}普通
@@ -3003,17 +3104,20 @@ STR_TREES_MODE_FOREST_LG_TOOLTIP                                :{BLACK}風景�
 
 # Land generation window (SE)
 STR_TERRAFORM_TOOLBAR_LAND_GENERATION_CAPTION                   :{WHITE}地形の作成
-STR_TERRAFORM_TOOLTIP_PLACE_ROCKY_AREAS_ON_LANDSCAPE            :{BLACK}地表を岩石地帯にします
+STR_TERRAFORM_TOOLTIP_PLACE_ROCKY_AREAS_ON_LANDSCAPE            :{BLACK}地表を岩石地帯にします{}Ctrl+クリックで消去します
+STR_TERRAFORM_TOOLTIP_PLACE_ROUGH_AREAS_ON_LANDSCAPE            :{BLACK}地表を荒地にします{}Ctrl+クリックで消去します
 STR_TERRAFORM_TOOLTIP_DEFINE_DESERT_AREA                        :{BLACK}砂漠を作成します。{}Ctrl+クリックで消去します
 STR_TERRAFORM_TOOLTIP_INCREASE_SIZE_OF_LAND_AREA                :{BLACK}上げ下げするタイルサイズを拡大します
 STR_TERRAFORM_TOOLTIP_DECREASE_SIZE_OF_LAND_AREA                :{BLACK}上げ下げするタイルサイズを縮小します
+STR_TERRAFORM_TOOLTIP_LOWER_A_CORNER_OF_LAND                    :{BLACK}土地の角または範囲を下げます。タイルサイズが1x1の場合、ドラッグで範囲選択すると最初に選択した土地の高度より一段低い高さに土地をならします。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
+STR_TERRAFORM_TOOLTIP_RAISE_A_CORNER_OF_LAND                    :{BLACK}土地の角または範囲を上げます。タイルサイズが1x1の場合、ドラッグで範囲選択すると最初に選択した土地の高度より一段高い高さに土地をならします。Ctrl+ドラッグで斜めに範囲選択できます。Shift+クリックで費用の見積が出ます
 STR_TERRAFORM_TOOLTIP_GENERATE_RANDOM_LAND                      :{BLACK}ランダムな地形を作成します
 STR_TERRAFORM_SE_NEW_WORLD                                      :{BLACK}新規シナリオを作成
 STR_TERRAFORM_RESET_LANDSCAPE                                   :{BLACK}地形をリセット
-STR_TERRAFORM_RESET_LANDSCAPE_TOOLTIP                           :{BLACK}地図上の全社有不動産を撤去します
+STR_TERRAFORM_RESET_LANDSCAPE_TOOLTIP                           :{BLACK}マップ上の全社有不動産を撤去します
 
 STR_QUERY_RESET_LANDSCAPE_CAPTION                               :{WHITE}地形のリセット
-STR_RESET_LANDSCAPE_CONFIRMATION_TEXT                           :{WHITE}地図上の全社有不動産を撤去してもよろしいですか?
+STR_RESET_LANDSCAPE_CONFIRMATION_TEXT                           :{WHITE}マップ上の全社有不動産を撤去してもよろしいですか?
 
 # Town generation window (SE)
 STR_FOUND_TOWN_CAPTION                                          :{WHITE}街の建設
@@ -3022,7 +3126,9 @@ STR_FOUND_TOWN_NEW_TOWN_TOOLTIP                                 :{BLACK}新し�
 STR_FOUND_TOWN_RANDOM_TOWN_BUTTON                               :{BLACK}ランダムな街
 STR_FOUND_TOWN_RANDOM_TOWN_TOOLTIP                              :{BLACK}ランダムなところに街を建設します
 STR_FOUND_TOWN_MANY_RANDOM_TOWNS                                :{BLACK}多くのランダムな街
-STR_FOUND_TOWN_RANDOM_TOWNS_TOOLTIP                             :{BLACK}地図にたくさんの街を建設します
+STR_FOUND_TOWN_RANDOM_TOWNS_TOOLTIP                             :{BLACK}マップ上にたくさんの街を建設します
+STR_FOUND_TOWN_LOAD_FROM_FILE                                   :{BLACK}ファイルからロード
+STR_FOUND_TOWN_LOAD_FROM_FILE_TOOLTIP                           :{BLACK}JSON形式の街データをインポートします
 STR_FOUND_TOWN_EXPAND_ALL_TOWNS                                 :{BLACK}すべての街を成長
 STR_FOUND_TOWN_EXPAND_ALL_TOWNS_TOOLTIP                         :{BLACK}すべての街を少し成長させます
 
@@ -3041,8 +3147,13 @@ STR_FOUND_TOWN_INITIAL_SIZE_TOOLTIP                             :{BLACK}街の�
 STR_FOUND_TOWN_CITY                                             :{BLACK}都市
 STR_FOUND_TOWN_CITY_TOOLTIP                                     :{BLACK}都市は街に比べてより早く成長します。{}初期設定によりますが、人口は設立の時点で街よりも多くなります
 
+STR_FOUND_TOWN_EXPAND_MODE                                      :{YELLOW}街の拡大:
+STR_FOUND_TOWN_EXPAND_BUILDINGS                                 :建物
+STR_FOUND_TOWN_EXPAND_BUILDINGS_TOOLTIP                         :街の建物を増やします
+STR_FOUND_TOWN_EXPAND_ROADS                                     :道路
+STR_FOUND_TOWN_EXPAND_ROADS_TOOLTIP                             :街の道路を増やします
 
-STR_FOUND_TOWN_ROAD_LAYOUT                                      :{YELLOW}街の道路配置
+STR_FOUND_TOWN_ROAD_LAYOUT                                      :{YELLOW}街の道路配置:
 STR_FOUND_TOWN_SELECT_LAYOUT_TOOLTIP                            :{BLACK}この街の道路配置(区画)を決定します
 STR_FOUND_TOWN_SELECT_LAYOUT_ORIGINAL                           :{BLACK}オリジナル
 STR_FOUND_TOWN_SELECT_LAYOUT_BETTER_ROADS                       :{BLACK}改善版
@@ -3069,7 +3180,10 @@ STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_QUERY                   :{YELLOW}すべ�
 # Industry cargoes window
 STR_INDUSTRY_CARGOES_INDUSTRY_CAPTION                           :{WHITE}産業:{STRING}に関わる産業チェーン
 STR_INDUSTRY_CARGOES_CARGO_CAPTION                              :{WHITE}貨物:{STRING}に関わる産業チェーン
+STR_INDUSTRY_CARGOES_SOURCES                                    :原材料
+STR_INDUSTRY_CARGOES_DESTINATIONS                               :目的地
 STR_INDUSTRY_CARGOES_HOUSES                                     :{WHITE}街
+STR_INDUSTRY_CARGOES_ACCEPTS_PRODUCES_TOOLTIP                   :{STRING}{}受入れ: {CARGO_LIST}{}供給: {CARGO_LIST}
 STR_INDUSTRY_DISPLAY_CHAIN                                      :{BLACK}チェーンを表示
 STR_INDUSTRY_DISPLAY_CHAIN_TOOLTIP                              :{BLACK}貨物の供給元と受入れ産業を表示します
 STR_INDUSTRY_CARGOES_NOTIFY_SMALLMAP                            :{BLACK}小マップとリンク
@@ -3093,6 +3207,7 @@ STR_LAND_AREA_INFORMATION_RAIL_OWNER                            :{BLACK}線路�
 STR_LAND_AREA_INFORMATION_LOCAL_AUTHORITY                       :{BLACK}所属街域: {LTBLUE}{STRING}
 STR_LAND_AREA_INFORMATION_LOCAL_AUTHORITY_NONE                  :なし
 STR_LAND_AREA_INFORMATION_LANDINFO_COORDS                       :{BLACK}座標: {LTBLUE}{NUM} x {NUM} x {NUM}
+STR_LAND_AREA_INFORMATION_LANDINFO_INDEX                        :{BLACK}タイル番号: {LTBLUE}{NUM} ({HEX})
 STR_LAND_AREA_INFORMATION_BUILD_DATE                            :{BLACK}建設年: {LTBLUE}{DATE_LONG}
 STR_LAND_AREA_INFORMATION_STATION_CLASS                         :{BLACK}駅の種類: {LTBLUE}{STRING}
 STR_LAND_AREA_INFORMATION_STATION_TYPE                          :{BLACK}駅の種類: {LTBLUE}{STRING}
@@ -3102,12 +3217,14 @@ STR_LAND_AREA_INFORMATION_AIRPORTTILE_NAME                      :{BLACK}空港�
 STR_LAND_AREA_INFORMATION_NEWGRF_NAME                           :{BLACK}NewGRF: {LTBLUE}{STRING}
 STR_LAND_AREA_INFORMATION_CARGO_ACCEPTED                        :{BLACK}受入れ貨物: {LTBLUE}{STRING}
 STR_LAND_AREA_INFORMATION_CARGO_EIGHTS                          :({COMMA}/8 {STRING})
-STR_LANG_AREA_INFORMATION_RAIL_TYPE                             : {BLACK}線路の種類: {LTBLUE}{STRING}
+STR_LANG_AREA_INFORMATION_RAIL_TYPE                             :{BLACK}線路の種類: {LTBLUE}{STRING}
 STR_LANG_AREA_INFORMATION_ROAD_TYPE                             :{BLACK}道路の種類: {LTBLUE}{STRING}
-STR_LANG_AREA_INFORMATION_TRAM_TYPE                             :{BLACK}路面軌道の種類: {LTBLUE}{STRING}
+STR_LANG_AREA_INFORMATION_TRAM_TYPE                             :{BLACK}軌道の種類: {LTBLUE}{STRING}
 STR_LANG_AREA_INFORMATION_RAIL_SPEED_LIMIT                      :{BLACK}線路の制限速度: {LTBLUE}{VELOCITY}
 STR_LANG_AREA_INFORMATION_ROAD_SPEED_LIMIT                      :{BLACK}道路の最高速度: {LTBLUE}{VELOCITY}
-STR_LANG_AREA_INFORMATION_TRAM_SPEED_LIMIT                      :{BLACK}トラムの制限速度：{LTBLUE} {VELOCITY}
+STR_LANG_AREA_INFORMATION_TRAM_SPEED_LIMIT                      :{BLACK}軌道の制限速度: {LTBLUE}{VELOCITY}
+STR_LAND_AREA_INFORMATION_TOWN_CAN_UPGRADE                      :{BLACK}街による建て替え: {LTBLUE}はい
+STR_LAND_AREA_INFORMATION_TOWN_CANNOT_UPGRADE                   :{BLACK}街による建て替え: {LTBLUE}いいえ
 
 # Description of land area of different tiles
 STR_LAI_CLEAR_DESCRIPTION_ROCKS                                 :岩石
@@ -3116,30 +3233,33 @@ STR_LAI_CLEAR_DESCRIPTION_BARE_LAND                             :裸地
 STR_LAI_CLEAR_DESCRIPTION_GRASS                                 :草地
 STR_LAI_CLEAR_DESCRIPTION_FIELDS                                :耕作地
 STR_LAI_CLEAR_DESCRIPTION_DESERT                                :砂漠
+STR_LAI_CLEAR_DESCRIPTION_SNOWY_ROCKS                           :岩石 (積雪)
+STR_LAI_CLEAR_DESCRIPTION_SNOWY_ROUGH_LAND                      :荒地 (積雪)
+STR_LAI_CLEAR_DESCRIPTION_SNOWY_GRASS                           :草地 (積雪)
 
-STR_LAI_RAIL_DESCRIPTION_TRACK                                  :鉄道 (非電化) 線路
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_SIGNALS              :鉄道 (非電化) 信号付線路 (閉塞)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRESIGNALS                  :鉄道 (非電化) 信号付線路 (入口)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXITSIGNALS                 :鉄道 (非電化) 信号付線路 (出口)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBOSIGNALS                :鉄道 (非電化) 信号付線路 (コンボ)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PBSSIGNALS                  :鉄道 (非電化) 信号付線路 (パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NOENTRYSIGNALS              :鉄道 (非電化) 信号付線路 (一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_PRESIGNALS           :鉄道 (非電化) 信号付線路 (閉塞+入口)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_EXITSIGNALS          :鉄道 (非電化) 信号付線路 (閉塞+出口)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_COMBOSIGNALS         :鉄道 (非電化) 信号付線路 (閉塞+コンボ)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_PBSSIGNALS           :鉄道 (非電化) 信号付線路 (閉塞+パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_NOENTRYSIGNALS       :鉄道 (非電化) 信号付線路 (閉塞+一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_EXITSIGNALS             :鉄道 (非電化) 信号付線路 (入口+出口)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_COMBOSIGNALS            :鉄道 (非電化) 信号付線路 (入口+コンボ)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_PBSSIGNALS              :鉄道 (非電化) 信号付線路 (入口+パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_NOENTRYSIGNALS          :鉄道 (非電化) 信号付線路 (入口+一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_COMBOSIGNALS           :鉄道 (非電化) 信号付線路 (出口+コンボ)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_PBSSIGNALS             :鉄道 (非電化) 信号付線路 (出口+パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_NOENTRYSIGNALS         :鉄道 (非電化) 信号付線路 (出口+一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBO_PBSSIGNALS            :鉄道 (非電化) 信号付線路 (コンボ+パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBO_NOENTRYSIGNALS        :鉄道 (非電化) 信号付線路 (コンボ+一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PBS_NOENTRYSIGNALS          :鉄道 (非電化) 信号付線路 (パス+一方通行パス)
-STR_LAI_RAIL_DESCRIPTION_TRAIN_DEPOT                            :鉄道 (非電化) 列車庫
+STR_LAI_RAIL_DESCRIPTION_TRACK                                  :鉄道線路
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_SIGNALS              :鉄道信号付線路 (閉塞)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRESIGNALS                  :鉄道信号付線路 (入口)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXITSIGNALS                 :鉄道信号付線路 (出口)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBOSIGNALS                :鉄道信号付線路 (コンボ)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PBSSIGNALS                  :鉄道信号付線路 (パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NOENTRYSIGNALS              :鉄道信号付線路 (一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_PRESIGNALS           :鉄道信号付線路 (閉塞+入口)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_EXITSIGNALS          :鉄道信号付線路 (閉塞+出口)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_COMBOSIGNALS         :鉄道信号付線路 (閉塞+コンボ)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_PBSSIGNALS           :鉄道信号付線路 (閉塞+パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_NORMAL_NOENTRYSIGNALS       :鉄道信号付線路 (閉塞+一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_EXITSIGNALS             :鉄道信号付線路 (入口+出口)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_COMBOSIGNALS            :鉄道信号付線路 (入口+コンボ)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_PBSSIGNALS              :鉄道信号付線路 (入口+パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PRE_NOENTRYSIGNALS          :鉄道信号付線路 (入口+一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_COMBOSIGNALS           :鉄道信号付線路 (出口+コンボ)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_PBSSIGNALS             :鉄道信号付線路 (出口+パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_EXIT_NOENTRYSIGNALS         :鉄道信号付線路 (出口+一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBO_PBSSIGNALS            :鉄道信号付線路 (コンボ+パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_COMBO_NOENTRYSIGNALS        :鉄道信号付線路 (コンボ+一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRACK_WITH_PBS_NOENTRYSIGNALS          :鉄道信号付線路 (パス+一方通行パス)
+STR_LAI_RAIL_DESCRIPTION_TRAIN_DEPOT                            :鉄道列車庫
 
 STR_LAI_ROAD_DESCRIPTION_ROAD                                   :道路
 STR_LAI_ROAD_DESCRIPTION_ROAD_WITH_STREETLIGHTS                 :街灯付道路
@@ -3162,7 +3282,7 @@ STR_LAI_STATION_DESCRIPTION_TRUCK_LOADING_AREA                  :荷役所
 STR_LAI_STATION_DESCRIPTION_BUS_STATION                         :バス停
 STR_LAI_STATION_DESCRIPTION_SHIP_DOCK                           :埠頭
 STR_LAI_STATION_DESCRIPTION_BUOY                                :ブイ
-STR_LAI_STATION_DESCRIPTION_WAYPOINT                            :中継駅
+STR_LAI_STATION_DESCRIPTION_WAYPOINT                            :中継点
 
 STR_LAI_WATER_DESCRIPTION_WATER                                 :水域
 STR_LAI_WATER_DESCRIPTION_CANAL                                 :運河
@@ -3170,6 +3290,8 @@ STR_LAI_WATER_DESCRIPTION_LOCK                                  :水門
 STR_LAI_WATER_DESCRIPTION_RIVER                                 :川
 STR_LAI_WATER_DESCRIPTION_COAST_OR_RIVERBANK                    :海岸/川岸
 STR_LAI_WATER_DESCRIPTION_SHIP_DEPOT                            :造船所
+STR_LAI_WATER_DESCRIPTION_WATER_ROCKS                           :岩石
+STR_LAI_WATER_DESCRIPTION_COAST_ROCKS                           :岩石 (海岸/川岸)
 
 # Industries come directly from their industry names
 
@@ -3210,36 +3332,36 @@ STR_FRAMERATE_CAPTION                                           :{WHITE}フレ�
 STR_FRAMERATE_CAPTION_SMALL                                     :{STRING}{WHITE} ({DECIMAL}x)
 STR_FRAMERATE_RATE_GAMELOOP                                     :{BLACK}シミュレーションレート: {STRING}
 STR_FRAMERATE_RATE_GAMELOOP_TOOLTIP                             :{BLACK}一秒あたりに計算されるゲームのティック数。
-STR_FRAMERATE_RATE_BLITTER                                      :{BLACK}グラフィックフレームレート：{STRING}
+STR_FRAMERATE_RATE_BLITTER                                      :{BLACK}グラフィックフレームレート: {STRING}
 STR_FRAMERATE_RATE_BLITTER_TOOLTIP                              :{BLACK}一秒あたりに描写されるフレームの数
-STR_FRAMERATE_SPEED_FACTOR                                      :{BLACK}現在のゲーム速度：{DECIMAL} x
+STR_FRAMERATE_SPEED_FACTOR                                      :{BLACK}現在のゲーム速度: {DECIMAL} x
 STR_FRAMERATE_SPEED_FACTOR_TOOLTIP                              :{BLACK}通常の速度に比べたゲーム進行速度の加速率
 STR_FRAMERATE_CURRENT                                           :{WHITE}現在
 STR_FRAMERATE_AVERAGE                                           :{WHITE}平均
 STR_FRAMERATE_MEMORYUSE                                         :{WHITE}メモリ
-STR_FRAMERATE_DATA_POINTS                                       :{BLACK} {COMMA}測定に基づくデータ
+STR_FRAMERATE_DATA_POINTS                                       :{BLACK}{COMMA}の測定に基づくデータ
 STR_FRAMERATE_MS_GOOD                                           :{LTBLUE}{DECIMAL} ms
-STR_FRAMERATE_MS_WARN                                           :{YELLOW} {DECIMAL} ms
+STR_FRAMERATE_MS_WARN                                           :{YELLOW}{DECIMAL} ms
 STR_FRAMERATE_MS_BAD                                            :{RED}{DECIMAL} ms
 STR_FRAMERATE_FPS_GOOD                                          :{LTBLUE}{DECIMAL} フレーム/秒
-STR_FRAMERATE_FPS_WARN                                          :{YELLOW} {DECIMAL}フレーム/秒
-STR_FRAMERATE_FPS_BAD                                           :{RED} {DECIMAL}FPS
+STR_FRAMERATE_FPS_WARN                                          :{YELLOW}{DECIMAL} フレーム/秒
+STR_FRAMERATE_FPS_BAD                                           :{RED}{DECIMAL} フレーム/秒
 STR_FRAMERATE_BYTES_GOOD                                        :{LTBLUE}{BYTES}
 STR_FRAMERATE_GRAPH_MILLISECONDS                                :{TINY_FONT}{COMMA} ms
 STR_FRAMERATE_GRAPH_SECONDS                                     :{TINY_FONT}{COMMA} s
 
 ###length 15
-STR_FRAMERATE_GAMELOOP                                          :{BLACK}ゲームループの合計：
-STR_FRAMERATE_GL_ECONOMY                                        :{BLACK}貨物の取り扱い：
-STR_FRAMERATE_GL_TRAINS                                         :{BLACK} 鉄道車両のティック:
-STR_FRAMERATE_GL_ROADVEHS                                       :{BLACK} 自動車ティック:
-STR_FRAMERATE_GL_SHIPS                                          :{BLACK}船舶のティック数:
-STR_FRAMERATE_GL_AIRCRAFT                                       :{BLACK}航空機ティック:
-STR_FRAMERATE_GL_LANDSCAPE                                      :{BLACK}世界のティック：
+STR_FRAMERATE_GAMELOOP                                          :{BLACK}ゲームループの合計:
+STR_FRAMERATE_GL_ECONOMY                                        :{BLACK} 貨物の取り扱い:
+STR_FRAMERATE_GL_TRAINS                                         :{BLACK} 列車のティック:
+STR_FRAMERATE_GL_ROADVEHS                                       :{BLACK} 車両のティック:
+STR_FRAMERATE_GL_SHIPS                                          :{BLACK} 船舶のティック:
+STR_FRAMERATE_GL_AIRCRAFT                                       :{BLACK} 航空機のティック:
+STR_FRAMERATE_GL_LANDSCAPE                                      :{BLACK} 世界のティック:
 STR_FRAMERATE_GL_LINKGRAPH                                      :{BLACK} リンクグラフの遅延:
-STR_FRAMERATE_DRAWING                                           :{BLACK}グラフィックレンダリング：
-STR_FRAMERATE_DRAWING_VIEWPORTS                                 :{BLACK}世界のビューポート:
-STR_FRAMERATE_VIDEO                                             :{BLACK}ビデオ出力：
+STR_FRAMERATE_DRAWING                                           :{BLACK}グラフィックレンダリング:
+STR_FRAMERATE_DRAWING_VIEWPORTS                                 :{BLACK} 世界のビューポート:
+STR_FRAMERATE_VIDEO                                             :{BLACK}ビデオ出力:
 STR_FRAMERATE_SOUND                                             :{BLACK}サウンドミキサー:
 STR_FRAMERATE_ALLSCRIPTS                                        :{BLACK} ゲームスクリプト・AIの合計:
 STR_FRAMERATE_GAMESCRIPT                                        :{BLACK} ゲームスクリプト:
@@ -3248,16 +3370,16 @@ STR_FRAMERATE_AI                                                :{BLACK} AI {NUM
 ###length 15
 STR_FRAMETIME_CAPTION_GAMELOOP                                  :ゲームループ
 STR_FRAMETIME_CAPTION_GL_ECONOMY                                :貨物の取り扱い
-STR_FRAMETIME_CAPTION_GL_TRAINS                                 :切符
-STR_FRAMETIME_CAPTION_GL_ROADVEHS                               :車両のティック数
-STR_FRAMETIME_CAPTION_GL_SHIPS                                  :船舶のティック数
-STR_FRAMETIME_CAPTION_GL_AIRCRAFT                               :航空機ティック
-STR_FRAMETIME_CAPTION_GL_LANDSCAPE                              :ワールドティック
+STR_FRAMETIME_CAPTION_GL_TRAINS                                 :列車のティック
+STR_FRAMETIME_CAPTION_GL_ROADVEHS                               :車両のティック
+STR_FRAMETIME_CAPTION_GL_SHIPS                                  :船舶のティック
+STR_FRAMETIME_CAPTION_GL_AIRCRAFT                               :航空機のティック
+STR_FRAMETIME_CAPTION_GL_LANDSCAPE                              :世界のティック
 STR_FRAMETIME_CAPTION_GL_LINKGRAPH                              :リンクグラフの遅延
 STR_FRAMETIME_CAPTION_DRAWING                                   :グラフィックレンダリング
-STR_FRAMETIME_CAPTION_DRAWING_VIEWPORTS                         :ワールドビューポートレンダリング
+STR_FRAMETIME_CAPTION_DRAWING_VIEWPORTS                         :世界のビューポートレンダリング
 STR_FRAMETIME_CAPTION_VIDEO                                     :ビデオ出力
-STR_FRAMETIME_CAPTION_SOUND                                     :サウンドミキシング
+STR_FRAMETIME_CAPTION_SOUND                                     :サウンドミキサー
 STR_FRAMETIME_CAPTION_ALLSCRIPTS                                :ゲームスクリプト・AIの合計
 STR_FRAMETIME_CAPTION_GAMESCRIPT                                :ゲームスクリプト
 STR_FRAMETIME_CAPTION_AI                                        :AI {NUM} {STRING}
@@ -3270,6 +3392,7 @@ STR_SAVELOAD_SAVE_SCENARIO                                      :{WHITE}シナ�
 STR_SAVELOAD_LOAD_SCENARIO                                      :{WHITE}シナリオを開く
 STR_SAVELOAD_LOAD_HEIGHTMAP                                     :{WHITE}ハイトマップを開く
 STR_SAVELOAD_SAVE_HEIGHTMAP                                     :{WHITE}ハイトマップを保存
+STR_SAVELOAD_LOAD_TOWN_DATA                                     :{WHITE}街データを開く
 STR_SAVELOAD_HOME_BUTTON_TOOLTIP                                :{BLACK}デフォルトの保存先フォルダへジャンプするにはここをクリックします
 STR_SAVELOAD_BYTES_FREE                                         :{BLACK}{BYTES} 使用可能
 STR_SAVELOAD_LIST_TOOLTIP                                       :{BLACK}ドライブ、フォルダ、ゲームファイルのリスト
@@ -3281,6 +3404,10 @@ STR_SAVELOAD_SAVE_TOOLTIP                                       :{BLACK}指定�
 STR_SAVELOAD_LOAD_BUTTON                                        :{BLACK}ロード
 STR_SAVELOAD_LOAD_TOOLTIP                                       :{BLACK}ロードするゲームを選びます
 STR_SAVELOAD_LOAD_HEIGHTMAP_TOOLTIP                             :{BLACK}選択されたハイトマップをロード
+STR_SAVELOAD_LOAD_TOWN_DATA_TOOLTIP                             :{BLACK}選択された街データをロード
+STR_SAVELOAD_NEW_DIRECTORY_BUTTON                               :{BLACK}新しいフォルダ
+STR_SAVELOAD_NEW_DIRECTORY_TOOLTIP                              :{BLACK}現在の場所に新しいフォルダを作成します
+STR_SAVELOAD_NEW_DIRECTORY_QUERY_CAPTION                        :{WHITE}新しいフォルダの名前を入力してください
 STR_SAVELOAD_DETAIL_CAPTION                                     :{BLACK}ゲームの詳細
 STR_SAVELOAD_DETAIL_NOT_AVAILABLE                               :{BLACK}― 情報なし ―
 STR_SAVELOAD_DETAIL_COMPANY_INDEX                               :{SILVER}{COMMA}: {WHITE}{STRING}
@@ -3288,6 +3415,8 @@ STR_SAVELOAD_DETAIL_GRFSTATUS                                   :{SILVER}NewGRF:
 STR_SAVELOAD_FILTER_TITLE                                       :{BLACK}フィルター:
 STR_SAVELOAD_OVERWRITE_TITLE                                    :{WHITE}ファイルを上書きする
 STR_SAVELOAD_OVERWRITE_WARNING                                  :{YELLOW}既存のファイルを上書きしてもよろしいですか？
+STR_SAVELOAD_DELETE_TITLE                                       :{WHITE}ファイルの削除
+STR_SAVELOAD_DELETE_WARNING                                     :{YELLOW}本当にこのファイルを削除してもよろしいですか?
 STR_SAVELOAD_DIRECTORY                                          :{STRING} (ディレクトリ)
 STR_SAVELOAD_PARENT_DIRECTORY                                   :{STRING} (親ディレクトリ)
 
@@ -3295,31 +3424,38 @@ STR_SAVELOAD_OSKTITLE                                           :{BLACK}保存�
 
 # World generation
 STR_MAPGEN_WORLD_GENERATION_CAPTION                             :{WHITE}地域設定
-STR_MAPGEN_MAPSIZE                                              :{BLACK}地図サイズ:
-STR_MAPGEN_MAPSIZE_TOOLTIP                                      :{BLACK}生成する地図のサイズです。実際にはこのサイズより少し小さくなります
+STR_MAPGEN_MAPSIZE                                              :{BLACK}マップサイズ:
+STR_MAPGEN_MAPSIZE_TOOLTIP                                      :{BLACK}生成するマップのサイズです。実際にはこのサイズより少し小さくなります
 STR_MAPGEN_BY                                                   :{BLACK}×
 STR_MAPGEN_NUMBER_OF_TOWNS                                      :{BLACK}街数:
+STR_MAPGEN_NUMBER_OF_TOWNS_TOOLTIP                              :{BLACK}街の密度を選択するか、任意の数値を入力してください
 STR_MAPGEN_TOWN_NAME_LABEL                                      :{BLACK}街の名前:
 STR_MAPGEN_TOWN_NAME_DROPDOWN_TOOLTIP                           :{BLACK}街名のスタイルを選択します
 STR_MAPGEN_DATE                                                 :{BLACK}日付:
+STR_MAPGEN_DATE_TOOLTIP                                         :{BLACK}開始日付を選択します
 STR_MAPGEN_NUMBER_OF_INDUSTRIES                                 :{BLACK}産業数:
-STR_MAPGEN_HEIGHTMAP_HEIGHT                                     :{BLACK}最高峰:
+STR_MAPGEN_NUMBER_OF_INDUSTRIES_TOOLTIP                         :{BLACK}産業の密度を選択するか、任意の数値を入力してください
+STR_MAPGEN_HEIGHTMAP_HEIGHT                                     :{BLACK}最高高度:
+STR_MAPGEN_HEIGHTMAP_HEIGHT_TOOLTIP                             :{BLACK}ゲームが生成する最高高度を、海水位基準で指定してください
 STR_MAPGEN_HEIGHTMAP_HEIGHT_UP_TOOLTIP                          :{BLACK}マップの最高峰の値を1増やします
 STR_MAPGEN_HEIGHTMAP_HEIGHT_DOWN_TOOLTIP                        :{BLACK}マップの最高峰の値を1減らします
 STR_MAPGEN_SNOW_COVERAGE                                        :{BLACK}降雪量:
 STR_MAPGEN_SNOW_COVERAGE_UP_TOOLTIP                             :{BLACK}積雪量を10%増やします
-STR_MAPGEN_SNOW_COVERAGE_DOWN_TOOLTIP                           :{BLACK}積雪量を10％減らします
-STR_MAPGEN_SNOW_COVERAGE_TEXT                                   :{BLACK} {NUM}％
+STR_MAPGEN_SNOW_COVERAGE_DOWN_TOOLTIP                           :{BLACK}積雪量を10%減らします
+STR_MAPGEN_SNOW_COVERAGE_TEXT                                   :{BLACK}{NUM}%
 STR_MAPGEN_DESERT_COVERAGE                                      :{BLACK}砂漠の範囲:
-STR_MAPGEN_DESERT_COVERAGE_UP_TOOLTIP                           :{BLACK}砂漠の範囲を10％増やします
-STR_MAPGEN_DESERT_COVERAGE_DOWN_TOOLTIP                         :{BLACK}砂漠の範囲を10％減らします
+STR_MAPGEN_DESERT_COVERAGE_UP_TOOLTIP                           :{BLACK}砂漠の範囲を10%増やします
+STR_MAPGEN_DESERT_COVERAGE_DOWN_TOOLTIP                         :{BLACK}砂漠の範囲を10%減らします
 STR_MAPGEN_DESERT_COVERAGE_TEXT                                 :{BLACK}{NUM}%
 STR_MAPGEN_TERRAIN_TYPE                                         :{BLACK}地形種類:
+STR_MAPGEN_AVERAGE_HEIGHT                                       :{BLACK}平均標高:
 STR_MAPGEN_SEA_LEVEL                                            :{BLACK}海水位:
-STR_MAPGEN_QUANTITY_OF_RIVERS                                   :{BLACK}河川:
-STR_MAPGEN_SMOOTHNESS                                           :{BLACK}地形のなだらかさ:
-STR_MAPGEN_VARIETY                                              :{BLACK}地形の地域性:
+STR_MAPGEN_SEA_LEVEL_TOOLTIP                                    :{BLACK}海面の高さを選択します
+STR_MAPGEN_QUANTITY_OF_RIVERS                                   :{BLACK}川の数:
+STR_MAPGEN_SMOOTHNESS                                           :{BLACK}地形の起伏:
+STR_MAPGEN_VARIETY                                              :{BLACK}地形特徴の分布:
 STR_MAPGEN_GENERATE                                             :{WHITE}作成
+STR_MAPGEN_GENERATE_TOOLTIP                                     :{BLACK}世界を創造してOpenTTDをプレイしよう!
 STR_MAPGEN_NEWGRF_SETTINGS                                      :{BLACK}NewGRF設定
 STR_MAPGEN_NEWGRF_SETTINGS_TOOLTIP                              :{BLACK}NewGRFの設定を表示
 STR_MAPGEN_AI_SETTINGS                                          :{BLACK}AI設定
@@ -3328,7 +3464,7 @@ STR_MAPGEN_GS_SETTINGS                                          :{BLACK}ゲー�
 STR_MAPGEN_GS_SETTINGS_TOOLTIP                                  :{BLACK}ゲームスクリプトの設定を表示
 
 ###length 21
-STR_MAPGEN_TOWN_NAME_ORIGINAL_ENGLISH                           :イギリス
+STR_MAPGEN_TOWN_NAME_ORIGINAL_ENGLISH                           :イギリス(オリジナル)
 STR_MAPGEN_TOWN_NAME_FRENCH                                     :フランス
 STR_MAPGEN_TOWN_NAME_GERMAN                                     :ドイツ
 STR_MAPGEN_TOWN_NAME_ADDITIONAL_ENGLISH                         :イギリス(追加)
@@ -3348,25 +3484,33 @@ STR_MAPGEN_TOWN_NAME_SWISS                                      :スイス
 STR_MAPGEN_TOWN_NAME_DANISH                                     :デンマーク
 STR_MAPGEN_TOWN_NAME_TURKISH                                    :トルコ
 STR_MAPGEN_TOWN_NAME_ITALIAN                                    :イタリア
-STR_MAPGEN_TOWN_NAME_CATALAN                                    :カタラン
+STR_MAPGEN_TOWN_NAME_CATALAN                                    :カタルーニャ
 
 # Strings for map borders at game generation
-STR_MAPGEN_BORDER_TYPE                                          :{BLACK}地図端:
+STR_MAPGEN_BORDER_TYPE                                          :{BLACK}マップ端:
+STR_MAPGEN_BORDER_TYPE_TOOLTIP                                  :{BLACK}ゲーム世界のマップの端を選択します
 STR_MAPGEN_NORTHWEST                                            :{BLACK}北西
 STR_MAPGEN_NORTHEAST                                            :{BLACK}北東
 STR_MAPGEN_SOUTHEAST                                            :{BLACK}南東
 STR_MAPGEN_SOUTHWEST                                            :{BLACK}南西
+STR_MAPGEN_NORTHWEST_TOOLTIP                                    :北西側のマップ端を水域または自由形成に切り替える
+STR_MAPGEN_NORTHEAST_TOOLTIP                                    :北東側のマップ端を水域または自由形成に切り替える
+STR_MAPGEN_SOUTHEAST_TOOLTIP                                    :南東側のマップ端を水域または自由形成に切り替える
+STR_MAPGEN_SOUTHWEST_TOOLTIP                                    :南西側のマップ端を水域または自由形成に切り替える
 STR_MAPGEN_BORDER_FREEFORM                                      :{BLACK}自由形成
 STR_MAPGEN_BORDER_WATER                                         :{BLACK}水域
 STR_MAPGEN_BORDER_RANDOM                                        :{BLACK}ランダム
 
 ###length 3
-STR_MAPGEN_BORDER_RANDOMIZE                                     :{BLACK}ランダム設定
-STR_MAPGEN_BORDER_MANUAL                                        :{BLACK}手動設定
+STR_MAPGEN_BORDER_RANDOMIZE                                     :ランダム設定
+STR_MAPGEN_BORDER_MANUAL                                        :手動設定
+STR_MAPGEN_BORDER_INFINITE_WATER                                :無限に続く水域
 
 STR_MAPGEN_HEIGHTMAP_ROTATION                                   :{BLACK}ハイトマップの回転:
 STR_MAPGEN_HEIGHTMAP_NAME                                       :{BLACK}ハイトマップ名:
+STR_MAPGEN_HEIGHTMAP_NAME_TOOLTIP                               :{BLACK}ハイトマップ画像のファイル名
 STR_MAPGEN_HEIGHTMAP_SIZE_LABEL                                 :{BLACK}サイズ:
+STR_MAPGEN_HEIGHTMAP_SIZE_LABEL_TOOLTIP                         :{BLACK}ソースとなるハイトマップ画像のサイズ。最良の結果を得るには、各辺の長さをOpenTTDで利用可能なマップサイズ(256,512,1024など)と一致させる必要があります。
 STR_MAPGEN_HEIGHTMAP_SIZE                                       :{ORANGE}{NUM} × {NUM}
 
 STR_MAPGEN_TERRAIN_TYPE_QUERY_CAPT                              :{WHITE}ターゲットの最高の高さ
@@ -3381,6 +3525,7 @@ STR_SE_MAPGEN_FLAT_WORLD                                        :{WHITE}平地�
 STR_SE_MAPGEN_FLAT_WORLD_TOOLTIP                                :{BLACK}全域が平地のマップを作成します
 STR_SE_MAPGEN_RANDOM_LAND                                       :{WHITE}ランダムマップ
 STR_SE_MAPGEN_FLAT_WORLD_HEIGHT                                 :{BLACK}平地マップの高度:
+STR_SE_MAPGEN_FLAT_WORLD_HEIGHT_TOOLTIP                         :{BLACK}平地の海抜高度を選択してください
 STR_SE_MAPGEN_FLAT_WORLD_HEIGHT_DOWN_TOOLTIP                    :{BLACK}平地高度を下げる
 STR_SE_MAPGEN_FLAT_WORLD_HEIGHT_UP_TOOLTIP                      :{BLACK}平地高度を上げる
 
@@ -3394,8 +3539,12 @@ STR_GENERATION_ABORT_MESSAGE                                    :{YELLOW}マッ�
 STR_GENERATION_PROGRESS                                         :{WHITE}{NUM}%完了
 STR_GENERATION_PROGRESS_NUM                                     :{BLACK}{NUM}/{NUM}
 STR_GENERATION_WORLD_GENERATION                                 :{BLACK}マップ生成
+STR_GENERATION_LANDSCAPE_GENERATION                             :{BLACK}地形を生成中
 STR_GENERATION_RIVER_GENERATION                                 :{BLACK}河川を生成中
 STR_GENERATION_CLEARING_TILES                                   :{BLACK}岩石/荒地を設定中
+STR_GENERATION_TOWN_GENERATION                                  :{BLACK}街を配置中
+STR_GENERATION_LAND_INDUSTRY_GENERATION                         :{BLACK}陸上の産業施設を配置中
+STR_GENERATION_WATER_INDUSTRY_GENERATION                        :{BLACK}海上の産業施設を配置中
 STR_GENERATION_OBJECT_GENERATION                                :{BLACK}灯台/電波塔配置中
 STR_GENERATION_TREE_GENERATION                                  :{BLACK}植林中
 STR_GENERATION_SETTINGUP_GAME                                   :{BLACK}ゲームを設定中
@@ -3403,7 +3552,12 @@ STR_GENERATION_PREPARING_TILELOOP                               :{BLACK}タイ�
 STR_GENERATION_PREPARING_SCRIPT                                 :{BLACK}スクリプト実行中
 STR_GENERATION_PREPARING_GAME                                   :{BLACK}ゲームを準備中
 
+STR_TOWN_DATA_ERROR_LOAD_FAILED                                 :街データの読み込みに失敗しました
+STR_TOWN_DATA_ERROR_JSON_FORMATTED_INCORRECTLY                  :JSONファイルのフォーマットが正しくありません
+STR_TOWN_DATA_ERROR_TOWN_FORMATTED_INCORRECTLY                  :{STRING} データの形式が正しくありません
+STR_TOWN_DATA_ERROR_BAD_COORDINATE                              :{STRING} 座標の形式が正しくありません。ハイトマップの全体サイズに対する割合として、0～1の範囲で指定する必要があります
 
+STR_TOWN_DATA_ERROR_FAILED_TO_FOUND_TOWN                        :{NUM}個の街を配置するのに適した場所が見つかりませんでした。代わりに予定地に標識を設置しました
 
 # NewGRF settings
 STR_NEWGRF_SETTINGS_CAPTION                                     :{WHITE}NewGRF設定
@@ -3467,6 +3621,7 @@ STR_SAVE_PRESET_SAVE                                            :{BLACK}セー�
 STR_SAVE_PRESET_SAVE_TOOLTIP                                    :{BLACK}現在選択している名前でプリセットを保存します
 
 # NewGRF parameters window
+STR_BASEGRF_PARAMETERS_CAPTION                                  :{WHITE}基本グラフィックパラメータの変更
 STR_NEWGRF_PARAMETERS_CAPTION                                   :{WHITE}NewGRFパラメータの変更
 STR_NEWGRF_PARAMETERS_RESET                                     :{BLACK}リセット
 STR_NEWGRF_PARAMETERS_RESET_TOOLTIP                             :{BLACK}全パラメータを標準値に変更する
@@ -3482,6 +3637,7 @@ STR_NEWGRF_INSPECT_PARENT_TOOLTIP                               :{BLACK}派生�
 STR_NEWGRF_INSPECT_CAPTION_OBJECT_AT                            :{1:HEX}の{0:STRING}
 STR_NEWGRF_INSPECT_CAPTION_OBJECT_AT_OBJECT                     :オブジェクト
 STR_NEWGRF_INSPECT_CAPTION_OBJECT_AT_RAIL_TYPE                  :線路の種類
+STR_NEWGRF_INSPECT_CAPTION_OBJECT_AT_ROAD_TYPE                  :道路の種類
 
 STR_NEWGRF_INSPECT_QUERY_CAPTION                                :{WHITE}NewGRFの可変60+xパラメーター (16進)
 
@@ -3497,6 +3653,7 @@ STR_SPRITE_ALIGNER_PREVIOUS_BUTTON                              :{BLACK}前の�
 STR_SPRITE_ALIGNER_PREVIOUS_TOOLTIP                             :{BLACK}前のノーマルスプライトに戻ります。始端と終端は連続しているものとみなし、疑似/リカラー/フォントスプライトはスキップします
 STR_SPRITE_ALIGNER_SPRITE_TOOLTIP                               :{BLACK}現在選択されているスプライトの代表絵を示します。この配列はスプライトを描画するときには無視されます
 STR_SPRITE_ALIGNER_MOVE_TOOLTIP                                 :{BLACK}X・Yオフセットを変更し、スプライトを移動します
+STR_SPRITE_ALIGNER_SPRITE                                       :{STRING}:{NUM}
 
 ###length 2
 STR_SPRITE_ALIGNER_CENTRE_OFFSET                                :{BLACK}オフセット中心
@@ -3504,10 +3661,10 @@ STR_SPRITE_ALIGNER_CENTRE_SPRITE                                :{BLACK}スプ�
 
 STR_SPRITE_ALIGNER_CROSSHAIR                                    :{BLACK}十字
 
-STR_SPRITE_ALIGNER_RESET_BUTTON                                 :{BLACK} 相対値リセット
-STR_SPRITE_ALIGNER_RESET_TOOLTIP                                :{BLACK} 現在の相対オフセットをリセットします。
+STR_SPRITE_ALIGNER_RESET_BUTTON                                 :{BLACK}相対値リセット
+STR_SPRITE_ALIGNER_RESET_TOOLTIP                                :{BLACK}現在の相対オフセットをリセットします。
 STR_SPRITE_ALIGNER_OFFSETS_ABS                                  :{BLACK}Xオフセット : {NUM},Yオフセット : {NUM} (絶対値)
-STR_SPRITE_ALIGNER_OFFSETS_REL                                  : {BLACK}X オフセット : {NUM}, Y オフセット : {NUM} (相対値)
+STR_SPRITE_ALIGNER_OFFSETS_REL                                  :{BLACK}Xオフセット : {NUM},Yオフセット : {NUM} (相対値)
 STR_SPRITE_ALIGNER_PICKER_BUTTON                                :{BLACK}スプライトを選ぶ
 STR_SPRITE_ALIGNER_PICKER_TOOLTIP                               :{BLACK}画面内からスプライトを選びます
 
@@ -3597,17 +3754,18 @@ STR_SIGN_LIST_MATCH_CASE_TOOLTIP                                :{BLACK}標識�
 
 # Sign window
 STR_EDIT_SIGN_CAPTION                                           :{WHITE}標識を編集
-STR_EDIT_SIGN_LOCATION_TOOLTIP                                  :{BLACK}メイン画面をこの標識の場所に移動します。Ctrl+クリックでこの標識の場所を新しなビューポートに表示します。
+STR_EDIT_SIGN_LOCATION_TOOLTIP                                  :{BLACK}メイン画面をこの標識の場所に移動します。Ctrl+クリックでこの標識の場所を新しいビューポートに表示します
 STR_EDIT_SIGN_NEXT_SIGN_TOOLTIP                                 :{BLACK}次の標識へ移動
 STR_EDIT_SIGN_PREVIOUS_SIGN_TOOLTIP                             :{BLACK}前の標識へ移動
+STR_EDIT_SIGN_TEXT_COLOUR_TOOLTIP                               :{BLACK}標識の文字色
 
 STR_EDIT_SIGN_SIGN_OSKTITLE                                     :{BLACK}標識の内容を入力
 
 # Town directory window
-STR_TOWN_DIRECTORY_CAPTION                                      :{WHITE}街一覧 ({COMMA} の {COMMA})
+STR_TOWN_DIRECTORY_CAPTION                                      :{WHITE}街一覧 ({COMMA} / {COMMA})
 STR_TOWN_DIRECTORY_NONE                                         :{ORANGE}- なし-
 STR_TOWN_DIRECTORY_TOWN                                         :{ORANGE}{TOWN}{BLACK} ({COMMA})
-STR_TOWN_DIRECTORY_CITY                                         :{ORANGE}{TOWN}{YELLOW} (都市){BLACK} ({COMMA})
+STR_TOWN_DIRECTORY_CITY                                         :{ORANGE}{TOWN}{BLACK} ({COMMA}) {YELLOW}{CITY_ICON}
 STR_TOWN_DIRECTORY_LIST_TOOLTIP                                 :{BLACK}街の名前 - メイン画面を街の場所に移動するには名前をクリックします。Ctrl+クリックで新しいビューポートに表示します
 STR_TOWN_POPULATION                                             :{BLACK}地域人口: {COMMA}人
 
@@ -3615,11 +3773,12 @@ STR_TOWN_POPULATION                                             :{BLACK}地域�
 STR_TOWN_VIEW_TOWN_CAPTION                                      :{WHITE}{TOWN}
 STR_TOWN_VIEW_CITY_CAPTION                                      :{WHITE}{TOWN} (都市)
 STR_TOWN_VIEW_POPULATION_HOUSES                                 :{BLACK}人口: {ORANGE}{COMMA}人{BLACK}　建物: {ORANGE}{COMMA}戸
-STR_TOWN_VIEW_CARGO_LAST_MONTH_MAX                              :{BLACK} {CARGO_LIST}先月：{ORANGE} {COMMA} {BLACK}最大：{ORANGE} {COMMA}
+STR_TOWN_VIEW_CARGO_LAST_MONTH_MAX                              :{BLACK} {CARGO_LIST}先月: {ORANGE}{COMMA}{BLACK}　最大: {ORANGE}{COMMA}
+STR_TOWN_VIEW_CARGO_LAST_MINUTE_MAX                             :{BLACK} {CARGO_LIST}直近1分: {ORANGE}{COMMA}{BLACK}　最大: {ORANGE}{COMMA}
 STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH                              :{BLACK}街の成長に必要な物資:
 STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_REQUIRED_GENERAL             :{ORANGE}{STRING}が{RED}必要です
 STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_REQUIRED_WINTER              :{ORANGE}{STRING}が{BLACK}冬に必要です
-STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_DELIVERED_GENERAL            :{ORANGE}{STRING}{GREEN} は配送されています
+STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_DELIVERED_GENERAL            :{ORANGE}{STRING}{GREEN}は配送されています
 STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_REQUIRED                     :{ORANGE}{CARGO_TINY} / {CARGO_LONG} {RED}(更なる配送が必要)
 STR_TOWN_VIEW_CARGO_FOR_TOWNGROWTH_DELIVERED                    :{ORANGE}{CARGO_TINY} / {CARGO_LONG} {GREEN}(需要充足)
 STR_TOWN_VIEW_TOWN_GROWS_EVERY                                  :{BLACK}街は {ORANGE}{UNITS_DAYS_OR_SECONDS}毎に成長しています
@@ -3630,9 +3789,15 @@ STR_TOWN_VIEW_CENTER_TOOLTIP                                    :{BLACK}メイ�
 STR_TOWN_VIEW_LOCAL_AUTHORITY_BUTTON                            :{BLACK}地方自治体
 STR_TOWN_VIEW_LOCAL_AUTHORITY_TOOLTIP                           :{BLACK}地方自治体の情報を表示します
 STR_TOWN_VIEW_RENAME_TOOLTIP                                    :{BLACK}街名を変更します
+STR_TOWN_VIEW_CARGO_GRAPH                                       :貨物グラフ
+STR_TOWN_VIEW_CARGO_GRAPH_TOOLTIP                               :街の貨物履歴グラフを表示します
 
 STR_TOWN_VIEW_EXPAND_BUTTON                                     :{BLACK}拡大
-STR_TOWN_VIEW_EXPAND_TOOLTIP                                    :{BLACK}街のサイズを大きくします
+STR_TOWN_VIEW_EXPAND_TOOLTIP                                    :{BLACK}街の規模を大きくします
+STR_TOWN_VIEW_EXPAND_BUILDINGS_BUTTON                           :{BLACK}建物を増やす
+STR_TOWN_VIEW_EXPAND_BUILDINGS_TOOLTIP                          :{BLACK}街の建物を増やします
+STR_TOWN_VIEW_EXPAND_ROADS_BUTTON                               :{BLACK}道路を増やす
+STR_TOWN_VIEW_EXPAND_ROADS_TOOLTIP                              :{BLACK}街の道路を増やします
 STR_TOWN_VIEW_DELETE_BUTTON                                     :{BLACK}撤去
 STR_TOWN_VIEW_DELETE_TOOLTIP                                    :{BLACK}この街を完全に撤去します
 
@@ -3640,7 +3805,7 @@ STR_TOWN_VIEW_RENAME_TOWN_BUTTON                                :街名を変更
 
 # Town local authority window
 STR_LOCAL_AUTHORITY_CAPTION                                     :{WHITE}{TOWN} 地方自治体
-STR_LOCAL_AUTHORITY_ZONE                                        :ゾーン
+STR_LOCAL_AUTHORITY_ZONE                                        :{BLACK}街域
 STR_LOCAL_AUTHORITY_ZONE_TOOLTIP                                :{BLACK}地方自治体の境界を見る
 STR_LOCAL_AUTHORITY_COMPANY_RATINGS                             :{BLACK}社の評判:
 STR_LOCAL_AUTHORITY_COMPANY_RATING                              :{YELLOW}{COMPANY} {COMPANY_NUM}: {ORANGE}{STRING}
@@ -3663,8 +3828,12 @@ STR_LOCAL_AUTHORITY_ACTION_BRIBE                                :地方自治体
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_SMALL_ADVERTISING            :{PUSH_COLOUR}{YELLOW}旅客と貨物を確保する為に、街で新聞広告を実施します。{}より多くの旅客と貨物が自社の交通網を利用するようになります。{}{POP_COLOUR}費用: {CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_MEDIUM_ADVERTISING           :{PUSH_COLOUR}{YELLOW}旅客と貨物を確保する為に、街でラジオCMを実施します{}街の中心部から中範囲にある駅の評価が一時的に高まります。{}{POP_COLOUR}費用: {CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_LARGE_ADVERTISING            :{PUSH_COLOUR}{YELLOW}旅客と貨物を確保する為に、街でTV-CMを開始します{}街の中心部の大範囲にある駅の評価が一時的に高まります。{}{POP_COLOUR}費用: {CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_ROAD_RECONSTRUCTION_MONTHS   :{PUSH_COLOUR}{YELLOW}街内の道路補修工事に出資します。{}最高6ヶ月間街中の道路交通が途絶します。{}{POP_COLOUR}費用: {CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_ROAD_RECONSTRUCTION_MINUTES  :{PUSH_COLOUR}{YELLOW}街内の道路補修工事に出資します。{}最高6分間街中の道路交通が途絶します。{}{POP_COLOUR}費用: {CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_STATUE_OF_COMPANY            :{PUSH_COLOUR}{YELLOW}社を称える彫像を建設します{}この街の駅の評価を恒久的に高めます。{}{POP_COLOUR}費用: {CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_NEW_BUILDINGS                :{PUSH_COLOUR}{YELLOW}市街地の開発に出資します{}街の成長速度が一時的に早まります。{}{POP_COLOUR}費用: {CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MONTHS   :{PUSH_COLOUR}{YELLOW}街と12ヶ月間の独占運送契約を締結します。{}乗客や貨物はあなたの会社の運送経路のみを使用するようになります。競合他社による贈賄が成功した場合、この契約は解除されます。{}{POP_COLOUR}費用: {CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MINUTES  :{PUSH_COLOUR}{YELLOW}街と12分間の独占運送契約を締結します。{}乗客や貨物はあなたの会社の運送経路のみを使用するようになります。競合他社による贈賄が成功した場合、この契約は解除されます。{}{POP_COLOUR}費用: {CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_BRIBE                        :{PUSH_COLOUR}{YELLOW}贈賄を通じて地方自治体内の評判を高めます。注意: 露見した場合は処罰されます{}{POP_COLOUR}費用: {CURRENCY_LONG}
 
 # Goal window
@@ -3736,13 +3905,20 @@ STR_STORY_BOOK_NEXT_PAGE_TOOLTIP                                :{BLACK}次の�
 STR_STORY_BOOK_INVALID_GOAL_REF                                 :{RED}無効な目標参照
 
 # Station list window
-STR_STATION_LIST_TOOLTIP                                        :{BLACK}駅名 - メイン画面を駅の場所に移動するには駅名をクリックします.Ctrl+クリック で 新しいビューポートに表示します
+STR_STATION_LIST_TOOLTIP                                        :{BLACK}駅名 - メイン画面を駅の場所に移動するには駅名をクリックします。Ctrl+クリックで新しいビューポートに表示します
 STR_STATION_LIST_USE_CTRL_TO_SELECT_MORE_TOOLTIP                :{BLACK}複数の施設を選択するにはCtrlを押しながら選択します
 STR_STATION_LIST_CAPTION                                        :{WHITE}{COMPANY} - {COMMA}箇所の停留施設
 STR_STATION_LIST_STATION                                        :{YELLOW}{STATION} {STATION_FEATURES}
 STR_STATION_LIST_WAYPOINT                                       :{YELLOW}{WAYPOINT}
 STR_STATION_LIST_NONE                                           :{YELLOW}- なし -
 STR_STATION_LIST_SELECT_ALL_FACILITIES_TOOLTIP                  :{BLACK}全停留施設を選択
+STR_STATION_LIST_CARGO_FILTER_ALL_AND_NO_RATING                 :すべての貨物種類 (評価なしを含む)
+STR_STATION_LIST_CARGO_FILTER_MULTIPLE                          :複数の貨物種類
+STR_STATION_LIST_CARGO_FILTER_NO_CARGO_TYPES                    :貨物種類なし
+STR_STATION_LIST_CARGO_FILTER_ONLY_NO_RATING                    :貨物評価なしのみ
+STR_STATION_LIST_CARGO_FILTER_SELECT_ALL                        :すべて選択 (評価なしを含む)
+STR_STATION_LIST_CARGO_FILTER_NO_RATING                         :貨物評価なし
+STR_STATION_LIST_CARGO_FILTER_EXPAND                            :もっと見る
 
 # Station view window
 STR_STATION_VIEW_CAPTION                                        :{WHITE}{STATION} {STATION_FEATURES}
@@ -3758,6 +3934,8 @@ STR_STATION_VIEW_EXCLUSIVE_RIGHTS_COMPANY                       :{YELLOW}{COMPAN
 
 STR_STATION_VIEW_RATINGS_BUTTON                                 :{BLACK}評価
 STR_STATION_VIEW_RATINGS_TOOLTIP                                :{BLACK}停留施設の評価を表示します
+STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MONTH                     :{BLACK}月間の貨物別供給と地元評価:
+STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MINUTE                    :{BLACK}分間の貨物別供給と地元評価:
 STR_STATION_VIEW_CARGO_SUPPLY_RATING                            :{WHITE}{STRING}: {YELLOW}{COMMA} / {STRING} ({COMMA}%)
 
 STR_STATION_VIEW_GROUP                                          :{BLACK}グループ分け:
@@ -3765,15 +3943,15 @@ STR_STATION_VIEW_WAITING_STATION                                :積込待ち (�
 STR_STATION_VIEW_WAITING_AMOUNT                                 :積込待ち (貨物量別)
 STR_STATION_VIEW_PLANNED_STATION                                :到着予定 (停留施設別)
 STR_STATION_VIEW_PLANNED_AMOUNT                                 :到着予定 (貨物量別)
-STR_STATION_VIEW_FROM                                           :{YELLOW}{1:STATION}発: {0:CARGO_SHORT}
-STR_STATION_VIEW_VIA                                            :{YELLOW}{1:STATION}経由: {0:CARGO_SHORT}
-STR_STATION_VIEW_TO                                             :{YELLOW}{1:STATION}着: {0:CARGO_SHORT}
+STR_STATION_VIEW_FROM                                           :{YELLOW}{1:STATION} 発: {0:CARGO_SHORT}
+STR_STATION_VIEW_VIA                                            :{YELLOW}{1:STATION} 経由: {0:CARGO_SHORT}
+STR_STATION_VIEW_TO                                             :{YELLOW}{1:STATION} 行: {0:CARGO_SHORT}
 STR_STATION_VIEW_FROM_ANY                                       :{RED}出発地不明: {CARGO_SHORT}
 STR_STATION_VIEW_TO_ANY                                         :{RED}目的地不明: {CARGO_SHORT}
 STR_STATION_VIEW_VIA_ANY                                        :{RED}経由地不明: {CARGO_SHORT}
 STR_STATION_VIEW_FROM_HERE                                      :{GREEN}当地発: {CARGO_SHORT}
 STR_STATION_VIEW_VIA_HERE                                       :{GREEN}当地経由: {CARGO_SHORT}
-STR_STATION_VIEW_TO_HERE                                        :{GREEN}当地着: {CARGO_SHORT}
+STR_STATION_VIEW_TO_HERE                                        :{GREEN}当地行: {CARGO_SHORT}
 STR_STATION_VIEW_NONSTOP                                        :{YELLOW}直行: {CARGO_SHORT}
 
 STR_STATION_VIEW_GROUP_S_V_D                                    :出発地-経由地-目的地
@@ -3793,27 +3971,33 @@ STR_CARGO_RATING_VERY_GOOD                                      :とても良い
 STR_CARGO_RATING_EXCELLENT                                      :すばらしい
 STR_CARGO_RATING_OUTSTANDING                                    :最高
 
-STR_STATION_VIEW_CENTER_TOOLTIP                                 :{BLACK}メイン画面をこの停留施設の場所に移動します。Ctrl+クリックではこの停留施設の場所を新たなビューポートに表示します
+STR_STATION_VIEW_CENTER_TOOLTIP                                 :{BLACK}メイン画面をこの停留施設の場所に移動します。Ctrl+クリックでこの停留施設の場所を新たなビューポートに表示します
+STR_STATION_VIEW_EDIT_TOOLTIP                                   :{BLACK}停留施設名を変更、もしくは標識の位置を移動します
 
 STR_STATION_VIEW_SCHEDULED_TRAINS_TOOLTIP                       :{BLACK}この駅が指令リストに入っている全列車を表示します
 STR_STATION_VIEW_SCHEDULED_ROAD_VEHICLES_TOOLTIP                :{BLACK}このバス停/荷役所が指令リストに入っている全車両を表示します
 STR_STATION_VIEW_SCHEDULED_AIRCRAFT_TOOLTIP                     :{BLACK}この空港が指令リストに入っている全航空機を表示します
 STR_STATION_VIEW_SCHEDULED_SHIPS_TOOLTIP                        :{BLACK}この埠頭が指令リストに入っている全船舶を表示します
 
+STR_STATION_VIEW_EDIT_STATION_SIGN                              :{WHITE}停留施設名を変更
 
 STR_STATION_VIEW_CLOSE_AIRPORT                                  :{BLACK}空港を閉鎖
 STR_STATION_VIEW_CLOSE_AIRPORT_TOOLTIP                          :{BLACK}航空機がこの空港に着陸できないようにします
 
 # Waypoint/buoy view window
 STR_WAYPOINT_VIEW_CAPTION                                       :{WHITE}{WAYPOINT}
-STR_WAYPOINT_VIEW_CENTER_TOOLTIP                                :{BLACK}メイン画面をこの中継駅の場所に移動します。Ctrl+クリックではこの通過点の場所を新たなビューポートに表示します
+STR_WAYPOINT_VIEW_CENTER_TOOLTIP                                :{BLACK}メイン画面をこの中継点の場所に移動します。Ctrl+クリックでこの中継点の場所を新たなビューポートに表示します
+STR_WAYPOINT_VIEW_EDIT_TOOLTIP                                  :{BLACK}中継点名を変更、もしくは標識の位置を移動します
 STR_BUOY_VIEW_CENTER_TOOLTIP                                    :{BLACK}メイン画面をこのブイの場所に移動します。Ctrl+クリックでこのブイの場所を新たなビューポートに表示します
 STR_BUOY_VIEW_RENAME_TOOLTIP                                    :{BLACK}ブイの名称を変更
 
+STR_WAYPOINT_VIEW_EDIT_WAYPOINT_SIGN                            :{WHITE}中継点名を変更
 
 # Finances window
 STR_FINANCES_CAPTION                                            :{WHITE}{COMPANY} 経営状況　{BLACK}{COMPANY_NUM}
 STR_FINANCES_YEAR                                               :{WHITE}{NUM}
+STR_FINANCES_YEAR_CAPTION                                       :{WHITE}年度
+STR_FINANCES_PERIOD_CAPTION                                     :{WHITE}期間
 
 ###length 3
 STR_FINANCES_REVENUE_TITLE                                      :{WHITE}収益
@@ -3859,10 +4043,11 @@ STR_COMPANY_VIEW_CAPTION                                        :{WHITE}{COMPANY
 STR_COMPANY_VIEW_PRESIDENT_MANAGER_TITLE                        :{WHITE}{PRESIDENT_NAME}{}{GOLD}(社長)
 
 STR_COMPANY_VIEW_INAUGURATED_TITLE                              :{GOLD}開業年: {WHITE}{NUM}
+STR_COMPANY_VIEW_INAUGURATED_TITLE_WALLCLOCK                    :{GOLD}開業年: {WHITE}{NUM} (第{NUM}期)
 STR_COMPANY_VIEW_COLOUR_SCHEME_TITLE                            :{GOLD}コーポレートカラー:
 STR_COMPANY_VIEW_VEHICLES_TITLE                                 :{GOLD}輸送機器数:
 STR_COMPANY_VIEW_TRAINS                                         :{WHITE}　列車 {COMMA}編成
-STR_COMPANY_VIEW_ROAD_VEHICLES                                  :{WHITE}　道路車両 {COMMA}両
+STR_COMPANY_VIEW_ROAD_VEHICLES                                  :{WHITE}　車両 {COMMA}両
 STR_COMPANY_VIEW_AIRCRAFT                                       :{WHITE}　航空機 {COMMA}機
 STR_COMPANY_VIEW_SHIPS                                          :{WHITE}　船舶 {COMMA}隻
 STR_COMPANY_VIEW_VEHICLES_NONE                                  :{WHITE}　なし
@@ -3885,6 +4070,8 @@ STR_COMPANY_VIEW_INFRASTRUCTURE_BUTTON                          :{BLACK}詳細
 STR_COMPANY_VIEW_INFRASTRUCTURE_TOOLTIP                         :{BLACK}インフラ設備の詳細な個数・タイル数を表示します
 STR_COMPANY_VIEW_GIVE_MONEY_BUTTON                              :{BLACK}お金を渡す
 STR_COMPANY_VIEW_GIVE_MONEY_TOOLTIP                             :{BLACK}この会社にお金を渡す
+STR_COMPANY_VIEW_HOSTILE_TAKEOVER_BUTTON                        :{BLACK}会社買収
+STR_COMPANY_VIEW_HOSTILE_TAKEOVER_TOOLTIP                       :{BLACK}この会社に対して敵対的買収を仕掛けます
 
 STR_COMPANY_VIEW_NEW_FACE_BUTTON                                :{BLACK}顔の変更
 STR_COMPANY_VIEW_NEW_FACE_TOOLTIP                               :{BLACK}社長の顔を変更します
@@ -3900,6 +4087,7 @@ STR_COMPANY_VIEW_PRESIDENT_S_NAME_QUERY_CAPTION                 :社長名
 STR_COMPANY_VIEW_GIVE_MONEY_QUERY_CAPTION                       :寄付したい金額を入力してください
 
 STR_BUY_COMPANY_MESSAGE                                         :{WHITE}現在、当{COMPANY}は業績悪化に伴い、債務の肩代わりを条件に社の全資産をお譲り致そうと考えております。{}{}債務{CURRENCY_LONG}を一括代済し、この会社を吸収合併しますか?
+STR_BUY_COMPANY_HOSTILE_TAKEOVER                                :{WHITE}{COMPANY}を敵対的買収するには、対象会社の全資産を購入し、すべての債務を返済した上で、2年分の利益に相当する金額を支払う必要があります。{}{}総額は{CURRENCY_LONG}と見積もられています。{}{}本当に買収を実行しますか?
 
 # Company infrastructure window
 STR_COMPANY_INFRASTRUCTURE_VIEW_CAPTION                         :{WHITE}{COMPANY} インフラ設備
@@ -3912,27 +4100,32 @@ STR_COMPANY_INFRASTRUCTURE_VIEW_CANALS                          :{WHITE}運河
 STR_COMPANY_INFRASTRUCTURE_VIEW_STATION_SECT                    :{GOLD}停留施設数:
 STR_COMPANY_INFRASTRUCTURE_VIEW_STATIONS                        :{WHITE}停留施設(タイル数)
 STR_COMPANY_INFRASTRUCTURE_VIEW_AIRPORTS                        :{WHITE}空港
+STR_COMPANY_INFRASTRUCTURE_VIEW_TOTAL_YEAR                      :{WHITE}{CURRENCY_LONG}/年
+STR_COMPANY_INFRASTRUCTURE_VIEW_TOTAL_PERIOD                    :{WHITE}{CURRENCY_LONG}/期
 
 # Industry directory
-STR_INDUSTRY_DIRECTORY_CAPTION                                  :{WHITE}産業 ({COMMA} の {COMMA})
+STR_INDUSTRY_DIRECTORY_CAPTION                                  :{WHITE}産業 ({COMMA} / {COMMA})
 STR_INDUSTRY_DIRECTORY_NONE                                     :{ORANGE}- なし -
 STR_INDUSTRY_DIRECTORY_ITEM_INFO                                :{BLACK}{CARGO_LONG}{STRING}{YELLOW} ({COMMA}% 輸送済み)
 STR_INDUSTRY_DIRECTORY_ITEM_NOPROD                              :{ORANGE}{INDUSTRY}
 STR_INDUSTRY_DIRECTORY_ITEM_PROD1                               :{ORANGE}{INDUSTRY} {BLACK}{STRING}
-STR_INDUSTRY_DIRECTORY_ITEM_PROD2                               :{ORANGE}{INDUSTRY} {BLACK}{STRING}、{STRING}
+STR_INDUSTRY_DIRECTORY_ITEM_PROD2                               :{ORANGE}{INDUSTRY} {BLACK}{STRING}, {STRING}
 STR_INDUSTRY_DIRECTORY_ITEM_PROD3                               :{ORANGE}{INDUSTRY} {BLACK}{STRING}, {STRING}, {STRING}
-STR_INDUSTRY_DIRECTORY_ITEM_PRODMORE                            :{ORANGE}{INDUSTRY} {BLACK}{STRING}, {STRING}, {STRING} や、 {NUM} そしてもっと...
+STR_INDUSTRY_DIRECTORY_ITEM_PRODMORE                            :{ORANGE}{INDUSTRY} {BLACK}{STRING}, {STRING}, {STRING} ほか{NUM}種類
 STR_INDUSTRY_DIRECTORY_LIST_TOOLTIP                             :{BLACK}産業の名前です - 名前をクリックするとこの産業拠点の場所にメイン画面を移動します。Ctrl+クリックでこの産業拠点の場所を新たなビューポートに表示します
 STR_INDUSTRY_DIRECTORY_ACCEPTED_CARGO_FILTER                    :{BLACK}受け取った貨物: {SILVER}{STRING}
 STR_INDUSTRY_DIRECTORY_PRODUCED_CARGO_FILTER                    :{BLACK}生産された貨物：{SILVER} {STRING}
-STR_INDUSTRY_DIRECTORY_FILTER_ALL_TYPES                         :すべての貨物タイプ
+STR_INDUSTRY_DIRECTORY_FILTER_ALL_TYPES                         :すべての貨物種類
 STR_INDUSTRY_DIRECTORY_FILTER_NONE                              :なし
 
 # Industry view
 STR_INDUSTRY_VIEW_CAPTION                                       :{WHITE}{INDUSTRY}
-STR_INDUSTRY_VIEW_PRODUCTION_LAST_MONTH_TITLE                   :{BLACK}生産量(前月):
+STR_INDUSTRY_VIEW_PRODUCTION_LAST_MONTH_TITLE                   :{BLACK}生産量(先月):
+STR_INDUSTRY_VIEW_PRODUCTION_LAST_MINUTE_TITLE                  :{BLACK}生産量(直近1分):
 STR_INDUSTRY_VIEW_TRANSPORTED                                   :{YELLOW}{CARGO_LONG}{STRING}{BLACK}({COMMA}%搬送済)
 STR_INDUSTRY_VIEW_LOCATION_TOOLTIP                              :{BLACK}メイン画面をこの産業の場所に移動します。Ctrl+クリックでこの産業の場所を新たなビューポートに表示します
+STR_INDUSTRY_VIEW_CARGO_GRAPH                                   :{BLACK}貨物グラフ
+STR_INDUSTRY_VIEW_CARGO_GRAPH_TOOLTIP                           :{BLACK}産業の貨物履歴グラフを表示します
 STR_INDUSTRY_VIEW_PRODUCTION_LEVEL                              :{BLACK}生産量: {YELLOW}{COMMA}%
 STR_INDUSTRY_VIEW_INDUSTRY_ANNOUNCED_CLOSURE                    :{YELLOW}この産業拠点は間もなく閉鎖されます!
 
@@ -3940,7 +4133,11 @@ STR_INDUSTRY_VIEW_REQUIRES_N_CARGO                              :{BLACK}必要�
 STR_INDUSTRY_VIEW_PRODUCES_N_CARGO                              :{BLACK}生産：{YELLOW}{STRING}
 STR_INDUSTRY_VIEW_CARGO_LIST_EXTENSION                          :{STRING}{STRING}
 
-STR_INDUSTRY_VIEW_REQUIRES                                      : {BLACK}必要物資:
+STR_INDUSTRY_VIEW_REQUIRES                                      :{BLACK}必要物資:
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_SUFFIX                           :{YELLOW}{0:STRING}{BLACK}{3:STRING}
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_SUFFIX                    :{YELLOW}{0:STRING}{BLACK}: {1:CARGO_SHORT} {3:STRING} 待機中
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_NOSUFFIX                         :{YELLOW}{0:STRING}
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_NOSUFFIX                  :{YELLOW}{0:STRING}{BLACK}: {1:CARGO_SHORT} 待機中
 
 STR_CONFIG_GAME_PRODUCTION                                      :{WHITE}生産量を変更 (8の倍数、最大2040)
 STR_CONFIG_GAME_PRODUCTION_LEVEL                                :{WHITE}生産量を変更 (%表記、最大800%)
@@ -3965,10 +4162,12 @@ STR_VEHICLE_LIST_AVAILABLE_SHIPS                                :購入可能な
 STR_VEHICLE_LIST_AVAILABLE_AIRCRAFT                             :購入可能な航空機
 
 STR_VEHICLE_LIST_MANAGE_LIST                                    :{BLACK}リストを管理
-STR_VEHICLE_LIST_MANAGE_LIST_TOOLTIP                            :{BLACK}このリスト内のすべての車両に指令を送信する
+STR_VEHICLE_LIST_MANAGE_LIST_TOOLTIP                            :{BLACK}このリスト内のすべての輸送機器に指令を送信します
 STR_VEHICLE_LIST_REPLACE_VEHICLES                               :輸送機器更新
 STR_VEHICLE_LIST_SEND_FOR_SERVICING                             :回送して点検
-STR_VEHICLE_LIST_PROFIT_THIS_YEAR_LAST_YEAR                     :{TINY_FONT}{BLACK}収益(今年): {CURRENCY_LONG} (収益(去年): {CURRENCY_LONG})
+STR_VEHICLE_LIST_CREATE_GROUP                                   :グループを作成
+STR_VEHICLE_LIST_PROFIT_THIS_YEAR_LAST_YEAR                     :{TINY_FONT}{BLACK}今年の利益: {CURRENCY_LONG} (昨年: {CURRENCY_LONG})
+STR_VEHICLE_LIST_PROFIT_THIS_PERIOD_LAST_PERIOD                 :{TINY_FONT}{BLACK}今期の利益: {CURRENCY_LONG} (前期: {CURRENCY_LONG})
 STR_VEHICLE_LIST_CARGO                                          :[{CARGO_LIST}]
 STR_VEHICLE_LIST_NAME_AND_CARGO                                 :{STRING} {STRING}
 
@@ -3998,24 +4197,26 @@ STR_GROUP_DEFAULT_AIRCRAFTS                                     :グループ化
 
 STR_GROUP_COUNT_WITH_SUBGROUP                                   :{TINY_FONT}{COMMA} (+{COMMA})
 
-STR_GROUPS_CLICK_ON_GROUP_FOR_TOOLTIP                           :{BLACK}グループ - クリックするとこのグループに所属する全車両一覧を表示します。ドラック&ドロップで順序を並べ替えられます
+STR_GROUPS_CLICK_ON_GROUP_FOR_TOOLTIP                           :{BLACK}グループ - クリックするとこのグループに所属するすべての輸送機器を表示します。ドラック&ドロップで階層を入れ替えられます
 STR_GROUP_CREATE_TOOLTIP                                        :{BLACK}新規のグループを作成します
 STR_GROUP_DELETE_TOOLTIP                                        :{BLACK}選択したグループを削除します
 STR_GROUP_RENAME_TOOLTIP                                        :{BLACK}選択したグループの名称を変更します
-STR_GROUP_LIVERY_TOOLTIP                                        :{BLACK}選択したグループのカラーリングを変更する
+STR_GROUP_LIVERY_TOOLTIP                                        :{BLACK}選択したグループのカラーリングを変更します
 STR_GROUP_REPLACE_PROTECTION_TOOLTIP                            :{BLACK}このグループ内の輸送機器を全体を対象とする自動交換の際も交換されないようにします。Ctrl+クリックでサブグループも対象に含みます。
 
 STR_QUERY_GROUP_DELETE_CAPTION                                  :{WHITE}グループを削除
-STR_GROUP_DELETE_QUERY_TEXT                                     :{WHITE}このグループとそれに属するすべてを削除してもよろしいですか?
+STR_GROUP_DELETE_QUERY_TEXT                                     :{WHITE}このグループとそれに属するすべてのサブグループを削除してもよろしいですか?
 
-STR_GROUP_ADD_SHARED_VEHICLE                                    :共有輸送機器を追加
+STR_GROUP_ADD_SHARED_VEHICLE                                    :共有指令の輸送機器を追加
 STR_GROUP_REMOVE_ALL_VEHICLES                                   :全輸送機器を削除
 
 STR_GROUP_RENAME_CAPTION                                        :{BLACK}グループ名を変更
 
 STR_GROUP_PROFIT_THIS_YEAR                                      :今年の利益:
-STR_GROUP_PROFIT_LAST_YEAR                                      :昨年の利益：
-STR_GROUP_OCCUPANCY                                             :選択中：
+STR_GROUP_PROFIT_THIS_PERIOD                                    :今期の利益:
+STR_GROUP_PROFIT_LAST_YEAR                                      :昨年の利益:
+STR_GROUP_PROFIT_LAST_PERIOD                                    :前期の利益:
+STR_GROUP_OCCUPANCY                                             :現在の収容率:
 STR_GROUP_OCCUPANCY_VALUE                                       :{NUM}%
 
 # Build vehicle window
@@ -4026,31 +4227,32 @@ STR_BUY_VEHICLE_TRAIN_MONORAIL_CAPTION                          :新規モノレ
 STR_BUY_VEHICLE_TRAIN_MAGLEV_CAPTION                            :新規リニア車両
 
 STR_BUY_VEHICLE_ROAD_VEHICLE_CAPTION                            :新規車両
-STR_BUY_VEHICLE_TRAM_VEHICLE_CAPTION                            :新しい路面電車車両
+STR_BUY_VEHICLE_TRAM_VEHICLE_CAPTION                            :新規路面電車車両
 
 # Vehicle availability
 ###length VEHICLE_TYPES
 STR_BUY_VEHICLE_TRAIN_ALL_CAPTION                               :新規列車
-STR_BUY_VEHICLE_ROAD_VEHICLE_ALL_CAPTION                        :新しい車両
+STR_BUY_VEHICLE_ROAD_VEHICLE_ALL_CAPTION                        :新規車両
 STR_BUY_VEHICLE_SHIP_CAPTION                                    :新規船舶
 STR_BUY_VEHICLE_AIRCRAFT_CAPTION                                :新規航空機
 
 STR_PURCHASE_INFO_COST_WEIGHT                                   :{BLACK}価格: {GOLD}{CURRENCY_LONG}{BLACK} 重量: {GOLD}{WEIGHT_SHORT}
-STR_PURCHASE_INFO_COST_REFIT_WEIGHT                             :{BLACK}コスト：{GOLD} {CURRENCY_LONG} {BLACK}（修理コスト：{GOLD} {CURRENCY_LONG} {BLACK}）重量：{GOLD} {WEIGHT_SHORT}
+STR_PURCHASE_INFO_COST_REFIT_WEIGHT                             :{BLACK}価格: {GOLD}{CURRENCY_LONG}{BLACK} (改造費用: {GOLD}{CURRENCY_LONG}{BLACK}) 重量: {GOLD}{WEIGHT_SHORT}
 STR_PURCHASE_INFO_SPEED_POWER                                   :{BLACK}最高速度: {GOLD}{VELOCITY}{BLACK} 出力: {GOLD}{POWER}
 STR_PURCHASE_INFO_SPEED                                         :{BLACK}最高速度: {GOLD}{VELOCITY}
 STR_PURCHASE_INFO_SPEED_OCEAN                                   :{BLACK}外洋/湖での航行速度: {GOLD}{VELOCITY}
 STR_PURCHASE_INFO_SPEED_CANAL                                   :{BLACK}水路/川での航行速度: {GOLD}{VELOCITY}
 STR_PURCHASE_INFO_RUNNINGCOST_YEAR                              :{BLACK}維持費: {GOLD}{CURRENCY_LONG}/年
+STR_PURCHASE_INFO_RUNNINGCOST_PERIOD                            :{BLACK}維持費: {GOLD}{CURRENCY_LONG}/期
 STR_PURCHASE_INFO_CAPACITY                                      :{BLACK}収容量: {GOLD}{CARGO_LONG} {STRING}
 STR_PURCHASE_INFO_REFITTABLE                                    :(改造可能)
 STR_PURCHASE_INFO_DESIGNED_LIFE                                 :{BLACK}設計年: {GOLD}{NUM}{BLACK}　耐用年数: {GOLD}{COMMA}年
 STR_PURCHASE_INFO_RELIABILITY                                   :{BLACK}最高信頼度: {GOLD}{COMMA}%
 STR_PURCHASE_INFO_COST                                          :{BLACK}価格: {GOLD}{CURRENCY_LONG}
-STR_PURCHASE_INFO_COST_REFIT                                    :{BLACK}コスト：{GOLD} {CURRENCY_LONG} {BLACK}（修理コスト：{GOLD} {CURRENCY_LONG} {BLACK}）
+STR_PURCHASE_INFO_COST_REFIT                                    :{BLACK}価格: {GOLD}{CURRENCY_LONG}{BLACK} (改造費用: {GOLD}{CURRENCY_LONG}{BLACK})
 STR_PURCHASE_INFO_WEIGHT_CWEIGHT                                :{BLACK}重量: {GOLD}{WEIGHT_SHORT}({WEIGHT_SHORT})
 STR_PURCHASE_INFO_COST_SPEED                                    :{BLACK}価格: {GOLD}{CURRENCY_LONG}{BLACK}　最高速度: {GOLD}{VELOCITY}
-STR_PURCHASE_INFO_COST_REFIT_SPEED                              :{BLACK}コスト：{GOLD} {CURRENCY_LONG} {BLACK}（修理コスト：{GOLD} {CURRENCY_LONG} {BLACK}）速度：{GOLD} {VELOCITY}
+STR_PURCHASE_INFO_COST_REFIT_SPEED                              :{BLACK}価格: {GOLD}{CURRENCY_LONG}{BLACK} (改造費用: {GOLD}{CURRENCY_LONG}{BLACK}) 最高速度: {GOLD}{VELOCITY}
 STR_PURCHASE_INFO_AIRCRAFT_CAPACITY                             :{BLACK}収容量: {GOLD}{CARGO_LONG}, {CARGO_LONG}
 STR_PURCHASE_INFO_PWAGPOWER_PWAGWEIGHT                          :{BLACK}出力: {GOLD}+{POWER}(従動力車){BLACK}　重量: {GOLD}+{WEIGHT_SHORT}
 STR_PURCHASE_INFO_REFITTABLE_TO                                 :{BLACK}改造可能な貨物種類: {GOLD}{STRING}
@@ -4060,9 +4262,21 @@ STR_PURCHASE_INFO_ENGINES_ONLY                                  :エンジンの
 STR_PURCHASE_INFO_ALL_BUT                                       :{CARGO_LIST}を除いてすべて
 STR_PURCHASE_INFO_MAX_TE                                        :{BLACK}最大牽引力: {GOLD}{FORCE}
 STR_PURCHASE_INFO_AIRCRAFT_RANGE                                :{BLACK}航続距離: {GOLD}{COMMA} タイル
-STR_PURCHASE_INFO_AIRCRAFT_TYPE                                 :{BLACK}航空機の機種: {GOLD}{STRING}
+STR_PURCHASE_INFO_AIRCRAFT_TYPE                                 :{BLACK}航空機種類: {GOLD}{STRING}
+STR_PURCHASE_INFO_RAILTYPES                                     :{BLACK}線路種類: {GOLD}{STRING}
 
 # Vehicle sort details
+STR_PURCHASE_SORT_DETAILS_COST                                  :{CURRENCY_LONG}
+STR_PURCHASE_SORT_DETAILS_SPEED                                 :{VELOCITY}
+STR_PURCHASE_SORT_DETAILS_POWER                                 :{POWER}
+STR_PURCHASE_SORT_DETAILS_MAX_TE                                :{FORCE}
+STR_PURCHASE_SORT_DETAILS_INTRO_DATE                            :{NUM}
+STR_PURCHASE_SORT_DETAILS_RUNNINGCOST_YEAR                      :{CURRENCY_LONG}/年
+STR_PURCHASE_SORT_DETAILS_RUNNINGCOST_PERIOD                    :{CURRENCY_LONG}/期
+STR_PURCHASE_SORT_DETAILS_RELIABILITY                           :{COMMA}%
+STR_PURCHASE_SORT_DETAILS_POWER_VS_RUNNING_COST                 :{DECIMAL}
+STR_PURCHASE_SORT_DETAILS_AIRCRAFT_RANGE                        :{COMMA}タイル
+STR_PURCHASE_SORT_DETAILS_CAPACITY                              :{COMMA}
 
 ###length 3
 STR_CARGO_TYPE_FILTER_ALL                                       :すべての積荷
@@ -4082,22 +4296,22 @@ STR_BUY_VEHICLE_SHIP_BUY_VEHICLE_BUTTON                         :{BLACK}船舶�
 STR_BUY_VEHICLE_AIRCRAFT_BUY_VEHICLE_BUTTON                     :{BLACK}航空機を購入
 
 ###length VEHICLE_TYPES
-STR_BUY_VEHICLE_TRAIN_BUY_REFIT_VEHICLE_BUTTON                  :{BLACK}購入し改造する
-STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_REFIT_VEHICLE_BUTTON           :{BLACK}購入し改造する
-STR_BUY_VEHICLE_SHIP_BUY_REFIT_VEHICLE_BUTTON                   :{BLACK}船の購入と修理
-STR_BUY_VEHICLE_AIRCRAFT_BUY_REFIT_VEHICLE_BUTTON               :{BLACK}航空機の購入と修理
+STR_BUY_VEHICLE_TRAIN_BUY_REFIT_VEHICLE_BUTTON                  :{BLACK}列車を購入し改造
+STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_REFIT_VEHICLE_BUTTON           :{BLACK}車両を購入し改造
+STR_BUY_VEHICLE_SHIP_BUY_REFIT_VEHICLE_BUTTON                   :{BLACK}船舶を購入し改造
+STR_BUY_VEHICLE_AIRCRAFT_BUY_REFIT_VEHICLE_BUTTON               :{BLACK}航空機を購入し改造
 
 ###length VEHICLE_TYPES
-STR_BUY_VEHICLE_TRAIN_BUY_VEHICLE_TOOLTIP                       :{BLACK}選択した列車を購入します。Shift を同時に押すことで購入費を見積もれます
-STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_VEHICLE_TOOLTIP                :{BLACK}選択した車両を購入します。Shift を同時に押すことで購入費を見積もれます
-STR_BUY_VEHICLE_SHIP_BUY_VEHICLE_TOOLTIP                        :{BLACK}選択した船舶を購入します。Shift を同時に押すことで購入費を見積もれます。
-STR_BUY_VEHICLE_AIRCRAFT_BUY_VEHICLE_TOOLTIP                    :{BLACK}選択した航空機を購入します。Shift を同時に押すことで購入費を見積もれます
+STR_BUY_VEHICLE_TRAIN_BUY_VEHICLE_TOOLTIP                       :{BLACK}選択した列車を購入します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_VEHICLE_TOOLTIP                :{BLACK}選択した車両を購入します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_SHIP_BUY_VEHICLE_TOOLTIP                        :{BLACK}選択した船舶を購入します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_AIRCRAFT_BUY_VEHICLE_TOOLTIP                    :{BLACK}選択した航空機を購入します。Shift+クリックで費用の見積が出ます
 
 ###length VEHICLE_TYPES
-STR_BUY_VEHICLE_TRAIN_BUY_REFIT_VEHICLE_TOOLTIP                 :{BLACK}ハイライトされた車両を購入して改造します。Shift を同時に押すことで購入費を見積もれます
-STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_REFIT_VEHICLE_TOOLTIP          :{BLACK}ハイライトされた車両を購入して修理します。Shift を同時に押すことで購入費を見積もれます。
-STR_BUY_VEHICLE_SHIP_BUY_REFIT_VEHICLE_TOOLTIP                  :{BLACK}ハイライトされた船を購入して修理します。Shift を同時に押すことで購入費を見積もれます。
-STR_BUY_VEHICLE_AIRCRAFT_BUY_REFIT_VEHICLE_TOOLTIP              :{BLACK}ハイライトされた航空機を購入して再配置します。Shift を同時に押すことで購入費を見積もれます。
+STR_BUY_VEHICLE_TRAIN_BUY_REFIT_VEHICLE_TOOLTIP                 :{BLACK}選択した列車を購入して改造します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_ROAD_VEHICLE_BUY_REFIT_VEHICLE_TOOLTIP          :{BLACK}選択した車両を購入して改造します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_SHIP_BUY_REFIT_VEHICLE_TOOLTIP                  :{BLACK}選択した船舶を購入して改造します。Shift+クリックで費用の見積が出ます
+STR_BUY_VEHICLE_AIRCRAFT_BUY_REFIT_VEHICLE_TOOLTIP              :{BLACK}選択した航空機を購入して改造します。Shift+クリックで費用の見積が出ます
 
 ###length VEHICLE_TYPES
 STR_BUY_VEHICLE_TRAIN_RENAME_BUTTON                             :{BLACK}名称を変更
@@ -4213,7 +4427,7 @@ STR_DEPOT_MASS_STOP_DEPOT_SHIP_TOOLTIP                          :{BLACK}造船�
 STR_DEPOT_MASS_STOP_HANGAR_TOOLTIP                              :{BLACK}格納庫内の全航空機の運用を停止します
 
 ###length VEHICLE_TYPES
-STR_DEPOT_MASS_START_DEPOT_TRAIN_TOOLTIP                        :{BLACK}車両庫内の全列車の運用を開始します
+STR_DEPOT_MASS_START_DEPOT_TRAIN_TOOLTIP                        :{BLACK}列車庫内の全列車の運用を開始します
 STR_DEPOT_MASS_START_DEPOT_ROAD_VEHICLE_TOOLTIP                 :{BLACK}車庫内の全車両の運用を開始します
 STR_DEPOT_MASS_START_DEPOT_SHIP_TOOLTIP                         :{BLACK}造船所内の全船舶の運用を開始します
 STR_DEPOT_MASS_START_HANGAR_TOOLTIP                             :{BLACK}格納庫内の全航空機の運用を開始します
@@ -4223,13 +4437,20 @@ STR_DEPOT_SELL_CONFIRMATION_TEXT                                :{YELLOW}庫内�
 
 # Engine preview window
 STR_ENGINE_PREVIEW_CAPTION                                      :{WHITE}製造会社からのメッセージ
+STR_ENGINE_PREVIEW_CAPTION_COUNT                                :{WHITE}製造会社からのメッセージ ({COMMA}/{COMMA})
 STR_ENGINE_PREVIEW_MESSAGE                                      :{GOLD}弊社は新たに{STRING}を設計いたしました。{}実地試験を行うにあたって貴社にご協力いただきたく、一年間の独占的使用権を提供したいと考えておりますがいかがでしょうか?
 
+STR_ENGINE_PREVIEW_PREVIOUS                                     :前の新車両
+STR_ENGINE_PREVIEW_PREVIOUS_TOOLTIP                             :クリックして前の新車両に移動します
+STR_ENGINE_PREVIEW_NEXT                                         :次の新車両
+STR_ENGINE_PREVIEW_NEXT_TOOLTIP                                 :クリックして次の新車両に移動します
+STR_ENGINE_PREVIEW_ENGINE_LIST                                  :{COMMA}: {ENGINE}
+STR_ENGINE_PREVIEW_ENGINE_LIST_TOOLTIP                          :クリックして新車両にジャンプします
 
 STR_ENGINE_PREVIEW_RAILROAD_LOCOMOTIVE                          :列車
 STR_ENGINE_PREVIEW_ELRAIL_LOCOMOTIVE                            :電気機関車
-STR_ENGINE_PREVIEW_MONORAIL_LOCOMOTIVE                          :モノレール列車
-STR_ENGINE_PREVIEW_MAGLEV_LOCOMOTIVE                            :リニア列車
+STR_ENGINE_PREVIEW_MONORAIL_LOCOMOTIVE                          :モノレール車両
+STR_ENGINE_PREVIEW_MAGLEV_LOCOMOTIVE                            :リニア車両
 
 STR_ENGINE_PREVIEW_ROAD_VEHICLE                                 :車両
 STR_ENGINE_PREVIEW_TRAM_VEHICLE                                 :路面電車車両
@@ -4237,6 +4458,17 @@ STR_ENGINE_PREVIEW_TRAM_VEHICLE                                 :路面電車車
 STR_ENGINE_PREVIEW_AIRCRAFT                                     :航空機
 STR_ENGINE_PREVIEW_SHIP                                         :船舶
 
+STR_ENGINE_PREVIEW_COST_WEIGHT                                  :価格: {CURRENCY_LONG}  重量: {WEIGHT_SHORT}
+STR_ENGINE_PREVIEW_COST_MAX_SPEED                               :価格: {CURRENCY_LONG}  最高速度: {VELOCITY}
+STR_ENGINE_PREVIEW_SPEED_POWER                                  :最高速度: {VELOCITY}  出力: {POWER}
+STR_ENGINE_PREVIEW_SPEED_POWER_MAX_TE                           :最高速度: {VELOCITY}  出力: {POWER}  最大牽引力: {FORCE}
+STR_ENGINE_PREVIEW_TYPE                                         :航空機種類: {STRING}
+STR_ENGINE_PREVIEW_TYPE_RANGE                                   :航空機種類: {STRING}   航続距離: {COMMA}タイル
+STR_ENGINE_PREVIEW_RUNCOST_YEAR                                 :維持費: {CURRENCY_LONG}/年
+STR_ENGINE_PREVIEW_RUNCOST_PERIOD                               :維持費: {CURRENCY_LONG}/期
+STR_ENGINE_PREVIEW_CAPACITY                                     :収容量: {CARGO_LONG}
+STR_ENGINE_PREVIEW_CAPACITY_2                                   :収容量: {CARGO_LONG}, {CARGO_LONG}
+STR_ENGINE_PREVIEW_RAILTYPES                                    :線路種類: {STRING}
 
 # Autoreplace window
 STR_REPLACE_VEHICLES_WHITE                                      :{WHITE}{STRING}の自動置換 - {STRING}
@@ -4260,7 +4492,7 @@ STR_REPLACE_VEHICLES_NOW                                        :全輸送機器
 STR_REPLACE_VEHICLES_WHEN_OLD                                   :老朽機器のみ置換
 STR_REPLACE_START_BUTTON_TOOLTIP                                :{BLACK}クリックすると左で選択した輸送機器を右で選択した輸送機器へ置換を開始します
 STR_REPLACE_NOT_REPLACING                                       :{BLACK}置換なし
-STR_REPLACE_NOT_REPLACING_VEHICLE_SELECTED                      :{BLACK}車両が選択されていません
+STR_REPLACE_NOT_REPLACING_VEHICLE_SELECTED                      :{BLACK}輸送機器が選択されていません
 STR_REPLACE_REPLACING_WHEN_OLD                                  :老朽化したら{ENGINE}に置換
 STR_REPLACE_VEHICLES_STOP                                       :{BLACK}置換終了
 STR_REPLACE_STOP_BUTTON_TOOLTIP                                 :{BLACK}クリックすると選択した輸送機器の置換を終了します
@@ -4283,11 +4515,11 @@ STR_REPLACE_MONORAIL_VEHICLES                                   :モノレール
 STR_REPLACE_MAGLEV_VEHICLES                                     :リニア車両
 
 STR_REPLACE_ROAD_VEHICLES                                       :車両
-STR_REPLACE_TRAM_VEHICLES                                       :路面電車の車両
+STR_REPLACE_TRAM_VEHICLES                                       :路面電車車両
 
 STR_REPLACE_REMOVE_WAGON                                        :{BLACK}列車の短縮({STRING}): {ORANGE}{STRING}
 STR_REPLACE_REMOVE_WAGON_TOOLTIP                                :{BLACK}機関車の交換で列車長が長くなる場合、列車長を維持する為に客車/貨車を減らすことができます。外されるのは従属部分の先頭からになります
-STR_REPLACE_REMOVE_WAGON_GROUP_HELP                             :{STRING}. Ctrl+クリックでサブグループにも適用
+STR_REPLACE_REMOVE_WAGON_GROUP_HELP                             :{STRING}。Ctrl+クリックでサブグループにも適用されます
 
 # Vehicle view
 STR_VEHICLE_VIEW_CAPTION                                        :{WHITE}{VEHICLE}
@@ -4313,7 +4545,7 @@ STR_VEHICLE_VIEW_CLONE_AIRCRAFT_INFO                            :{BLACK}航空�
 STR_VEHICLE_VIEW_TRAIN_IGNORE_SIGNAL_TOOLTIP                    :{BLACK}赤信号を無視して進行させます
 STR_VEHICLE_VIEW_TRAIN_REVERSE_TOOLTIP                          :{BLACK}運転方向を反転させます
 STR_VEHICLE_VIEW_ROAD_VEHICLE_REVERSE_TOOLTIP                   :{BLACK}車両を反転します
-STR_VEHICLE_VIEW_ORDER_LOCATION_TOOLTIP                         :{BLACK}移動先の中央のメインビュー。Ctrlキーを押しながらクリックすると移動先の新しいビューポートが開きます
+STR_VEHICLE_VIEW_ORDER_LOCATION_TOOLTIP                         :{BLACK}メイン画面を移動先の場所に移動します。Ctrl+クリックで移動先の場所を新しいビューポートに表示します
 
 ###length VEHICLE_TYPES
 STR_VEHICLE_VIEW_TRAIN_REFIT_TOOLTIP                            :{BLACK}現在とは異なる種類の貨物を運送するように列車を改造します
@@ -4334,32 +4566,34 @@ STR_VEHICLE_VIEW_SHIP_SHOW_DETAILS_TOOLTIP                      :{BLACK}船舶�
 STR_VEHICLE_VIEW_AIRCRAFT_SHOW_DETAILS_TOOLTIP                  :{BLACK}航空機の情報を表示します
 
 ###length VEHICLE_TYPES
-STR_VEHICLE_VIEW_TRAIN_STATUS_START_STOP_TOOLTIP                :{BLACK}現在の列車の動作-クリックして列車を停止/開始します
-STR_VEHICLE_VIEW_ROAD_VEHICLE_STATUS_START_STOP_TOOLTIP         :{BLACK}現在の車両の動作-クリックして車両を停止/開始します
-STR_VEHICLE_VIEW_SHIP_STATE_STATUS_STOP_TOOLTIP                 :{BLACK}現在の船のアクション-クリックして船を停止/開始します
-STR_VEHICLE_VIEW_AIRCRAFT_STATUS_START_STOP_TOOLTIP             :{BLACK}現在の航空機のアクション-クリックして航空機を停止/開始します
+STR_VEHICLE_VIEW_TRAIN_STATUS_START_STOP_TOOLTIP                :{BLACK}現在の列車の状態 - クリックして列車を停止/開始します
+STR_VEHICLE_VIEW_ROAD_VEHICLE_STATUS_START_STOP_TOOLTIP         :{BLACK}現在の車両の状態 - クリックして車両を停止/開始します
+STR_VEHICLE_VIEW_SHIP_STATE_STATUS_STOP_TOOLTIP                 :{BLACK}現在の船舶の状態 - クリックして船舶を停止/開始します
+STR_VEHICLE_VIEW_AIRCRAFT_STATUS_START_STOP_TOOLTIP             :{BLACK}現在の航空機の状態 - クリックして航空機を停止/開始します
 
 # Messages in the start stop button in the vehicle view
 STR_VEHICLE_STATUS_LOADING_UNLOADING                            :{LTBLUE}積み降ろし中
 STR_VEHICLE_STATUS_LEAVING                                      :{LTBLUE}出発中
+STR_VEHICLE_STATUS_WAITING_UNBUNCHING                           :{LTBLUE}運転間隔調整中
 STR_VEHICLE_STATUS_CRASHED                                      :{RED}事故!
 STR_VEHICLE_STATUS_BROKEN_DOWN                                  :{RED}故障!
 STR_VEHICLE_STATUS_STOPPED                                      :{RED}運用停止中
-STR_VEHICLE_STATUS_TRAIN_STOPPING_VEL                           :{RED}減速中　{VELOCITY}
+STR_VEHICLE_STATUS_TRAIN_STOPPING_VEL                           :{RED}{VELOCITY} - 停止中
 STR_VEHICLE_STATUS_TRAIN_NO_POWER                               :{RED}動力車がありません
 STR_VEHICLE_STATUS_TRAIN_STUCK                                  :{ORANGE}先の区間が空くのを待っています
 STR_VEHICLE_STATUS_AIRCRAFT_TOO_FAR                             :{ORANGE}次の目的地が遠すぎます
 
-STR_VEHICLE_STATUS_HEADING_FOR_STATION_VEL                      :{LTBLUE}{STATION}へ向かっています　{VELOCITY}
-STR_VEHICLE_STATUS_NO_ORDERS_VEL                                :{LTBLUE}指令なし　{VELOCITY}
-STR_VEHICLE_STATUS_HEADING_FOR_WAYPOINT_VEL                     :{LTBLUE}{WAYPOINT}へ向かっています　{VELOCITY}
-STR_VEHICLE_STATUS_HEADING_FOR_DEPOT_VEL                        :{ORANGE}{DEPOT}へ回送中です　{VELOCITY}
-STR_VEHICLE_STATUS_HEADING_FOR_DEPOT_SERVICE_VEL                :{LTBLUE}{DEPOT}へ保守回送中です　{VELOCITY}
+STR_VEHICLE_STATUS_HEADING_FOR_STATION_VEL                      :{LTBLUE}{1:VELOCITY} - {0:STATION}へ向かっています
+STR_VEHICLE_STATUS_NO_ORDERS_VEL                                :{LTBLUE}{VELOCITY} - 指令なし
+STR_VEHICLE_STATUS_HEADING_FOR_WAYPOINT_VEL                     :{LTBLUE}{1:VELOCITY} - {0:WAYPOINT}へ向かっています
+STR_VEHICLE_STATUS_HEADING_FOR_DEPOT_VEL                        :{ORANGE}{1:VELOCITY} - {0:DEPOT}へ回送中です
+STR_VEHICLE_STATUS_HEADING_FOR_DEPOT_SERVICE_VEL                :{LTBLUE}{1:VELOCITY} - {0:DEPOT}へ保守回送中です
+STR_VEHICLE_STATUS_HEADING_FOR_DEPOT_UNBUNCH_VEL                :{LTBLUE}{1:VELOCITY} - {0:DEPOT}へ運転間隔調整および保守回送中です
 
-STR_VEHICLE_STATUS_CANNOT_REACH_STATION_VEL                     :{LTBLUE}{STATION}に到達できません, {VELOCITY}
-STR_VEHICLE_STATUS_CANNOT_REACH_WAYPOINT_VEL                    :{LTBLUE}{WAYPOINT}に到達できません, {VELOCITY}
-STR_VEHICLE_STATUS_CANNOT_REACH_DEPOT_VEL                       :{ORANGE} {DEPOT}車両基地に到達できません, {VELOCITY}
-STR_VEHICLE_STATUS_CANNOT_REACH_DEPOT_SERVICE_VEL               :{LTBLUE} {DEPOT}車両基地に到達できません, {VELOCITY}
+STR_VEHICLE_STATUS_CANNOT_REACH_STATION_VEL                     :{LTBLUE}{1:VELOCITY} - {0:STATION}に到達できません
+STR_VEHICLE_STATUS_CANNOT_REACH_WAYPOINT_VEL                    :{LTBLUE}{1:VELOCITY} - {0:WAYPOINT}に到達できません
+STR_VEHICLE_STATUS_CANNOT_REACH_DEPOT_VEL                       :{ORANGE}{1:VELOCITY} - {0:DEPOT}に到達できません
+STR_VEHICLE_STATUS_CANNOT_REACH_DEPOT_SERVICE_VEL               :{LTBLUE}{1:VELOCITY} - {0:DEPOT}に到達できません
 
 # Vehicle stopped/started animations
 STR_VEHICLE_COMMAND_STOPPED                                     :{RED}運用停止中
@@ -4374,18 +4608,22 @@ STR_VEHICLE_DETAILS_ROAD_VEHICLE_RENAME                         :{BLACK}車両�
 STR_VEHICLE_DETAILS_SHIP_RENAME                                 :{BLACK}船舶に名前を付ける
 STR_VEHICLE_DETAILS_AIRCRAFT_RENAME                             :{BLACK}航空機に名前を付ける
 
-STR_VEHICLE_INFO_AGE                                            :{COMMA}年({COMMA}年)
-STR_VEHICLE_INFO_AGE_RED                                        :{RED}{COMMA}年({COMMA}年)
-STR_VEHICLE_INFO_AGE_RUNNING_COST_YR                            :{BLACK}使用年数: {LTBLUE}{STRING}{BLACK}　維持費: 一年間{LTBLUE}{CURRENCY_LONG}
+STR_VEHICLE_INFO_AGE                                            :{COMMA}年 (耐用年数: {COMMA}年)
+STR_VEHICLE_INFO_AGE_RED                                        :{RED}{COMMA}年 (耐用年数: {COMMA}年)
+STR_VEHICLE_INFO_AGE_RUNNING_COST_YR                            :{BLACK}使用年数: {LTBLUE}{STRING}{BLACK}　維持費: {LTBLUE}{CURRENCY_LONG}/年
+STR_VEHICLE_INFO_AGE_RUNNING_COST_PERIOD                        :{BLACK}使用年数: {LTBLUE}{STRING}{BLACK}  維持費: {LTBLUE}{CURRENCY_LONG}/期
 
 STR_VEHICLE_INFO_MAX_SPEED                                      :{BLACK}最高速度: {LTBLUE}{VELOCITY}
-STR_VEHICLE_INFO_MAX_SPEED_TYPE                                 :{BLACK}最高速度: {LTBLUE}{VELOCITY} {BLACK}航空機のタイプ: {LTBLUE}{STRING}
-STR_VEHICLE_INFO_MAX_SPEED_TYPE_RANGE                           :{BLACK}最高速度: {LTBLUE}{VELOCITY} {BLACK}航空機のタイプ: {LTBLUE}{STRING} {BLACK}範囲: {LTBLUE}{COMMA}タイル
+STR_VEHICLE_INFO_MAX_SPEED_TYPE                                 :{BLACK}最高速度: {LTBLUE}{VELOCITY}　{BLACK}航空機種類: {LTBLUE}{STRING}
+STR_VEHICLE_INFO_MAX_SPEED_TYPE_RANGE                           :{BLACK}最高速度: {LTBLUE}{VELOCITY}　{BLACK}航空機種類: {LTBLUE}{STRING}　{BLACK}航続距離: {LTBLUE}{COMMA}タイル
 STR_VEHICLE_INFO_WEIGHT_POWER_MAX_SPEED                         :{BLACK}重量: {LTBLUE}{WEIGHT_SHORT}　{BLACK}出力: {LTBLUE}{POWER}{BLACK}　最高速度: {LTBLUE}{VELOCITY}
 STR_VEHICLE_INFO_WEIGHT_POWER_MAX_SPEED_MAX_TE                  :{BLACK}重量: {LTBLUE}{WEIGHT_SHORT}　{BLACK}出力: {LTBLUE}{POWER}{BLACK}　最高速度: {LTBLUE}{VELOCITY}　{BLACK}最大牽引力: {LTBLUE}{FORCE}
 
-STR_VEHICLE_INFO_PROFIT_THIS_YEAR_LAST_YEAR                     :{BLACK}今年の収益: {LTBLUE}{CURRENCY_LONG}(昨年: {CURRENCY_LONG})
-STR_VEHICLE_INFO_PROFIT_THIS_YEAR_LAST_YEAR_MIN_PERFORMANCE     :{BLACK}今年の収益: {LTBLUE}{CURRENCY_LONG}(昨年: {CURRENCY_LONG}) {BLACK}最低パフォーマンス: {LTBLUE}{POWER_TO_WEIGHT}
+STR_VEHICLE_INFO_PROFIT_THIS_YEAR_LAST_YEAR                     :{BLACK}今年の利益: {LTBLUE}{CURRENCY_LONG} (昨年: {CURRENCY_LONG})
+STR_VEHICLE_INFO_PROFIT_THIS_YEAR_LAST_YEAR_MIN_PERFORMANCE     :{BLACK}今年の利益: {LTBLUE}{CURRENCY_LONG} (昨年: {CURRENCY_LONG})　{BLACK}最低パフォーマンス: {LTBLUE}{POWER_TO_WEIGHT}
+STR_VEHICLE_INFO_PROFIT_THIS_PERIOD_LAST_PERIOD                 :{BLACK}今期の利益: {LTBLUE}{CURRENCY_LONG} (前期: {CURRENCY_LONG})
+STR_VEHICLE_INFO_PROFIT_THIS_PERIOD_LAST_PERIOD_MIN_PERFORMANCE :{BLACK}今期の利益: {LTBLUE}{CURRENCY_LONG} (前期: {CURRENCY_LONG})　{BLACK}最低パフォーマンス: {LTBLUE}{POWER_TO_WEIGHT}
+STR_VEHICLE_INFO_RELIABILITY_BREAKDOWNS                         :{BLACK}信頼度: {LTBLUE}{COMMA}% (最大: {COMMA}%)　{BLACK}前回点検以降の故障回数: {LTBLUE}{COMMA}
 
 STR_VEHICLE_INFO_BUILT_VALUE                                    :{LTBLUE}{ENGINE}　{BLACK}購入年: {LTBLUE}{NUM}{BLACK}　車両価値: {LTBLUE}{CURRENCY_LONG}
 STR_VEHICLE_INFO_CAPACITY                                       :{BLACK}収容能力: {LTBLUE}{CARGO_LONG}{STRING}
@@ -4393,12 +4631,22 @@ STR_VEHICLE_INFO_CAPACITY_CAPACITY                              :{BLACK}収容�
 
 STR_VEHICLE_INFO_FEEDER_CARGO_VALUE                             :{BLACK}転送による部分払い: {LTBLUE}{CURRENCY_LONG}
 
-STR_VEHICLE_DETAILS_SERVICING_INTERVAL_DAYS                     :{BLACK}点検周期: {LTBLUE}{COMMA}{NBSP}日{BLACK} {STRING}
-STR_VEHICLE_DETAILS_SERVICING_INTERVAL_PERCENT                  :{BLACK}点検周期: {LTBLUE}{COMMA}%{BLACK} {STRING}
+STR_VEHICLE_DETAILS_SERVICING_INTERVAL_DAYS                     :{BLACK}点検周期: {LTBLUE}{COMMA}日{BLACK}　{STRING}
+STR_VEHICLE_DETAILS_SERVICING_INTERVAL_MINUTES                  :{BLACK}点検周期: {LTBLUE}{COMMA}分{BLACK}　{STRING}
+STR_VEHICLE_DETAILS_SERVICING_INTERVAL_PERCENT                  :{BLACK}点検周期: {LTBLUE}{COMMA}%{BLACK}　{STRING}
+STR_VEHICLE_DETAILS_LAST_SERVICE_DATE                           :前回点検: {LTBLUE}{DATE_LONG}
+STR_VEHICLE_DETAILS_LAST_SERVICE_MINUTES_AGO                    :前回点検: {LTBLUE}{NUM}分前
+STR_VEHICLE_DETAILS_INCREASE_SERVICING_INTERVAL_TOOLTIP_DAYS    :{BLACK}点検周期を10日延ばします。Ctrl+クリックで5日延ばします
+STR_VEHICLE_DETAILS_INCREASE_SERVICING_INTERVAL_TOOLTIP_MINUTES :{BLACK}点検周期を5分延ばします。Ctrl+クリックで1分延ばします
+STR_VEHICLE_DETAILS_INCREASE_SERVICING_INTERVAL_TOOLTIP_PERCENT :{BLACK}点検周期を10%延ばします。Ctrl+クリックで5%延ばします
+STR_VEHICLE_DETAILS_DECREASE_SERVICING_INTERVAL_TOOLTIP_DAYS    :{BLACK}点検周期を10日縮めます。Ctrl+クリックで5日縮めます
+STR_VEHICLE_DETAILS_DECREASE_SERVICING_INTERVAL_TOOLTIP_MINUTES :{BLACK}点検周期を5分縮めます。Ctrl+クリックで1分縮めます
+STR_VEHICLE_DETAILS_DECREASE_SERVICING_INTERVAL_TOOLTIP_PERCENT :{BLACK}点検周期を10%縮めます。Ctrl+クリックで5%縮めます
 
 STR_SERVICE_INTERVAL_DROPDOWN_TOOLTIP                           :{BLACK}点検周期の変更
 STR_VEHICLE_DETAILS_DEFAULT                                     :既定
 STR_VEHICLE_DETAILS_DAYS                                        :日
+STR_VEHICLE_DETAILS_MINUTES                                     :分
 STR_VEHICLE_DETAILS_PERCENT                                     :パーセント
 
 ###length VEHICLE_TYPES
@@ -4408,13 +4656,16 @@ STR_QUERY_RENAME_SHIP_CAPTION                                   :{WHITE}船舶�
 STR_QUERY_RENAME_AIRCRAFT_CAPTION                               :{WHITE}航空機を名付ける
 
 # Extra buttons for train details windows
-STR_VEHICLE_DETAILS_TRAIN_ENGINE_BUILT_AND_VALUE                :{LTBLUE}{ENGINE}{BLACK}　購入日: {LTBLUE}{NUM}{BLACK}　車両価値: {LTBLUE}{CURRENCY_LONG}
+STR_VEHICLE_DETAILS_TRAIN_ENGINE_BUILT_AND_VALUE                :{LTBLUE}{ENGINE}{BLACK}　購入年: {LTBLUE}{NUM}{BLACK}　車両価値: {LTBLUE}{CURRENCY_LONG}
 STR_VEHICLE_DETAILS_TRAIN_WAGON_VALUE                           :{LTBLUE}{ENGINE}{BLACK}　車両価値: {LTBLUE}{CURRENCY_LONG}
 
+STR_VEHICLE_DETAILS_TRAIN_LENGTH                                :{BLACK}列車全長: {LTBLUE}{DECIMAL}タイル
 
-STR_VEHICLE_DETAILS_TRAIN_TOTAL_CAPACITY_TEXT                   :{BLACK}この列車の貨物最大収容量:
+STR_VEHICLE_DETAILS_TRAIN_TOTAL_CAPACITY_TEXT                   :{BLACK}この列車の総積載量:
 STR_VEHICLE_DETAILS_TRAIN_TOTAL_CAPACITY                        :{LTBLUE}{CARGO_LONG} ({CARGO_SHORT})
 
+STR_VEHICLE_DETAILS_TRAIN_CARGO_EMPTY                           :{LTBLUE}空荷 ({CARGO_LONG}){STRING}
+STR_VEHICLE_DETAILS_TRAIN_CARGO_FROM                            :{LTBLUE}{CARGO_LONG} ({CARGO_SHORT}) (積載地: {STATION}{STRING})
 
 STR_VEHICLE_DETAILS_CARGO_EMPTY                                 :{LTBLUE}空荷
 STR_VEHICLE_DETAILS_CARGO_FROM                                  :{LTBLUE}{CARGO_LONG} (積載地: {STATION})
@@ -4423,6 +4674,8 @@ STR_VEHICLE_DETAIL_TAB_CARGO                                    :{BLACK}貨物
 STR_VEHICLE_DETAILS_TRAIN_CARGO_TOOLTIP                         :{BLACK}運送している貨物の情報を表示します
 STR_VEHICLE_DETAIL_TAB_INFORMATION                              :{BLACK}情報
 STR_VEHICLE_DETAILS_TRAIN_INFORMATION_TOOLTIP                   :{BLACK}列車の情報を表示します
+STR_VEHICLE_DETAIL_TAB_TOTALS                                   :{BLACK}総計
+STR_VEHICLE_DETAILS_TRAIN_TOTALS_TOOLTIP                        :{BLACK}列車の総積載量、最大積載容量、および全長を表示します
 
 STR_VEHICLE_DETAILS_TRAIN_ARTICULATED_RV_CAPACITY               :{BLACK}収容量: {LTBLUE}{STRING}
 
@@ -4465,26 +4718,26 @@ STR_ORDERS_END_OF_ORDERS                                        :- - 指令終�
 STR_ORDERS_END_OF_SHARED_ORDERS                                 :- - 共有指令終了- -
 
 # Order bottom buttons
-STR_ORDER_NON_STOP                                              :{BLACK}直通運転
+STR_ORDER_NON_STOP                                              :{BLACK}直行運転
 STR_ORDER_GO_TO                                                 :各停運転
-STR_ORDER_GO_NON_STOP_TO                                        :直通運転
+STR_ORDER_GO_NON_STOP_TO                                        :直行運転
 STR_ORDER_GO_VIA                                                :各停運転し通過
-STR_ORDER_GO_NON_STOP_VIA                                       :直通運転し通過
+STR_ORDER_GO_NON_STOP_VIA                                       :直行運転し通過
 STR_ORDER_TOOLTIP_NON_STOP                                      :{BLACK}選択した指令先にどのように向かうかを設定します
 
-STR_ORDER_TOGGLE_FULL_LOAD                                      :{BLACK}いずれかを全積載
+STR_ORDER_TOGGLE_FULL_LOAD                                      :{BLACK}いずれかを満載
 STR_ORDER_DROP_LOAD_IF_POSSIBLE                                 :可能なら積載
-STR_ORDER_DROP_FULL_LOAD_ALL                                    :全積載
-STR_ORDER_DROP_FULL_LOAD_ANY                                    :いずれかを全積載
-STR_ORDER_DROP_NO_LOADING                                       :荷積み無し
+STR_ORDER_DROP_FULL_LOAD_ALL                                    :満載
+STR_ORDER_DROP_FULL_LOAD_ANY                                    :いずれかを満載
+STR_ORDER_DROP_NO_LOADING                                       :積み込み無し
 STR_ORDER_TOOLTIP_FULL_LOAD                                     :{BLACK}選択した指令先での荷積み方式を変更します
 
-STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}すべて荷降ろしする
-STR_ORDER_DROP_UNLOAD_IF_ACCEPTED                               :貨物を納入できるなら荷降ろしする
-STR_ORDER_DROP_UNLOAD                                           :すべて荷降ろしする
+STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}すべて強制荷降ろし
+STR_ORDER_DROP_UNLOAD_IF_ACCEPTED                               :納入可能なら荷降ろし
+STR_ORDER_DROP_UNLOAD                                           :納入不可でも強制荷降ろし
 STR_ORDER_DROP_TRANSFER                                         :転送
-STR_ORDER_DROP_NO_UNLOADING                                     :荷下ろし無し
-STR_ORDER_TOOLTIP_UNLOAD                                        :{BLACK}選択した指令先での荷下ろし方式を変更します
+STR_ORDER_DROP_NO_UNLOADING                                     :荷降ろし無し
+STR_ORDER_TOOLTIP_UNLOAD                                        :{BLACK}選択した指令先での荷降ろし方式を変更します
 
 STR_ORDER_REFIT                                                 :{BLACK}改造
 STR_ORDER_REFIT_TOOLTIP                                         :{BLACK}改造後搬送する貨物種類を選択してください。Ctrl+クリックで改造指令をキャンセルします
@@ -4496,9 +4749,14 @@ STR_ORDER_DROP_REFIT_AUTO_ANY                                   :改造可能な
 STR_ORDER_DROP_GO_ALWAYS_DEPOT                                  :常に行く
 STR_ORDER_DROP_SERVICE_DEPOT                                    :必要であれば点検
 STR_ORDER_DROP_HALT_DEPOT                                       :運用停止
+STR_ORDER_DROP_UNBUNCH                                          :運転間隔調整
 
 # Depot action tooltips, one per vehicle type
 ###length VEHICLE_TYPES
+STR_ORDER_TRAIN_DEPOT_ACTION_TOOLTIP                            :{BLACK}この列車庫で実行する作業を選択してください
+STR_ORDER_ROAD_DEPOT_ACTION_TOOLTIP                             :{BLACK}この車庫で実行する作業を選択してください
+STR_ORDER_SHIP_DEPOT_ACTION_TOOLTIP                             :{BLACK}この造船所で実行する作業を選択してください
+STR_ORDER_HANGAR_ACTION_TOOLTIP                                 :{BLACK}この格納庫で実行する作業を選択してください
 ###next-name-looks-similar
 
 STR_ORDER_CONDITIONAL_VARIABLE_TOOLTIP                          :{BLACK}輸送機器データに基づく条件分岐
@@ -4513,6 +4771,7 @@ STR_ORDER_CONDITIONAL_REQUIRES_SERVICE                          :点検要求
 STR_ORDER_CONDITIONAL_UNCONDITIONALLY                           :常に
 STR_ORDER_CONDITIONAL_REMAINING_LIFETIME                        :耐用年数までの残期間(年)
 STR_ORDER_CONDITIONAL_MAX_RELIABILITY                           :最大信頼度
+STR_ORDER_CONDITIONAL_DRIVING_BACKWARDS                         :低速後退中
 ###next-name-looks-similar
 
 STR_ORDER_CONDITIONAL_COMPARATOR_TOOLTIP                        :{BLACK}輸送機器のデータと指定の数値でどのような条件式を組むかを決定します
@@ -4532,8 +4791,9 @@ STR_ORDERS_SKIP_BUTTON                                          :{BLACK}スキ�
 STR_ORDERS_SKIP_TOOLTIP                                         :{BLACK}現在の指令をスキップして、次へ移動します。Ctrl+クリックで、選択した指令まで移動します
 
 STR_ORDERS_DELETE_BUTTON                                        :{BLACK}削除
+STR_ORDERS_DELETE_ALL_BUTTON                                    :{BLACK}すべて削除
 STR_ORDERS_DELETE_TOOLTIP                                       :{BLACK}選択した指令を削除します
-STR_ORDERS_DELETE_ALL_TOOLTIP                                   :{BLACK}指令をすべて除去
+STR_ORDERS_DELETE_ALL_TOOLTIP                                   :{BLACK}すべての指令を削除します
 STR_ORDERS_STOP_SHARING_BUTTON                                  :{BLACK}共有を解除
 STR_ORDERS_STOP_SHARING_TOOLTIP                                 :{BLACK}指令の共有を解除します。Ctrl+クリックで全指令を消去します
 
@@ -4542,16 +4802,16 @@ STR_ORDER_GO_TO_NEAREST_DEPOT                                   :最寄りの車
 STR_ORDER_GO_TO_NEAREST_HANGAR                                  :最寄りの格納庫へ向かう
 STR_ORDER_CONDITIONAL                                           :条件分岐
 STR_ORDER_SHARE                                                 :指令を共有
-STR_ORDERS_GO_TO_TOOLTIP                                        :{BLACK}選択した指令の前またはリストの終わりに新規指令を挿入します。Ctrlを押しながら停留施設をクリックした場合は指令に「いずれかの貨物の満載まで待機」、中継駅の場合は「直通運転」、車両庫では「保守回送」がそれぞれ付きます。「指令を共有」またはCtrlを押しながら他の輸送機器をクリックするとその輸送機器と指令を共有します。普通に他の輸送機器をクリックした場合は指令をコピーします。指令で車両庫を経由するよう設定すると自動点検は無効になります
+STR_ORDERS_GO_TO_TOOLTIP                                        :{BLACK}選択した指令の前またはリストの終わりに新規指令を挿入します。Ctrlを押しながら停留施設をクリックした場合は指令に「いずれかの貨物の満載まで待機」、中継点の場合は「直行運転」、車庫では「運転間隔調整」がそれぞれ付きます。「指令を共有」またはCtrlを押しながら他の輸送機器をクリックするとその輸送機器と指令を共有します。普通に他の輸送機器をクリックした場合は指令をコピーします。指令で車庫を経由するよう設定すると自動点検は無効になります
 
-STR_ORDERS_VEH_WITH_SHARED_ORDERS_LIST_TOOLTIP                  :{BLACK}この指令リストを共有している全車両を表示します
+STR_ORDERS_VEH_WITH_SHARED_ORDERS_LIST_TOOLTIP                  :{BLACK}この指令リストを共有している全輸送機器を表示します
 
 # String parts to build the order string
-STR_ORDER_GO_TO_WAYPOINT                                        :{WAYPOINT}を経由する
-STR_ORDER_GO_NON_STOP_TO_WAYPOINT                               :直通運転で{WAYPOINT}を経由する
+STR_ORDER_GO_TO_WAYPOINT                                        :各停運転し通過 {WAYPOINT}
+STR_ORDER_GO_NON_STOP_TO_WAYPOINT                               :直行運転し通過 {WAYPOINT}
 
-STR_ORDER_SERVICE_AT                                            :保守回送
-STR_ORDER_SERVICE_NON_STOP_AT                                   :保守回送(直行)
+STR_ORDER_SERVICE_AT                                            :各停運転し保守回送
+STR_ORDER_SERVICE_NON_STOP_AT                                   :直行運転し保守回送
 
 ###length 3
 STR_ORDER_TRAIN_DEPOT                                           :列車庫
@@ -4559,12 +4819,15 @@ STR_ORDER_ROAD_VEHICLE_DEPOT                                    :車庫
 STR_ORDER_SHIP_DEPOT                                            :造船所
 ###next-name-looks-similar
 
-STR_ORDER_GO_TO_DEPOT_FORMAT                                    :{1:DEPOT}へ{0:STRING}
+STR_ORDER_GO_TO_NEAREST_HANGAR_FORMAT                           :{STRING} 最寄の格納庫
+STR_ORDER_GO_TO_NEAREST_DEPOT_FORMAT                            :{STRING} 最寄の{STRING}
+STR_ORDER_GO_TO_DEPOT_FORMAT                                    :{STRING} {DEPOT}
 
 STR_ORDER_REFIT_ORDER                                           :({STRING}に改造)
 STR_ORDER_REFIT_STOP_ORDER                                      :({STRING}に改造して、運用停止)
 STR_ORDER_STOP_ORDER                                            :(運用停止)
 
+STR_ORDER_WAIT_TO_UNBUNCH                                       :{SPACE}(運転間隔調整)
 
 STR_ORDER_GO_TO_STATION                                         :{STRING} {STATION}
 STR_ORDER_GO_TO_STATION_CAN_T_USE_STATION                       :{PUSH_COLOUR}{RED}(駅を使用できません){POP_COLOUR} {STRING} {STATION}
@@ -4609,9 +4872,9 @@ STR_ORDER_STOP_LOCATION_FAR_END                                 :[停止位置:�
 
 STR_ORDER_OUT_OF_RANGE                                          :{RED} (航続距離不足)
 
-STR_ORDER_CONDITIONAL_UNCONDITIONAL                             :指令{COMMA}に飛ぶ
-STR_ORDER_CONDITIONAL_NUM                                       :{1:STRING}が{3:COMMA}{2:STRING}時、指令{0:COMMA}に飛ぶ
-STR_ORDER_CONDITIONAL_TRUE_FALSE                                :{1:STRING}が{2:STRING}時、指令{0:COMMA}に飛ぶ
+STR_ORDER_CONDITIONAL_UNCONDITIONAL                             :指令{COMMA}にジャンプ
+STR_ORDER_CONDITIONAL_NUM                                       :{1:STRING}が{3:COMMA}{2:STRING}時、指令{0:COMMA}にジャンプ
+STR_ORDER_CONDITIONAL_TRUE_FALSE                                :{1:STRING}が{2:STRING}時、指令{0:COMMA}にジャンプ
 
 STR_INVALID_ORDER                                               :{RED} (不正な指令)
 
@@ -4623,18 +4886,19 @@ STR_TIMETABLE_ORDER_VIEW_TOOLTIP                                :{BLACK}指令�
 STR_TIMETABLE_TOOLTIP                                           :{BLACK}ダイヤ - 指令を選択するにはクリックします
 
 STR_TIMETABLE_NO_TRAVEL                                         :運行計画無
-STR_TIMETABLE_NOT_TIMETABLEABLE                                 :該当区間を運行 (次の手動指令により自動設定)
-STR_TIMETABLE_TRAVEL_NOT_TIMETABLED                             :該当区間を運行 (ダイヤ設定無)
-STR_TIMETABLE_TRAVEL_NOT_TIMETABLED_SPEED                       :最高速度{VELOCITY}で該当区間を運行 (ダイヤ設定無)
-STR_TIMETABLE_TRAVEL_FOR                                        :{STRING}で該当区間を運行
-STR_TIMETABLE_TRAVEL_FOR_SPEED                                  :{STRING}で該当区間を運行(最高速度{VELOCITY})
-STR_TIMETABLE_TRAVEL_FOR_ESTIMATED                              :運行({0:STRING}・ダイヤ設定無)
-STR_TIMETABLE_TRAVEL_FOR_SPEED_ESTIMATED                        :最高速度{1:VELOCITY}で運行({0:STRING}・ダイヤ設定無)
-STR_TIMETABLE_STAY_FOR_ESTIMATED                                :({STRING}停車・ダイヤ設定無)
-STR_TIMETABLE_AND_TRAVEL_FOR_ESTIMATED                          :({STRING}で運行・ダイヤ設定無)
-STR_TIMETABLE_STAY_FOR                                          :して{STRING}停車
-STR_TIMETABLE_AND_TRAVEL_FOR                                    :して{STRING}運行
+STR_TIMETABLE_NOT_TIMETABLEABLE                                 :運行 (次の手動指令により自動設定)
+STR_TIMETABLE_TRAVEL_NOT_TIMETABLED                             :運行 (ダイヤ設定無)
+STR_TIMETABLE_TRAVEL_NOT_TIMETABLED_SPEED                       :運行 (ダイヤ設定無), 最高速度{VELOCITY}
+STR_TIMETABLE_TRAVEL_FOR                                        :運行 {STRING}
+STR_TIMETABLE_TRAVEL_FOR_SPEED                                  :運行 {STRING}, 最高速度{VELOCITY}
+STR_TIMETABLE_TRAVEL_FOR_ESTIMATED                              :運行 ({STRING}・ダイヤ設定無)
+STR_TIMETABLE_TRAVEL_FOR_SPEED_ESTIMATED                        :運行 ({STRING}・ダイヤ設定無), 最高速度{VELOCITY}
+STR_TIMETABLE_STAY_FOR_ESTIMATED                                :{SPACE}({STRING}停車・ダイヤ設定無)
+STR_TIMETABLE_AND_TRAVEL_FOR_ESTIMATED                          :{SPACE}(運行 {STRING}・ダイヤ設定無)
+STR_TIMETABLE_STAY_FOR                                          :{SPACE}で{STRING}停車
+STR_TIMETABLE_AND_TRAVEL_FOR                                    :{SPACE}で運行 {STRING}
 
+STR_TIMETABLE_APPROX_TIME                                       :{BLACK}このダイヤは完了までにおよそ{STRING}かかります
 STR_TIMETABLE_TOTAL_TIME                                        :{BLACK}このダイヤを実行するには{STRING}必要です
 STR_TIMETABLE_TOTAL_TIME_INCOMPLETE                             :{BLACK}このダイヤを実行するには少なくとも{STRING}必要です(ダイヤが組まれていない区間があります)
 
@@ -4642,16 +4906,23 @@ STR_TIMETABLE_STATUS_ON_TIME                                    :{BLACK}この�
 STR_TIMETABLE_STATUS_LATE                                       :{BLACK}この輸送機器は現在{STRING}遅延しています
 STR_TIMETABLE_STATUS_EARLY                                      :{BLACK}この輸送機器は現在{STRING}早着しています
 STR_TIMETABLE_STATUS_NOT_STARTED                                :{BLACK}このダイヤはまだ始まってません
+STR_TIMETABLE_STATUS_START_AT_DATE                              :{BLACK}このダイヤは{STRING}から始まります
+STR_TIMETABLE_STATUS_START_IN_SECONDS                           :{BLACK}このダイヤは{COMMA} 秒後に始まります
 
+STR_TIMETABLE_START                                             :{BLACK}ダイヤの開始
+STR_TIMETABLE_START_TOOLTIP                                     :{BLACK}このダイヤの開始タイミングを選択してください。この運行計画が完全にダイヤ設定されている場合、Ctrlを押しながらクリックすると、同じ運行計画を共有するすべての輸送機器が、それぞれの順序に基づいて開始タイミングが均等に分散されます
+STR_TIMETABLE_START_SECONDS_QUERY                               :ダイヤ開始までの秒数
 
 STR_TIMETABLE_CHANGE_TIME                                       :{BLACK}時間を変更
 STR_TIMETABLE_WAIT_TIME_TOOLTIP                                 :{BLACK}選択した指令の行程時間を変更します。Ctrl+クリックで全指令に適用します
+STR_TIMETABLE_CHANGE_TIME_QUERY                                 :時間を変更
 
 STR_TIMETABLE_CLEAR_TIME                                        :{BLACK}時刻を消去
 STR_TIMETABLE_CLEAR_TIME_TOOLTIP                                :{BLACK}選択した指令の行程時間を消去します。Ctrl+クリックで全指令に適用します
 
 STR_TIMETABLE_CHANGE_SPEED                                      :{BLACK}制限速度を変更
 STR_TIMETABLE_CHANGE_SPEED_TOOLTIP                              :{BLACK}選択した移動区間での最高速度を変更します。Ctrl+クリックですべての移動区間に適用します
+STR_TIMETABLE_CHANGE_SPEED_QUERY                                :制限速度を変更
 
 STR_TIMETABLE_CLEAR_SPEED                                       :{BLACK}制限速度を撤廃
 STR_TIMETABLE_CLEAR_SPEED_TOOLTIP                               :{BLACK}選択した移動区間にある最高速度を撤廃します。Ctrl+クリックですべての移動区間に適用します
@@ -4666,6 +4937,10 @@ STR_TIMETABLE_EXPECTED                                          :{BLACK}予想�
 STR_TIMETABLE_SCHEDULED                                         :{BLACK}定刻日時
 STR_TIMETABLE_EXPECTED_TOOLTIP                                  :{BLACK}予想日時(現状の運転時刻から推定される今後の発着日時)と定刻日時(ダイヤから割り出される定刻の発着日時)の表示を切り返えます
 
+STR_TIMETABLE_ARRIVAL_DATE                                      :着: {COLOUR}{DATE_TINY}
+STR_TIMETABLE_DEPARTURE_DATE                                    :発: {COLOUR}{DATE_TINY}
+STR_TIMETABLE_ARRIVAL_SECONDS_IN_FUTURE                         :着: {COLOUR}{COMMA}秒
+STR_TIMETABLE_DEPARTURE_SECONDS_IN_FUTURE                       :発: {COLOUR}{COMMA}秒
 
 
 # Date window (for timetable)
@@ -4745,7 +5020,7 @@ STR_SCREENSHOT_CAPTION                                          :{WHITE}スク�
 STR_SCREENSHOT_SCREENSHOT                                       :{BLACK}通常のスクリーンショット
 STR_SCREENSHOT_ZOOMIN_SCREENSHOT                                :{BLACK}スクリーンショットを完全に拡大
 STR_SCREENSHOT_DEFAULTZOOM_SCREENSHOT                           :{BLACK}デフォルトの拡大率のスクリーンショット
-STR_SCREENSHOT_WORLD_SCREENSHOT                                 :{BLACK}地図全体のスクリーンショット
+STR_SCREENSHOT_WORLD_SCREENSHOT                                 :{BLACK}マップ全体のスクリーンショット
 STR_SCREENSHOT_HEIGHTMAP_SCREENSHOT                             :{BLACK}ハイトマップスクリーンショット
 STR_SCREENSHOT_MINIMAP_SCREENSHOT                               :{BLACK}ミニマップのスクリーンショット
 
@@ -4758,15 +5033,23 @@ STR_AI_SETTINGS_SETTING                                         :{STRING}: {ORAN
 
 # Textfile window
 STR_TEXTFILE_JUMPLIST                                           :{WHITE}目次
+STR_TEXTFILE_JUMPLIST_TOOLTIP                                   :{BLACK}このリストから、表示中のファイルの各項目へ素早く移動できます
+STR_TEXTFILE_JUMPLIST_ITEM                                      :{WHITE}{STRING}
+STR_TEXTFILE_NAVBACK_TOOLTIP                                    :{BLACK}ナビゲーション履歴を戻る
+STR_TEXTFILE_NAVFORWARD_TOOLTIP                                 :{BLACK}ナビゲーション履歴を進む
 STR_TEXTFILE_WRAP_TEXT                                          :{WHITE}テキストのラップ
 STR_TEXTFILE_WRAP_TEXT_TOOLTIP                                  :{BLACK}ウィンドウ内のテキストをラップするだけでスクロールなしで領域に合うようになります
 STR_TEXTFILE_VIEW_README                                        :{BLACK}Readmeを見る
+STR_TEXTFILE_VIEW_README_TOOLTIP                                :このコンテンツのReadmeを見ます
 STR_TEXTFILE_VIEW_CHANGELOG                                     :{BLACK}変更履歴を見る
+STR_TEXTFILE_VIEW_CHANGELOG_TOOLTIP                             :このコンテンツの変更履歴を見ます
 STR_TEXTFILE_VIEW_LICENCE                                       :{BLACK}ライセンス
+STR_TEXTFILE_VIEW_LICENCE_TOOLTIP                               :このコンテンツのライセンスを見ます
 ###length 5
 STR_TEXTFILE_README_CAPTION                                     :{WHITE}{STRING} {STRING}のReadme
 STR_TEXTFILE_CHANGELOG_CAPTION                                  :{WHITE}{STRING} {STRING}の変更履歴
 STR_TEXTFILE_LICENCE_CAPTION                                    :{WHITE}{STRING} {STRING}のライセンス
+STR_TEXTFILE_SURVEY_RESULT_CAPTION                              :{WHITE}調査データのプレビュー
 STR_TEXTFILE_GAME_MANUAL_CAPTION                                :{WHITE}OpenTTD のドキュメント '{STRING}'
 
 
@@ -4786,12 +5069,17 @@ STR_MESSAGE_ESTIMATED_COST                                      :{WHITE}費用(�
 STR_MESSAGE_ESTIMATED_INCOME                                    :{WHITE}収益(見積): {CURRENCY_LONG}
 
 # Saveload messages
-STR_ERROR_SAVE_STILL_IN_PROGRESS                                :{WHITE}ゲームを保存しています{}完了までしばらくお待ちください!
-STR_ERROR_AUTOSAVE_FAILED                                       :{WHITE}自動保存に失敗しました
+STR_ERROR_SAVE_STILL_IN_PROGRESS                                :ゲームを保存しています{}完了までしばらくお待ちください!
+STR_ERROR_AUTOSAVE_FAILED                                       :自動保存に失敗しました
 STR_ERROR_UNABLE_TO_READ_DRIVE                                  :{BLACK}ドライブを読み込めません
-STR_ERROR_GAME_SAVE_FAILED                                      :{WHITE}ゲームの保存に失敗しました...
-STR_ERROR_UNABLE_TO_DELETE_FILE                                 :{WHITE}ファイルを削除できません
-STR_ERROR_GAME_LOAD_FAILED                                      :{WHITE}ゲームの読み込みに失敗しました...
+STR_ERROR_GAME_SAVE_FAILED                                      :ゲームの保存に失敗しました...
+STR_ERROR_UNABLE_TO_DELETE_FILE                                 :ファイルを削除できません
+STR_ERROR_CANNOT_CREATE_DIRECTORY                               :フォルダを作成できません...
+STR_ERROR_DIRECTORY_NAME_IN_USE                                 :その名前のファイルまたはフォルダはすでに存在します
+STR_ERROR_DIRECTORY_ILLEGAL_NAME                                :フォルダ名に特殊文字を含めることはできません
+STR_ERROR_DIRECTORY_LEADING_DOT                                 :フォルダ名をドットで始めることはできません
+STR_ERROR_DIRECTORY_PERMISSION_DENIED                           :ここにフォルダを作成する権限がありません
+STR_ERROR_GAME_LOAD_FAILED                                      :ゲームの読み込みに失敗しました...
 STR_GAME_SAVELOAD_ERROR_BROKEN_INTERNAL_ERROR                   :内部エラー: {STRING}
 STR_GAME_SAVELOAD_ERROR_BROKEN_SAVEGAME                         :破損したセーブゲーム: {STRING}
 STR_GAME_SAVELOAD_ERROR_TOO_NEW_SAVEGAME                        :このファイルは上位のバージョンによって保存されたものです
@@ -4803,18 +5091,18 @@ STR_GAME_SAVELOAD_NOT_AVAILABLE                                 :<使用不能>
 STR_WARNING_LOADGAME_REMOVED_TRAMS                              :{WHITE}このゲームは路面電車に対応していないバージョンで保存されましたので、すべての路面電車が削除されました。
 
 # Map generation messages
-STR_ERROR_COULD_NOT_CREATE_TOWN                                 :{WHITE}マップ生成中止{}街を配置するスペースがありません
-STR_ERROR_NO_TOWN_IN_SCENARIO                                   :{WHITE}このシナリオには街がありません
+STR_ERROR_COULD_NOT_CREATE_TOWN                                 :マップ生成中止{}{}街を配置するスペースがありません
+STR_ERROR_NO_TOWN_IN_SCENARIO                                   :このシナリオには街がありません
 
-STR_ERROR_PNGMAP                                                :{WHITE}PNGファイルから地形が読み込めません
-STR_ERROR_PNGMAP_FILE_NOT_FOUND                                 :{WHITE}ファイルが見つかりません
-STR_ERROR_PNGMAP_IMAGE_TYPE                                     :{WHITE}イメージのフォーマットを変換できませんでした。8ビットもしくは24ビットのPNGファイルにのみ対応しています
-STR_ERROR_PNGMAP_MISC                                           :{WHITE}不明なエラーが発生しました。ファイルが破損している可能性があります
+STR_ERROR_PNGMAP                                                :PNGファイルから地形が読み込めません
+STR_ERROR_PNGMAP_FILE_NOT_FOUND                                 :ファイルが見つかりません
+STR_ERROR_PNGMAP_IMAGE_TYPE                                     :イメージのフォーマットを変換できませんでした。8ビットもしくは24ビットのPNGファイルにのみ対応しています
+STR_ERROR_PNGMAP_MISC                                           :不明なエラーが発生しました。ファイルが破損している可能性があります
 
-STR_ERROR_BMPMAP                                                :{WHITE}BMPファイルから地形が読み込めません
-STR_ERROR_BMPMAP_IMAGE_TYPE                                     :{WHITE}イメージのフォーマットを変換できませんでした
+STR_ERROR_BMPMAP                                                :BMPファイルから地形が読み込めません
+STR_ERROR_BMPMAP_IMAGE_TYPE                                     :イメージのフォーマットを変換できませんでした
 
-STR_ERROR_HEIGHTMAP_TOO_LARGE                                   :{WHITE}イメージが大きすぎます
+STR_ERROR_HEIGHTMAP_TOO_LARGE                                   :イメージが大きすぎます
 
 STR_WARNING_HEIGHTMAP_SCALE_CAPTION                             :{WHITE}リサイズ警告
 STR_WARNING_HEIGHTMAP_SCALE_MESSAGE                             :{YELLOW}ソース地図をリサイズしすぎることはお勧めしません。地形作成を続けてもよろしいですか？
@@ -4826,280 +5114,305 @@ STR_WARNING_FALLBACK_SOUNDSET                                   :{WHITE}フォ�
 STR_WARNING_SCREENSHOT_SIZE_CAPTION                             :{WHITE}巨大なスクリーンショット
 STR_WARNING_SCREENSHOT_SIZE_MESSAGE                             :{YELLOW}このスクリーンショットのサイズは {COMMA}×{COMMA} ピクセルになります。このまま続行してもよろしいですか?
 
-STR_MESSAGE_HEIGHTMAP_SUCCESSFULLY                              :{WHITE}ハイトマップは正常に '{STRING}' として保存されました。最高峰は {NUM} です。
-STR_MESSAGE_SCREENSHOT_SUCCESSFULLY                             :{WHITE}スクリーンショットを'{STRING}'に正常に保存しました
-STR_ERROR_SCREENSHOT_FAILED                                     :{WHITE}スクリーンショットの保存に失敗しました!
+STR_MESSAGE_HEIGHTMAP_SUCCESSFULLY                              :ハイトマップは正常に '{STRING}' として保存されました。最高高度は {NUM} です。
+STR_MESSAGE_SCREENSHOT_SUCCESSFULLY                             :スクリーンショットを'{STRING}'に正常に保存しました
+STR_ERROR_SCREENSHOT_FAILED                                     :スクリーンショットの保存に失敗しました!
 
 # Error message titles
 STR_ERROR_MESSAGE_CAPTION                                       :{YELLOW}メッセージ
 STR_ERROR_MESSAGE_CAPTION_OTHER_COMPANY                         :{YELLOW}{COMPANY}からのメッセージ
 
 # Generic construction errors
-STR_ERROR_OFF_EDGE_OF_MAP                                       :{WHITE}マップからはみ出します
-STR_ERROR_TOO_CLOSE_TO_EDGE_OF_MAP                              :{WHITE}}マップ端に近すぎます
-STR_ERROR_NOT_ENOUGH_CASH_REQUIRES_CURRENCY                     :{WHITE}資金が足りません。{CURRENCY_LONG}必要です
-STR_ERROR_FLAT_LAND_REQUIRED                                    :{WHITE}平地が必要です
-STR_ERROR_LAND_SLOPED_IN_WRONG_DIRECTION                        :{WHITE}土地の傾きが違います
-STR_ERROR_CAN_T_DO_THIS                                         :{WHITE}それをすることはできません
-STR_ERROR_BUILDING_MUST_BE_DEMOLISHED                           :{WHITE}先に建物を撤去しなければなりません
-STR_ERROR_CAN_T_CLEAR_THIS_AREA                                 :{WHITE}この範囲を撤去することはできません
-STR_ERROR_SITE_UNSUITABLE                                       :{WHITE}地形が不適当です
-STR_ERROR_ALREADY_BUILT                                         :{WHITE}既に設置されています
-STR_ERROR_OWNED_BY                                              :{WHITE}{STRING}の所有設備です
-STR_ERROR_AREA_IS_OWNED_BY_ANOTHER                              :{WHITE}この土地は他の会社に所有されています
-STR_ERROR_TERRAFORM_LIMIT_REACHED                               :{WHITE}一度にできる整地量を越えています
-STR_ERROR_CLEARING_LIMIT_REACHED                                :{WHITE}一度にできる撤去量を越えています
-STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :{WHITE}木の本数が多すぎます
-STR_ERROR_NAME_MUST_BE_UNIQUE                                   :{WHITE}名前は重複してはいけません
-STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :{WHITE}{STRING}があります
-STR_ERROR_NOT_ALLOWED_WHILE_PAUSED                              :{WHITE}ポーズ中にはできない行動です
+STR_ERROR_OFF_EDGE_OF_MAP                                       :マップからはみ出します
+STR_ERROR_TOO_CLOSE_TO_EDGE_OF_MAP                              :マップ端に近すぎます
+STR_ERROR_NOT_ENOUGH_CASH_REQUIRES_CURRENCY                     :資金が足りません。{CURRENCY_LONG}必要です
+STR_ERROR_FLAT_LAND_REQUIRED                                    :平地が必要です
+STR_ERROR_LAND_SLOPED_IN_WRONG_DIRECTION                        :土地の傾きが違います
+STR_ERROR_CAN_T_DO_THIS                                         :それをすることはできません
+STR_ERROR_BUILDING_MUST_BE_DEMOLISHED                           :先に建物を撤去しなければなりません
+STR_ERROR_BUILDING_IS_PROTECTED                                 :この建物は保護されています
+STR_ERROR_CAN_T_CLEAR_THIS_AREA                                 :この範囲を撤去することはできません
+STR_ERROR_SITE_UNSUITABLE                                       :地形が不適当です
+STR_ERROR_ALREADY_BUILT                                         :既に設置されています
+STR_ERROR_OWNED_BY                                              :{STRING}の所有設備です
+STR_ERROR_AREA_IS_OWNED_BY_ANOTHER                              :この土地は他の会社に所有されています
+STR_ERROR_TERRAFORM_LIMIT_REACHED                               :一度にできる整地量を超えています
+STR_ERROR_CLEARING_LIMIT_REACHED                                :一度にできる撤去量を超えています
+STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :木の本数が多すぎます
+STR_ERROR_NAME_MUST_BE_UNIQUE                                   :名前は重複してはいけません
+STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :{STRING}があります
+STR_ERROR_NOT_ALLOWED_WHILE_PAUSED                              :ポーズ中にはできない行動です
 
 # Local authority errors
-STR_ERROR_LOCAL_AUTHORITY_REFUSES_TO_ALLOW_THIS                 :{WHITE}{TOWN}の地方自治体が反対しています
-STR_ERROR_LOCAL_AUTHORITY_REFUSES_AIRPORT                       :{WHITE}{TOWN}の地方自治体はこれ以上の空港建設を許可しません
-STR_ERROR_LOCAL_AUTHORITY_REFUSES_NOISE                         :{WHITE}{TOWN}の地方自治体は騒音公害の懸念から空港建設を許可しません
-STR_ERROR_BRIBE_FAILED                                          :{WHITE}あなたの行った贈収賄が地元当局に露見しました!
+STR_ERROR_LOCAL_AUTHORITY_REFUSES_TO_ALLOW_THIS                 :{TOWN}の地方自治体が反対しています
+STR_ERROR_LOCAL_AUTHORITY_REFUSES_AIRPORT                       :{TOWN}の地方自治体はこれ以上の空港建設を許可しません
+STR_ERROR_LOCAL_AUTHORITY_REFUSES_NOISE                         :{TOWN}の地方自治体は騒音公害の懸念から空港建設を許可しません
+STR_ERROR_BRIBE_FAILED                                          :あなたの行った贈収賄が地元当局に露見しました!
 
 # Levelling errors
-STR_ERROR_CAN_T_RAISE_LAND_HERE                                 :{WHITE}この土地を上げられません
-STR_ERROR_CAN_T_LOWER_LAND_HERE                                 :{WHITE}この土地を下げられません
-STR_ERROR_CAN_T_LEVEL_LAND_HERE                                 :{WHITE}この土地を平坦にできません...
-STR_ERROR_EXCAVATION_WOULD_DAMAGE                               :{WHITE}ここを掘削するとトンネルが破壊されます
-STR_ERROR_ALREADY_AT_SEA_LEVEL                                  :{WHITE}すでに海水位です
-STR_ERROR_TOO_HIGH                                              :{WHITE}高すぎます
-STR_ERROR_ALREADY_LEVELLED                                      :{WHITE}すでに平坦になっています
-STR_ERROR_BRIDGE_TOO_HIGH_AFTER_LOWER_LAND                      :{WHITE}地形を変更すると上を走る橋梁を支えられなくなります
+STR_ERROR_CAN_T_RAISE_LAND_HERE                                 :この土地を上げられません
+STR_ERROR_CAN_T_LOWER_LAND_HERE                                 :この土地を下げられません
+STR_ERROR_CAN_T_LEVEL_LAND_HERE                                 :この土地を平坦にできません
+STR_ERROR_EXCAVATION_WOULD_DAMAGE                               :ここを掘削するとトンネルが破壊されます
+STR_ERROR_ALREADY_AT_SEA_LEVEL                                  :すでに海水位です
+STR_ERROR_TOO_HIGH                                              :高すぎます
+STR_ERROR_ALREADY_LEVELLED                                      :すでに平坦になっています
+STR_ERROR_BRIDGE_TOO_HIGH_AFTER_LOWER_LAND                      :地形を変更すると橋の高さが高くなりすぎます
+STR_ERROR_MUST_DEMOLISH_RIVER_FIRST                             :先に川を撤去しなければなりません
 
 # Company related errors
-STR_ERROR_CAN_T_CHANGE_COMPANY_NAME                             :{WHITE}会社名を変更できません
-STR_ERROR_CAN_T_CHANGE_PRESIDENT                                :{WHITE}社長名を変更できません
+STR_ERROR_CAN_T_CHANGE_COMPANY_NAME                             :会社名を変更できません
+STR_ERROR_CAN_T_CHANGE_PRESIDENT                                :社長名を変更できません
 
-STR_ERROR_MAXIMUM_PERMITTED_LOAN                                :{WHITE}最高借入金は{CURRENCY_LONG}です
-STR_ERROR_CAN_T_BORROW_ANY_MORE_MONEY                           :{WHITE}これ以上は借入できません
-STR_ERROR_LOAN_ALREADY_REPAID                                   :{WHITE}全額返済済みです
-STR_ERROR_CURRENCY_REQUIRED                                     :{WHITE}{CURRENCY_LONG}が必要です
-STR_ERROR_CAN_T_REPAY_LOAN                                      :{WHITE}借入金を返済できません
-STR_ERROR_INSUFFICIENT_FUNDS                                    :{WHITE}借入金を送金することはできません
-STR_ERROR_CAN_T_GIVE_MONEY                                      :{WHITE}この会社にお金を渡すことはできません...
-STR_ERROR_CAN_T_BUY_COMPANY                                     :{WHITE}会社を買収できません
-STR_ERROR_CAN_T_BUILD_COMPANY_HEADQUARTERS                      :{WHITE}会社の本社ビルを建設できません
+STR_ERROR_MAXIMUM_PERMITTED_LOAN                                :最高借入金は{CURRENCY_LONG}です
+STR_ERROR_CAN_T_BORROW_ANY_MORE_MONEY                           :これ以上は借入できません
+STR_ERROR_LOAN_ALREADY_REPAID                                   :全額返済済みです
+STR_ERROR_CURRENCY_REQUIRED                                     :{CURRENCY_LONG}が必要です
+STR_ERROR_CAN_T_REPAY_LOAN                                      :借入金を返済できません
+STR_ERROR_INSUFFICIENT_FUNDS                                    :借入金を送金することはできません
+STR_ERROR_CAN_T_GIVE_MONEY                                      :この会社にお金を渡すことはできません
+STR_ERROR_CAN_T_BUY_COMPANY                                     :会社を買収できません
+STR_ERROR_CAN_T_BUILD_COMPANY_HEADQUARTERS                      :会社の本社ビルを建設できません
 
 # Town related errors
-STR_ERROR_CAN_T_GENERATE_TOWN                                   :{WHITE}街を設置できません...
-STR_ERROR_CAN_T_RENAME_TOWN                                     :{WHITE}街名を変更できません
-STR_ERROR_CAN_T_FOUND_TOWN_HERE                                 :{WHITE}ここには街を建設できません
-STR_ERROR_CAN_T_EXPAND_TOWN                                     :{WHITE}街を拡大できません
-STR_ERROR_TOO_CLOSE_TO_ANOTHER_TOWN                             :{WHITE}他の街に近すぎます
-STR_ERROR_TOO_MANY_TOWNS                                        :{WHITE}街数の制限を超えています
-STR_ERROR_NO_SPACE_FOR_TOWN                                     :{WHITE}マップに空きスペースがありません
-STR_ERROR_ROAD_WORKS_IN_PROGRESS                                :{WHITE}道路補修工事中です
-STR_ERROR_TOWN_CAN_T_DELETE                                     :{WHITE}街を削除できません{}この街名を参照する停留施設・車庫か、街が所有するタイルが除去できません
-STR_ERROR_STATUE_NO_SUITABLE_PLACE                              :{WHITE}街の中心部に像を建てるのに適した場所がありません
-STR_ERROR_CAN_T_BUILD_HOUSE                                     :{WHITE}本社ビルを建築できません...
+STR_ERROR_CAN_T_GENERATE_TOWN                                   :街を設置できません
+STR_ERROR_CAN_T_RENAME_TOWN                                     :街名を変更できません
+STR_ERROR_CAN_T_FOUND_TOWN_HERE                                 :ここには街を建設できません
+STR_ERROR_CAN_T_EXPAND_TOWN                                     :街を拡大できません
+STR_ERROR_TOO_CLOSE_TO_ANOTHER_TOWN                             :他の街に近すぎます
+STR_ERROR_TOO_MANY_TOWNS                                        :街数の制限を超えています
+STR_ERROR_NO_SPACE_FOR_TOWN                                     :マップに空きスペースがありません
+STR_ERROR_ROAD_WORKS_IN_PROGRESS                                :道路補修工事中です
+STR_ERROR_TOWN_CAN_T_DELETE                                     :街を削除できません{}{}この街名を参照する停留施設・車庫か、街が所有するタイルが除去できません
+STR_ERROR_STATUE_NO_SUITABLE_PLACE                              :街の中心部に像を建てるのに適した場所がありません
+STR_ERROR_CAN_T_BUILD_HOUSE                                     :建物を建設できません
 
 # Industry related errors
-STR_ERROR_TOO_MANY_INDUSTRIES                                   :{WHITE}産業の制限軒数を超えています
-STR_ERROR_CAN_T_GENERATE_INDUSTRIES                             :{WHITE}産業拠点を建設できません
-STR_ERROR_CAN_T_BUILD_HERE                                      :{WHITE}ここに{STRING}を建設できません
-STR_ERROR_CAN_T_CONSTRUCT_THIS_INDUSTRY                         :{WHITE}この産業拠点はここには建設できません
-STR_ERROR_CAN_T_PROSPECT_INDUSTRY                               :{WHITE}調査/探鉱できませんでした…
-STR_ERROR_INDUSTRY_TOO_CLOSE                                    :{WHITE}他の産業に近すぎます
-STR_ERROR_MUST_FOUND_TOWN_FIRST                                 :{WHITE}先に街を開設しなければなりません
-STR_ERROR_ONLY_ONE_ALLOWED_PER_TOWN                             :{WHITE}街に一つしか建設できません
-STR_ERROR_CAN_ONLY_BE_BUILT_IN_TOWNS_WITH_POPULATION_OF_1200    :{WHITE}人口が1200人以上の街のみに建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_IN_RAINFOREST                       :{WHITE}熱帯雨林地域のみに建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_IN_DESERT                           :{WHITE}砂漠地域のみに建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_IN_TOWNS                            :{WHITE}街内のみに建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_NEAR_TOWN_CENTER                    :{WHITE}街の中心部にのみ建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_IN_LOW_AREAS                        :{WHITE}高度が低い地域にのみ建設できます
-STR_ERROR_CAN_ONLY_BE_POSITIONED                                :{WHITE}マップ端部のみに設置できます
-STR_ERROR_FOREST_CAN_ONLY_BE_PLANTED                            :{WHITE}雪線上のみに植林できます
-STR_ERROR_CAN_ONLY_BE_BUILT_ABOVE_SNOW_LINE                     :{WHITE}降雪線より上にのみ建設できます
-STR_ERROR_CAN_ONLY_BE_BUILT_BELOW_SNOW_LINE                     :{WHITE}降雪線より下にのみ建設できます
+STR_ERROR_TOO_MANY_INDUSTRIES                                   :産業数の制限を超えています
+STR_ERROR_CAN_T_GENERATE_INDUSTRIES                             :産業拠点を建設できません
+STR_ERROR_CAN_T_BUILD_HERE                                      :ここに{STRING}を建設できません
+STR_ERROR_CAN_T_CONSTRUCT_THIS_INDUSTRY                         :この産業拠点はここには建設できません
+STR_ERROR_CAN_T_PROSPECT_INDUSTRY                               :調査/探鉱できませんでした…
+STR_ERROR_INDUSTRY_TOO_CLOSE                                    :他の産業に近すぎます
+STR_ERROR_MUST_FOUND_TOWN_FIRST                                 :先に街を開設しなければなりません
+STR_ERROR_ONLY_ONE_ALLOWED_PER_TOWN                             :街に一つしか建設できません
+STR_ERROR_CAN_ONLY_BE_BUILT_IN_TOWNS_WITH_POPULATION_OF_1200    :人口が1200人以上の街のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_IN_RAINFOREST                       :熱帯雨林地域のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_IN_DESERT                           :砂漠地域のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_IN_TOWNS                            :街内の建物がある場所のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_NEAR_TOWN_CENTER                    :街の中心部のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_IN_LOW_AREAS                        :高度が低い地域のみに建設できます
+STR_ERROR_CAN_ONLY_BE_POSITIONED                                :マップ端部のみに設置できます
+STR_ERROR_FOREST_CAN_ONLY_BE_PLANTED                            :雪線上のみに植林できます
+STR_ERROR_CAN_ONLY_BE_BUILT_ABOVE_SNOW_LINE                     :降雪線より上のみに建設できます
+STR_ERROR_CAN_ONLY_BE_BUILT_BELOW_SNOW_LINE                     :降雪線より下のみに建設できます
 
-STR_ERROR_PROSPECTING_WAS_UNLUCKY                               :{WHITE}運が悪かったため、資金調達が見込めませんでした。再試行してください
-STR_ERROR_NO_SUITABLE_PLACES_FOR_PROSPECTING                    :{WHITE}この産業で期待できる土地がありませんでした
-STR_ERROR_NO_SUITABLE_PLACES_FOR_INDUSTRIES                     :{WHITE}産業「{STRING}」を建設するのに適切な土地がありません
-STR_ERROR_NO_SUITABLE_PLACES_FOR_INDUSTRIES_EXPLANATION         :{WHITE}よりよいマップを作成するため、生成パラメーターを変更します
+STR_ERROR_PROSPECTING_WAS_UNLUCKY                               :不運にも産業の開発に失敗しました。再挑戦してください
+STR_ERROR_NO_SUITABLE_PLACES_FOR_PROSPECTING                    :この産業に適した土地がありませんでした
+STR_ERROR_NO_SUITABLE_PLACES_FOR_INDUSTRIES                     :産業「{STRING}」を建設するのに適切な土地がありません
+STR_ERROR_NO_SUITABLE_PLACES_FOR_INDUSTRIES_EXPLANATION         :よりよいマップを作成するため、パラメーターを変更してみてください
 
 # Station construction related errors
-STR_ERROR_CAN_T_BUILD_RAILROAD_STATION                          :{WHITE}ここには駅を建設できません
-STR_ERROR_CAN_T_BUILD_BUS_STATION                               :{WHITE}ここにはバス停を建設できません
-STR_ERROR_CAN_T_BUILD_TRUCK_STATION                             :{WHITE}ここには荷役所を建設できません
-STR_ERROR_CAN_T_BUILD_PASSENGER_TRAM_STATION                    :{WHITE}ここには乗客用電停を建設できません
-STR_ERROR_CAN_T_BUILD_CARGO_TRAM_STATION                        :{WHITE}ここには貨物用電停を建設できません
-STR_ERROR_CAN_T_BUILD_DOCK_HERE                                 :{WHITE}ここには埠頭を建設できません
-STR_ERROR_CAN_T_BUILD_AIRPORT_HERE                              :{WHITE}ここには空港を建設できません
+STR_ERROR_CAN_T_BUILD_RAILROAD_STATION                          :ここには鉄道駅を建設できません
+STR_ERROR_CAN_T_BUILD_BUS_STATION                               :ここにはバス停を建設できません
+STR_ERROR_CAN_T_BUILD_TRUCK_STATION                             :ここには荷役所を建設できません
+STR_ERROR_CAN_T_BUILD_PASSENGER_TRAM_STATION                    :ここには旅客用電停を建設できません
+STR_ERROR_CAN_T_BUILD_CARGO_TRAM_STATION                        :ここには貨物用電停を建設できません
+STR_ERROR_CAN_T_BUILD_DOCK_HERE                                 :ここには埠頭を建設できません
+STR_ERROR_CAN_T_BUILD_AIRPORT_HERE                              :ここには空港を建設できません
 
-STR_ERROR_ADJOINS_MORE_THAN_ONE_EXISTING                        :{WHITE}複数の既存停留施設に接しています
-STR_ERROR_STATION_TOO_SPREAD_OUT                                :{WHITE}駅が広すぎます
-STR_ERROR_TOO_MANY_STATIONS_LOADING                             :{WHITE}停留施設が多すぎます
-STR_ERROR_TOO_MANY_STATION_SPECS                                :{WHITE}駅の部分が多すぎます
-STR_ERROR_TOO_MANY_BUS_STOPS                                    :{WHITE}バス停が多すぎます
-STR_ERROR_TOO_MANY_TRUCK_STOPS                                  :{WHITE}荷役所が多すぎます
-STR_ERROR_TOO_CLOSE_TO_ANOTHER_DOCK                             :{WHITE}他の埠頭に近すぎます
-STR_ERROR_TOO_CLOSE_TO_ANOTHER_AIRPORT                          :{WHITE}他の空港に近すぎます
-STR_ERROR_CAN_T_RENAME_STATION                                  :{WHITE}駅名を変更できません
-STR_ERROR_DRIVE_THROUGH_ON_TOWN_ROAD                            :{WHITE}... 道路は街が所有しています
-STR_ERROR_DRIVE_THROUGH_DIRECTION                               :{WHITE}道の向きが違います
-STR_ERROR_DRIVE_THROUGH_CORNER                                  :{WHITE}路側型停留所は曲がり角には設置できません
-STR_ERROR_DRIVE_THROUGH_JUNCTION                                :{WHITE}路側型停留所は交差点には設置できません
+STR_ERROR_ADJOINS_MORE_THAN_ONE_EXISTING                        :複数の既存停留施設に接しています
+STR_ERROR_STATION_TOO_SPREAD_OUT                                :駅が広すぎます
+STR_ERROR_STATION_DISALLOWED_NUMBER_TRACKS                      :サポートされていないホーム数です
+STR_ERROR_STATION_DISALLOWED_LENGTH                             :サポートされていないホームの長さです
+STR_ERROR_TOO_MANY_STATIONS_LOADING                             :停留施設が多すぎます
+STR_ERROR_TOO_MANY_STATION_SPECS                                :駅の部分が多すぎます
+STR_ERROR_TOO_MANY_BUS_STOPS                                    :バス停が多すぎます
+STR_ERROR_TOO_MANY_TRUCK_STOPS                                  :荷役所が多すぎます
+STR_ERROR_TOO_CLOSE_TO_ANOTHER_DOCK                             :他の埠頭に近すぎます
+STR_ERROR_TOO_CLOSE_TO_ANOTHER_AIRPORT                          :他の空港に近すぎます
+STR_ERROR_CAN_T_RENAME_STATION                                  :駅名を変更できません
+STR_ERROR_CAN_T_MOVE_STATION_NAME                               :駅の標識を移動できません
+STR_ERROR_DRIVE_THROUGH_ON_TOWN_ROAD                            :道路は街が所有しています
+STR_ERROR_DRIVE_THROUGH_DIRECTION                               :道路の向きが違います
+STR_ERROR_DRIVE_THROUGH_CORNER                                  :路側型停留所は曲がり角には設置できません
+STR_ERROR_DRIVE_THROUGH_JUNCTION                                :路側型停留所は交差点には設置できません
 
 # Station destruction related errors
-STR_ERROR_CAN_T_REMOVE_PART_OF_STATION                          :{WHITE}駅のこの部分を撤去できません
-STR_ERROR_MUST_REMOVE_RAILWAY_STATION_FIRST                     :{WHITE}先に駅を撤去しなければなりません
-STR_ERROR_CAN_T_REMOVE_BUS_STATION                              :{WHITE}バス停を撤去できません
-STR_ERROR_CAN_T_REMOVE_TRUCK_STATION                            :{WHITE}荷役所を撤去できません
-STR_ERROR_CAN_T_REMOVE_PASSENGER_TRAM_STATION                   :{WHITE}旅客用電停を撤去できません
-STR_ERROR_CAN_T_REMOVE_CARGO_TRAM_STATION                       :{WHITE}貨物用電停を撤去できません
-STR_ERROR_MUST_REMOVE_ROAD_STOP_FIRST                           :{WHITE}先にバス停を撤去しなければなりません
-STR_ERROR_THERE_IS_NO_STATION                                   :{WHITE}ここには駅がありません
+STR_ERROR_CAN_T_REMOVE_PART_OF_STATION                          :駅のこの部分を撤去できません
+STR_ERROR_MUST_REMOVE_RAILWAY_STATION_FIRST                     :先に駅を撤去しなければなりません
+STR_ERROR_CAN_T_REMOVE_BUS_STATION                              :バス停を撤去できません
+STR_ERROR_CAN_T_REMOVE_TRUCK_STATION                            :荷役所を撤去できません
+STR_ERROR_CAN_T_REMOVE_PASSENGER_TRAM_STATION                   :旅客用電停を撤去できません
+STR_ERROR_CAN_T_REMOVE_CARGO_TRAM_STATION                       :貨物用電停を撤去できません
+STR_ERROR_MUST_REMOVE_ROAD_STOP_FIRST                           :先にバス停を撤去しなければなりません
+STR_ERROR_THERE_IS_NO_STATION                                   :ここには駅がありません
 
-STR_ERROR_MUST_DEMOLISH_RAILROAD                                :{WHITE}先に駅を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_BUS_STATION_FIRST                       :{WHITE}先にバス停を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_TRUCK_STATION_FIRST                     :{WHITE}先にバス停を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_PASSENGER_TRAM_STATION_FIRST            :{WHITE}先に旅客用電停を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_CARGO_TRAM_STATION_FIRST                :{WHITE}先に貨物用電停を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_DOCK_FIRST                              :{WHITE}先に埠頭を撤去しなければなりません
-STR_ERROR_MUST_DEMOLISH_AIRPORT_FIRST                           :{WHITE}先に空港を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_RAILROAD                                :先に駅を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_BUS_STATION_FIRST                       :先にバス停を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_TRUCK_STATION_FIRST                     :先に荷役所を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_PASSENGER_TRAM_STATION_FIRST            :先に旅客用電停を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_CARGO_TRAM_STATION_FIRST                :先に貨物用電停を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_DOCK_FIRST                              :先に埠頭を撤去しなければなりません
+STR_ERROR_MUST_DEMOLISH_AIRPORT_FIRST                           :先に空港を撤去しなければなりません
 
 # Waypoint related errors
-STR_ERROR_WAYPOINT_ADJOINS_MORE_THAN_ONE_EXISTING               :{WHITE}複数の既存中継駅と隣接しています
-STR_ERROR_TOO_CLOSE_TO_ANOTHER_WAYPOINT                         :{WHITE}他の中継駅に近すぎます
+STR_ERROR_WAYPOINT_ADJOINS_MORE_THAN_ONE_EXISTING               :複数の既存中継点に接しています
+STR_ERROR_TOO_CLOSE_TO_ANOTHER_WAYPOINT                         :他の中継点に近すぎます
 
-STR_ERROR_CAN_T_BUILD_RAIL_WAYPOINT                             :{WHITE}ここには中継駅を建設できません
-STR_ERROR_CAN_T_BUILD_ROAD_WAYPOINT                             :{WHITE}ここには中継点を建設できません...
-STR_ERROR_CAN_T_POSITION_BUOY_HERE                              :{WHITE}ここにはブイを設置できません
+STR_ERROR_CAN_T_BUILD_RAIL_WAYPOINT                             :ここには中継駅を建設できません
+STR_ERROR_CAN_T_BUILD_ROAD_WAYPOINT                             :ここには中継点を建設できません
+STR_ERROR_CAN_T_POSITION_BUOY_HERE                              :ここにはブイを設置できません
 STR_ERROR_CAN_T_CHANGE_WAYPOINT_NAME                            :{WHITE}中継駅名を変更できません
+STR_ERROR_CAN_T_MOVE_WAYPOINT_NAME                              :中継点の標識を移動できません
 
-STR_ERROR_CAN_T_REMOVE_RAIL_WAYPOINT                            :{WHITE}この中継駅を撤去できません
-STR_ERROR_MUST_REMOVE_RAILWAYPOINT_FIRST                        :{WHITE}中継駅を先に撤去してください
-STR_ERROR_BUOY_IN_THE_WAY                                       :{WHITE}ブイがあります
-STR_ERROR_BUOY_IS_IN_USE                                        :{WHITE}このブイは他社のものです!
+STR_ERROR_CAN_T_REMOVE_RAIL_WAYPOINT                            :この中継駅を撤去できません
+STR_ERROR_CAN_T_REMOVE_ROAD_WAYPOINT                            :この中継点を撤去できません
+STR_ERROR_MUST_REMOVE_RAILWAYPOINT_FIRST                        :先に中継駅を撤去しなければなりません
+STR_ERROR_MUST_REMOVE_ROADWAYPOINT_FIRST                        :先に中継点を撤去しなければなりません
+STR_ERROR_BUOY_IN_THE_WAY                                       :ブイがあります
+STR_ERROR_BUOY_IS_IN_USE                                        :このブイは他社のものです
 
 # Depot related errors
-STR_ERROR_CAN_T_BUILD_TRAIN_DEPOT                               :{WHITE}ここには列車庫を建設できません
-STR_ERROR_CAN_T_BUILD_ROAD_DEPOT                                :{WHITE}ここには車庫を建設できません
-STR_ERROR_CAN_T_BUILD_TRAM_DEPOT                                :{WHITE}ここには路面車両庫を建設できません
-STR_ERROR_CAN_T_BUILD_SHIP_DEPOT                                :{WHITE}ここには造船所を建設できません
+STR_ERROR_CAN_T_BUILD_TRAIN_DEPOT                               :ここには列車庫を建設できません
+STR_ERROR_CAN_T_BUILD_ROAD_DEPOT                                :ここには車庫を建設できません
+STR_ERROR_CAN_T_BUILD_TRAM_DEPOT                                :ここには路面車両庫を建設できません
+STR_ERROR_CAN_T_BUILD_SHIP_DEPOT                                :ここには造船所を建設できません
 
-STR_ERROR_CAN_T_RENAME_DEPOT                                    :{WHITE}車庫の名前を変更できません...
+STR_ERROR_CAN_T_RENAME_DEPOT                                    :車庫の名前を変更できません
 
-STR_ERROR_TRAIN_MUST_BE_STOPPED_INSIDE_DEPOT                    :{WHITE}列車庫に戻って運用を停止する必要があります
-STR_ERROR_ROAD_VEHICLE_MUST_BE_STOPPED_INSIDE_DEPOT             :{WHITE}車庫に戻って運用を停止する必要があります
-STR_ERROR_SHIP_MUST_BE_STOPPED_INSIDE_DEPOT                     :{WHITE}造船所に戻って運用を停止する必要があります
-STR_ERROR_AIRCRAFT_MUST_BE_STOPPED_INSIDE_HANGAR                :{WHITE}格納庫に戻って運用を停止する必要があります
+STR_ERROR_TRAIN_MUST_BE_STOPPED_INSIDE_DEPOT                    :列車庫に戻って運用を停止する必要があります
+STR_ERROR_ROAD_VEHICLE_MUST_BE_STOPPED_INSIDE_DEPOT             :車庫に戻って運用を停止する必要があります
+STR_ERROR_SHIP_MUST_BE_STOPPED_INSIDE_DEPOT                     :造船所に戻って運用を停止する必要があります
+STR_ERROR_AIRCRAFT_MUST_BE_STOPPED_INSIDE_HANGAR                :格納庫に戻って運用を停止する必要があります
 
-STR_ERROR_TRAINS_CAN_ONLY_BE_ALTERED_INSIDE_A_DEPOT             :{WHITE}列車の編成変更は列車庫内でのみ行えます
-STR_ERROR_TRAIN_TOO_LONG                                        :{WHITE}列車が長過ぎます
-STR_ERROR_CAN_T_REVERSE_DIRECTION_RAIL_VEHICLE                  :{WHITE}進行方向を反転できません
-STR_ERROR_CAN_T_REVERSE_DIRECTION_RAIL_VEHICLE_MULTIPLE_UNITS   :{WHITE}重連車両を単体で反転させることはできません
+STR_ERROR_TRAINS_CAN_ONLY_BE_ALTERED_INSIDE_A_DEPOT             :列車の編成変更は列車庫内でのみ行えます
+STR_ERROR_TRAIN_TOO_LONG                                        :列車が長過ぎます
+STR_ERROR_CAN_T_REVERSE_DIRECTION_RAIL_VEHICLE                  :進行方向を反転できません
+STR_ERROR_CAN_T_REVERSE_DIRECTION_RAIL_VEHICLE_MULTIPLE_UNITS   :重連車両を単体で反転させることはできません
 STR_ERROR_INCOMPATIBLE_RAIL_TYPES                               :線路に互換性がありません
 
-STR_ERROR_CAN_T_MOVE_VEHICLE                                    :{WHITE}この輸送機器を移動できません
-STR_ERROR_REAR_ENGINE_FOLLOW_FRONT                              :{WHITE}重連の後部車両のみを操作することはできません
-STR_ERROR_UNABLE_TO_FIND_ROUTE_TO                               :{WHITE}付近の車庫への経路が見つかりません
-STR_ERROR_UNABLE_TO_FIND_LOCAL_DEPOT                            :{WHITE}付近に車庫が見つかりません
+STR_ERROR_CAN_T_MOVE_VEHICLE                                    :この輸送機器を移動できません
+STR_ERROR_REAR_ENGINE_FOLLOW_FRONT                              :重連の後部車両のみを操作することはできません
+STR_ERROR_UNABLE_TO_FIND_ROUTE_TO                               :付近の車庫への経路が見つかりません
+STR_ERROR_UNABLE_TO_FIND_LOCAL_DEPOT                            :付近に車庫が見つかりません
+STR_ERROR_UNABLE_TO_FIND_LOCAL_HANGAR                           :付近に格納庫が見つかりません
 
 STR_ERROR_DEPOT_WRONG_DEPOT_TYPE                                :車庫の種類が一致しません
 
 # Depot unbunching related errors
+STR_ERROR_UNBUNCHING_ONLY_ONE_ALLOWED                           :運転間隔調整の指令は一つしか設定できません
+STR_ERROR_UNBUNCHING_NO_FULL_LOAD                               :輸送機器に運転間隔調整の指令を設定している場合、満載の指令は使用できません
+STR_ERROR_UNBUNCHING_NO_UNBUNCHING_FULL_LOAD                    :満載の指令を設定している輸送機器には、運転間隔調整の指令は使用できません
+STR_ERROR_UNBUNCHING_NO_CONDITIONAL                             :輸送機器に運転間隔調整の指令を設定している場合、条件分岐は使用できません
+STR_ERROR_UNBUNCHING_NO_UNBUNCHING_CONDITIONAL                  :条件分岐を設定している輸送機器には、運転間隔調整の指令は使用できません
 
 # Autoreplace related errors
-STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{WHITE}{VEHICLE}は置換後では長すぎます
-STR_ERROR_AUTOREPLACE_NOTHING_TO_DO                             :{WHITE}この輸送機器の自動置換/更新は行われませんでした
+STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{VEHICLE}は置換後では長すぎます
+STR_ERROR_AUTOREPLACE_NOTHING_TO_DO                             :この輸送機器の自動置換/更新は行われませんでした
 STR_ERROR_AUTOREPLACE_MONEY_LIMIT                               :(最低資金が確保できていません)
-STR_ERROR_AUTOREPLACE_INCOMPATIBLE_CARGO                        :{WHITE}新しい車両は{STRING}を運ぶことができません
-STR_ERROR_AUTOREPLACE_INCOMPATIBLE_REFIT                        :{WHITE}新しい車両は順番に修理できません{NUM}
+STR_ERROR_AUTOREPLACE_INCOMPATIBLE_CARGO                        :新しい輸送機器は{STRING}を運ぶことができません
+STR_ERROR_AUTOREPLACE_INCOMPATIBLE_REFIT                        :新しい輸送機器は指令{NUM}において改造することができません
 
 # Rail construction errors
-STR_ERROR_IMPOSSIBLE_TRACK_COMBINATION                          :{WHITE}不可能な線路の組み合わせです
-STR_ERROR_MUST_REMOVE_SIGNALS_FIRST                             :{WHITE}先に信号を撤去しなければなりません
-STR_ERROR_NO_SUITABLE_RAILROAD_TRACK                            :{WHITE}適当な線路がありません
-STR_ERROR_MUST_REMOVE_RAILROAD_TRACK                            :{WHITE}先に線路を撤去しなければなりません
-STR_ERROR_CROSSING_ON_ONEWAY_ROAD                               :{WHITE}道路は一方通行または進入禁止です
-STR_ERROR_CROSSING_DISALLOWED_RAIL                              :{WHITE}このレール種別との平面交差はできません
-STR_ERROR_CROSSING_DISALLOWED_ROAD                              :{WHITE}この道路では踏切は作れません
-STR_ERROR_CAN_T_BUILD_SIGNALS_HERE                              :{WHITE}ここには信号を設置できません
-STR_ERROR_CAN_T_BUILD_RAILROAD_TRACK                            :{WHITE}ここには線路を敷設できません
-STR_ERROR_CAN_T_REMOVE_RAILROAD_TRACK                           :{WHITE}ここから線路を撤去できません
-STR_ERROR_CAN_T_REMOVE_SIGNALS_FROM                             :{WHITE}ここから信号を撤去できません
-STR_ERROR_SIGNAL_CAN_T_CONVERT_SIGNALS_HERE                     :{WHITE}この信号を交換できません
-STR_ERROR_THERE_IS_NO_RAILROAD_TRACK                            :{WHITE}線路がありません
-STR_ERROR_THERE_ARE_NO_SIGNALS                                  :{WHITE}信号がありません
+STR_ERROR_IMPOSSIBLE_TRACK_COMBINATION                          :不可能な線路の組み合わせです
+STR_ERROR_MUST_REMOVE_SIGNALS_FIRST                             :先に信号を撤去しなければなりません
+STR_ERROR_NO_SUITABLE_RAILROAD_TRACK                            :適当な線路がありません
+STR_ERROR_MUST_REMOVE_RAILROAD_TRACK                            :先に線路を撤去しなければなりません
+STR_ERROR_CROSSING_ON_ONEWAY_ROAD                               :道路は一方通行または進入禁止です
+STR_ERROR_CROSSING_DISALLOWED_RAIL                              :この種類の線路には踏切を設置できません
+STR_ERROR_CROSSING_DISALLOWED_ROAD                              :この種類の道路には踏切を設置できません
+STR_ERROR_CAN_T_BUILD_SIGNALS_HERE                              :ここには信号を設置できません
+STR_ERROR_CAN_T_BUILD_RAILROAD_TRACK                            :ここには線路を敷設できません
+STR_ERROR_CAN_T_REMOVE_RAILROAD_TRACK                           :ここから線路を撤去できません
+STR_ERROR_CAN_T_REMOVE_SIGNALS_FROM                             :ここから信号を撤去できません
+STR_ERROR_SIGNAL_CAN_T_CONVERT_SIGNALS_HERE                     :この信号を交換できません
+STR_ERROR_THERE_IS_NO_RAILROAD_TRACK                            :線路がありません
+STR_ERROR_THERE_ARE_NO_SIGNALS                                  :信号がありません
 
-STR_ERROR_CAN_T_CONVERT_RAIL                                    :{WHITE}この線路の種類を変更できません
+STR_ERROR_CAN_T_CONVERT_RAIL                                    :この線路の種類を変更できません
 
 # Road construction errors
-STR_ERROR_MUST_REMOVE_ROAD_FIRST                                :{WHITE}先に道路を撤去しなければなりません
-STR_ERROR_ONEWAY_ROADS_CAN_T_HAVE_JUNCTION                      :{WHITE}一方通行路は交差できません
-STR_ERROR_CAN_T_BUILD_ROAD_HERE                                 :{WHITE}ここには道路を敷設できません
-STR_ERROR_CAN_T_BUILD_TRAMWAY_HERE                              :{WHITE}ここには軌道を敷設できません
-STR_ERROR_CAN_T_REMOVE_ROAD_FROM                                :{WHITE}ここから道路を撤去できません
-STR_ERROR_CAN_T_REMOVE_TRAMWAY_FROM                             :{WHITE}ここから軌道を撤去できません
-STR_ERROR_THERE_IS_NO_ROAD                                      :{WHITE}道路がありません
-STR_ERROR_THERE_IS_NO_TRAMWAY                                   :{WHITE}軌道がありません
-STR_ERROR_CAN_T_CONVERT_ROAD                                    :{WHITE}この道路の種類は変更できません
-STR_ERROR_CAN_T_CONVERT_TRAMWAY                                 :{WHITE}ここで路面電車の種類を変更できません...
-STR_ERROR_NO_SUITABLE_ROAD                                      :{WHITE}適当な道路がありません
-STR_ERROR_NO_SUITABLE_TRAMWAY                                   :{WHITE}有効な路面電車がありません
+STR_ERROR_MUST_REMOVE_ROAD_FIRST                                :先に道路を撤去しなければなりません
+STR_ERROR_ONEWAY_ROADS_CAN_T_HAVE_JUNCTION                      :一方通行路は交差できません
+STR_ERROR_CAN_T_BUILD_ROAD_HERE                                 :ここには道路を敷設できません
+STR_ERROR_CAN_T_BUILD_TRAMWAY_HERE                              :ここには軌道を敷設できません
+STR_ERROR_CAN_T_REMOVE_ROAD_FROM                                :ここから道路を撤去できません
+STR_ERROR_CAN_T_REMOVE_TRAMWAY_FROM                             :ここから軌道を撤去できません
+STR_ERROR_THERE_IS_NO_ROAD                                      :道路がありません
+STR_ERROR_THERE_IS_NO_TRAMWAY                                   :軌道がありません
+STR_ERROR_CAN_T_CONVERT_ROAD                                    :この道路の種類を変更できません
+STR_ERROR_CAN_T_CONVERT_TRAMWAY                                 :この軌道の種類を変更できません
+STR_ERROR_NO_SUITABLE_ROAD                                      :適当な道路がありません
+STR_ERROR_NO_SUITABLE_TRAMWAY                                   :適当な軌道がありません
 
 # Waterway construction errors
-STR_ERROR_CAN_T_BUILD_CANALS                                    :{WHITE}ここには運河を建設できません
-STR_ERROR_CAN_T_BUILD_LOCKS                                     :{WHITE}ここには水門を建設できません
-STR_ERROR_CAN_T_PLACE_RIVERS                                    :{WHITE}ここには川を設置できません
-STR_ERROR_MUST_BE_BUILT_ON_WATER                                :{WHITE}水上に建設しなければなりません
-STR_ERROR_CAN_T_BUILD_ON_WATER                                  :{WHITE}水上には建設できません
-STR_ERROR_CAN_T_BUILD_ON_SEA                                    :{WHITE}海上には建設できません
-STR_ERROR_CAN_T_BUILD_ON_CANAL                                  :{WHITE}運河上には建設できません
-STR_ERROR_CAN_T_BUILD_ON_RIVER                                  :{WHITE}河川上には建設できません
-STR_ERROR_MUST_DEMOLISH_CANAL_FIRST                             :{WHITE}先に運河を撤去しなければなりません
-STR_ERROR_CAN_T_BUILD_AQUEDUCT_HERE                             :{WHITE}ここには水路橋を建設できません
+STR_ERROR_CAN_T_BUILD_CANALS                                    :ここには運河を建設できません
+STR_ERROR_CAN_T_BUILD_LOCKS                                     :ここには水門を建設できません
+STR_ERROR_CAN_T_PLACE_RIVERS                                    :ここには川を設置できません
+STR_ERROR_MUST_BE_BUILT_ON_WATER                                :水上に建設しなければなりません
+STR_ERROR_CAN_T_BUILD_ON_WATER                                  :水上には建設できません
+STR_ERROR_CAN_T_BUILD_ON_SEA                                    :海上には建設できません
+STR_ERROR_CAN_T_BUILD_ON_CANAL                                  :運河上には建設できません
+STR_ERROR_CAN_T_BUILD_ON_RIVER                                  :河川上には建設できません
+STR_ERROR_MUST_DEMOLISH_CANAL_FIRST                             :先に運河を撤去しなければなりません
+STR_ERROR_CAN_T_BUILD_AQUEDUCT_HERE                             :ここには水路橋を建設できません
 
 # Tree related errors
-STR_ERROR_TREE_ALREADY_HERE                                     :{WHITE}既に木が生えています
-STR_ERROR_TREE_WRONG_TERRAIN_FOR_TREE_TYPE                      :{WHITE}この樹種はこの地形に植林できまん
-STR_ERROR_CAN_T_PLANT_TREE_HERE                                 :{WHITE}ここには植林できません
+STR_ERROR_TREE_ALREADY_HERE                                     :既に木が生えています
+STR_ERROR_TREE_WRONG_TERRAIN_FOR_TREE_TYPE                      :この樹類はこの地形には植林できません
+STR_ERROR_CAN_T_PLANT_TREE_HERE                                 :ここには植林できません
 
 # Bridge related errors
-STR_ERROR_CAN_T_BUILD_BRIDGE_HERE                               :{WHITE}ここには橋を建設できません
-STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :{WHITE}先に橋を撤去しなければなりません
-STR_ERROR_CAN_T_START_AND_END_ON                                :{WHITE}開始点と終了点が同じです
-STR_ERROR_BRIDGEHEADS_NOT_SAME_HEIGHT                           :{WHITE}橋端が同じ高さではありません
-STR_ERROR_BRIDGE_TOO_LOW_FOR_TERRAIN                            :{WHITE}橋が低く、途中の起伏を越えられません
-STR_ERROR_BRIDGE_TOO_HIGH_FOR_TERRAIN                           :{WHITE}橋が地面から高すぎます
-STR_ERROR_START_AND_END_MUST_BE_IN                              :{WHITE}橋は直線である必要があります
-STR_ERROR_ENDS_OF_BRIDGE_MUST_BOTH                              :{WHITE}橋の先端は両方地面である必要があります
-STR_ERROR_BRIDGE_TOO_LONG                                       :{WHITE}橋が長すぎます
-STR_ERROR_BRIDGE_THROUGH_MAP_BORDER                             :{WHITE}橋の反対端がマップ外です
+STR_ERROR_CAN_T_BUILD_BRIDGE_HERE                               :ここには橋を建設できません
+STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :先に橋を撤去しなければなりません
+STR_ERROR_CAN_T_START_AND_END_ON                                :開始点と終了点が同じです
+STR_ERROR_BRIDGEHEADS_NOT_SAME_HEIGHT                           :橋端が同じ高さではありません
+STR_ERROR_BRIDGE_TOO_LOW_FOR_TERRAIN                            :橋が低く、途中の起伏を越えられません
+STR_ERROR_BRIDGE_TOO_HIGH_FOR_TERRAIN                           :橋が地面から高すぎます
+STR_ERROR_START_AND_END_MUST_BE_IN                              :橋は直線である必要があります
+STR_ERROR_ENDS_OF_BRIDGE_MUST_BOTH                              :橋の両端は陸上である必要があります
+STR_ERROR_BRIDGE_TOO_LONG                                       :橋が長すぎます
+STR_ERROR_BRIDGE_THROUGH_MAP_BORDER                             :橋の反対端がマップ外です
+STR_ERROR_BRIDGE_TOO_LOW_FOR_STATION                            :橋が低すぎます。鉄道駅に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_ROADSTOP                           :橋が低すぎます。バス停に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_DOCK                               :橋が低すぎます。埠頭に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_BUOY                               :橋が低すぎます。ブイに対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_RAIL_WAYPOINT                      :橋が低すぎます。中継駅に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_ROAD_WAYPOINT                      :橋が低すぎます。中継点に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_LOCK                               :橋が低すぎます。水門に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_TRAIN_DEPOT                        :橋が低すぎます。列車庫に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_ROADVEH_DEPOT                      :橋が低すぎます。車庫に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_SHIP_DEPOT                         :橋が低すぎます。造船所に対して高さが {HEIGHT}不足しています
+STR_ERROR_BRIDGE_TOO_LOW_FOR_OBJECT                             :橋が低すぎます。オブジェクトに対して高さが {HEIGHT}不足しています
 
 # Tunnel related errors
-STR_ERROR_CAN_T_BUILD_TUNNEL_HERE                               :{WHITE}ここにはトンネルを建設できません
-STR_ERROR_SITE_UNSUITABLE_FOR_TUNNEL                            :{WHITE}斜面がトンネルの入り口に不適当です
-STR_ERROR_MUST_DEMOLISH_TUNNEL_FIRST                            :{WHITE}先にトンネルを撤去しなければなりません
-STR_ERROR_ANOTHER_TUNNEL_IN_THE_WAY                             :{WHITE}他のトンネルが既にあります
-STR_ERROR_TUNNEL_THROUGH_MAP_BORDER                             :{WHITE}トンネル出口がマップ外です
-STR_ERROR_UNABLE_TO_EXCAVATE_LAND                               :{WHITE}トンネル出口を掘削できません
-STR_ERROR_TUNNEL_TOO_LONG                                       :{WHITE}トンネルが長すぎます
+STR_ERROR_CAN_T_BUILD_TUNNEL_HERE                               :ここにはトンネルを建設できません
+STR_ERROR_SITE_UNSUITABLE_FOR_TUNNEL                            :斜面がトンネルの入り口に不適当です
+STR_ERROR_MUST_DEMOLISH_TUNNEL_FIRST                            :先にトンネルを撤去しなければなりません
+STR_ERROR_ANOTHER_TUNNEL_IN_THE_WAY                             :他のトンネルが既にあります
+STR_ERROR_TUNNEL_THROUGH_MAP_BORDER                             :トンネル出口がマップ外です
+STR_ERROR_UNABLE_TO_EXCAVATE_LAND                               :トンネル出口を掘削できません
+STR_ERROR_TUNNEL_TOO_LONG                                       :トンネルが長すぎます
 
 # Object related errors
-STR_ERROR_TOO_MANY_OBJECTS                                      :{WHITE}オブジェクトが多すぎます
-STR_ERROR_CAN_T_BUILD_OBJECT                                    :{WHITE}オブジェクトを設置できません
-STR_ERROR_OBJECT_IN_THE_WAY                                     :{WHITE}灯台/電波塔があります
-STR_ERROR_COMPANY_HEADQUARTERS_IN                               :{WHITE}本社ビルがあります
-STR_ERROR_CAN_T_PURCHASE_THIS_LAND                              :{WHITE}この土地を購入できません
-STR_ERROR_YOU_ALREADY_OWN_IT                                    :{WHITE}すでに所有しています!
-STR_ERROR_BUILD_OBJECT_LIMIT_REACHED                            :{WHITE}…建設上限に達しています
+STR_ERROR_TOO_MANY_OBJECTS                                      :オブジェクトが多すぎます
+STR_ERROR_CAN_T_BUILD_OBJECT                                    :オブジェクトを設置できません
+STR_ERROR_OBJECT_IN_THE_WAY                                     :オブジェクトがあります
+STR_ERROR_COMPANY_HEADQUARTERS_IN                               :本社ビルがあります
+STR_ERROR_CAN_T_PURCHASE_THIS_LAND                              :この土地を購入できません
+STR_ERROR_YOU_ALREADY_OWN_IT                                    :すでに所有しています!
+STR_ERROR_BUILD_OBJECT_LIMIT_REACHED                            :オブジェクトの設置制限に達しました
 
 # Group related errors
-STR_ERROR_GROUP_CAN_T_CREATE                                    :{WHITE}グループを作成できません
-STR_ERROR_GROUP_CAN_T_DELETE                                    :{WHITE}グループを削除できません
-STR_ERROR_GROUP_CAN_T_RENAME                                    :{WHITE}グループ名を変更できません
-STR_ERROR_GROUP_CAN_T_SET_PARENT                                :{WHITE}親グループを設定できません
-STR_ERROR_GROUP_CAN_T_SET_PARENT_RECURSION                      :{WHITE}グループ階層のループは許可されていません
-STR_ERROR_GROUP_CAN_T_REMOVE_ALL_VEHICLES                       :{WHITE}グループ内の全車両を移動できません
-STR_ERROR_GROUP_CAN_T_ADD_VEHICLE                               :{WHITE}この車両をこのグループに追加できません
-STR_ERROR_GROUP_CAN_T_ADD_SHARED_VEHICLE                        :{WHITE}グループに共有車両を追加できません
+STR_ERROR_GROUP_CAN_T_CREATE                                    :グループを作成できません
+STR_ERROR_GROUP_CAN_T_DELETE                                    :グループを削除できません
+STR_ERROR_GROUP_CAN_T_RENAME                                    :グループ名を変更できません
+STR_ERROR_GROUP_CAN_T_SET_PARENT                                :親グループを設定できません
+STR_ERROR_GROUP_CAN_T_SET_PARENT_RECURSION                      :グループ階層のループは許可されていません
+STR_ERROR_GROUP_CAN_T_REMOVE_ALL_VEHICLES                       :グループの全輸送機器を削除することができません
+STR_ERROR_GROUP_CAN_T_ADD_VEHICLE                               :このグループに輸送機器を追加できません
+STR_ERROR_GROUP_CAN_T_ADD_SHARED_VEHICLE                        :このグループに共有指令の輸送機器を追加できません
 
 # Generic vehicle errors
 
