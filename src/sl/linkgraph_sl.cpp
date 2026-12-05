@@ -206,9 +206,9 @@ NamedSaveLoadTable GetLinkGraphJobDesc()
 		for (const auto &desc : linkgraph_table) {
 			SaveLoad sl = desc->save;
 			if (sl.conv.mem != SLE_VAR_NULL) {
-				char *&address = reinterpret_cast<char *&>(sl.address);
-				address -= offset_gamesettings;
-				address += offset_component;
+				size_t &offset = sl.offset;
+				offset -= offset_gamesettings;
+				offset += offset_component;
 			}
 			saveloads.push_back(NSL(desc->name, sl));
 		}
