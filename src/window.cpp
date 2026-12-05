@@ -53,6 +53,8 @@
 
 #include "safeguards.h"
 
+extern EventState HandleHotkey(Window *w, int hotkey);
+
 static Point _drag_delta; ///< delta between mouse cursor and upper left corner of dragged window
 static Window *_mouseover_last_w = nullptr; ///< Window of the last OnMouseOver event.
 static Window *_last_scroll_window = nullptr; ///< Window of the last scroll event.
@@ -2857,22 +2859,6 @@ bool FocusWindowById(WindowClass cls, WindowNumber number)
 		return true;
 	}
 	return false;
-}
-
-/**
- * Call the OnHotkey handler for a window.
- * @note Clears shift and ctrl keystate to allow hotkeys to use modifiers.
- * @param w The window.
- * @param hotkey The hotkey.
- * @return EventState of the hotkey handler.
- */
-static EventState HandleHotkey(Window *w, int hotkey)
-{
-	/* Clear global modifier keys so they do not interfere with modifiers assigned to hotkeys. */
-	AutoRestoreBackup _shift_backup{_shift_pressed, false};
-	AutoRestoreBackup _ctrl_backup{_ctrl_pressed, false};
-
-	return w->OnHotkey(hotkey);
 }
 
 /**

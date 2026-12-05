@@ -73,6 +73,7 @@ bool IsQuitKey(uint16_t keycode);
 void LoadHotkeysFromConfig();
 void SaveHotkeysToConfig();
 
+void ClearHotkeyModifierOverride();
 void HandleGlobalHotkeys(char32_t key, uint16_t keycode);
 
 static constexpr int SPECIAL_HOTKEY_BIT = 30; ///< Bit which denotes that hotkey isn't bound to UI button.

@@ -316,6 +316,14 @@ struct BuildDocksToolbarWindow : Window {
 		VpSetPresizeRange(tile_from, tile_to);
 	}
 
+	EventState OnHotkey(int hotkey) override
+	{
+		/* Remove any supression of ctrl and shift modifier state. */
+		ClearHotkeyModifierOverride();
+
+		return Window::OnHotkey(hotkey);
+	}
+
 	/**
 	 * Handler for global hotkeys of the BuildDocksToolbarWindow.
 	 * @param hotkey Hotkey

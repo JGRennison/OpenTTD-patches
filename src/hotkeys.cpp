@@ -354,6 +354,38 @@ void SaveHotkeysToConfig()
 	SaveLoadHotkeys(true);
 }
 
+struct HotkeyModifierSaveState {
+	bool saved_shift;
+	bool saved_ctrl;
+
+	HotkeyModifierSaveState() : saved_shift(_shift_pressed), saved_ctrl(_ctrl_pressed)
+	{
+		HotkeyModifierSaveState::current = this;
+		_shift_pressed = false;
+		_ctrl_pressed = false;
+	}
+
+	~HotkeyModifierSaveState()
+	{
+		this->Restore();
+		HotkeyModifierSaveState::current = nullptr;
+	}
+
+	void Restore() const
+	{
+		_shift_pressed = this->saved_shift;
+		_ctrl_pressed = this->saved_ctrl;
+	}
+
+	static const HotkeyModifierSaveState *current;
+};
+const HotkeyModifierSaveState *HotkeyModifierSaveState::current = nullptr;
+
+void ClearHotkeyModifierOverride()
+{
+	if (HotkeyModifierSaveState::current != nullptr) HotkeyModifierSaveState::current->Restore();
+}
+
 /**
  * Call the global handler for a hotkey.
  * @note Clears shift and ctrl keystate to allow hotkeys to use modifiers.
@@ -364,10 +396,24 @@ void SaveHotkeysToConfig()
 static EventState HandleGlobalHotkey(HotkeyList::GlobalHotkeyHandlerFunc func, int hotkey)
 {
 	/* Clear global modifier keys so they do not interfere with modifiers assigned to hotkeys. */
-	AutoRestoreBackup _shift_backup{_shift_pressed, false};
-	AutoRestoreBackup _ctrl_backup{_ctrl_pressed, false};
+	HotkeyModifierSaveState modifier_save_state{};
 
 	return func(hotkey);
+}
+
+/**
+ * Call the OnHotkey handler for a window.
+ * @note Clears shift and ctrl keystate to allow hotkeys to use modifiers.
+ * @param w The window.
+ * @param hotkey The hotkey.
+ * @return EventState of the hotkey handler.
+ */
+EventState HandleHotkey(Window *w, int hotkey)
+{
+	/* Clear global modifier keys so they do not interfere with modifiers assigned to hotkeys. */
+	HotkeyModifierSaveState modifier_save_state{};
+
+	return w->OnHotkey(hotkey);
 }
 
 void HandleGlobalHotkeys(char32_t key, uint16_t keycode)

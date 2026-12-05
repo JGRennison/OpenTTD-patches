@@ -673,6 +673,9 @@ struct BuildRoadToolbarWindow : Window {
 
 	EventState OnHotkey(int hotkey) override
 	{
+		/* Remove any supression of ctrl and shift modifier state. */
+		ClearHotkeyModifierOverride();
+
 		if (IsSpecialHotkey(hotkey)) return this->ChangeRoadTypeOnHotkey(hotkey);
 		MarkTileDirtyByTile(TileVirtXY(_thd.pos.x, _thd.pos.y)); // redraw tile selection
 		return Window::OnHotkey(hotkey);
