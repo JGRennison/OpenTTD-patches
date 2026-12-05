@@ -226,6 +226,8 @@ static void FixAllReservations()
  */
 bool CheckSharingChangePossible(VehicleType type, bool new_value)
 {
+	if (_game_mode == GameMode::Menu) return true;
+
 	if (type != VehicleType::Aircraft) YapfNotifyTrackLayoutChange(INVALID_TILE, INVALID_TRACK);
 	/* Only do something when sharing is being disabled */
 	if (!_settings_game.economy.infrastructure_sharing[to_underlying(type)] || new_value) return true;

@@ -685,6 +685,8 @@ void DrawRailCatenary(const TileInfo *ti)
 /** Callback for changes to the electrified rails setting. @copydoc IntSettingDesc::PostChangeCallback */
 void SettingsDisableElrail(int32_t new_value)
 {
+	if (_game_mode == GameMode::Menu) return;
+
 	bool disable = (new_value != 0);
 	UpdateDisableElrailSettingState(disable, true);
 }
