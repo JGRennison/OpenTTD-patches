@@ -2,6 +2,17 @@
 
 * * *
 
+### v0.74.0 (2026-12-06)
+* Fix station building catchment area highlight disappearing after building a station part.
+* Fix the remove button state when using rail/road/water build toolbar hotkeys which use the ctrl key (e.g. the polyrail hotkeys).
+* Departure boards: Fix incorrect arrival times in 24H schedule combined mode when the terminus was directly before an order for the origin location.
+* Improved breakdowns:
+  * Fix non-front engines incorrectly hvaing their reliability decrease when loading, when breakdowns are set to reduced.
+  * Fix the test for whether a train needs to be serviced not correctly handing multi-engine trains in percent servicing mode, when improved breakdowns is enabled.
+  * Conditional orders now test the average reliability of all engines in the consist to match the value displayed in the UI, when improved breakdowns is enabled.
+  * Hide some non-applicable information in the UI when improved breakdowns is disabled.
+* Bump trunk base from commit 141b4e5eecdd8442763b31facfdd3372961bedbf to commit e26a5aada93d31f1012b36b6dc68108a54815dbf.
+
 ### v0.73.5 (2026-11-01)
 * Fix certain NewGRF station, road stop, object classes being changed to a different type on savegame load.
 * Fix extra movement step after reversing at an end of line, which could cause train crashes or reservation problems.
