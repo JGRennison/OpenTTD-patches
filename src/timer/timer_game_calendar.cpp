@@ -46,9 +46,9 @@ void TimeoutTimer<TimerGameCalendar>::Elapsed(TimerGameCalendar::TElapsed trigge
 template <>
 void TimerManager<TimerGameCalendar>::Elapsed(TimerGameCalendar::TElapsed triggers)
 {
-	for (auto timer : TimerManager<TimerGameCalendar>::GetTimerVector()) {
+	TimerManager<TimerGameCalendar>::IterateTimers([&](BaseTimer<TimerGameCalendar> *timer) {
 		timer->Elapsed(triggers);
-	}
+	});
 }
 
 #ifdef WITH_ASSERT
@@ -60,10 +60,10 @@ void TimerManager<TimerGameCalendar>::Validate(TimerGameCalendar::TPeriod period
 	/* Validate we didn't make a developer error and scheduled more than one
 	 * entry on the same priority/trigger. There can only be one timer on
 	 * a specific trigger/priority, to ensure we are deterministic. */
-	for (const auto &timer : TimerManager<TimerGameCalendar>::GetTimers()) {
-		if (timer->period.trigger != period.trigger) continue;
+	TimerManager<TimerGameCalendar>::IterateTimersForValidation([&](BaseTimer<TimerGameCalendar> *timer) {
+		if (timer->period.trigger != period.trigger) return;
 
 		assert(timer->period.priority != period.priority);
-	}
+	});
 }
 #endif /* WITH_ASSERT */

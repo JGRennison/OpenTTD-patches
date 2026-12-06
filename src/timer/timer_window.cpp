@@ -48,9 +48,9 @@ void TimeoutTimer<TimerWindow>::Elapsed(TimerWindow::TElapsed delta)
 template <>
 void TimerManager<TimerWindow>::Elapsed(TimerWindow::TElapsed delta)
 {
-	for (auto timer : TimerManager<TimerWindow>::GetTimerVector()) {
+	TimerManager<TimerWindow>::IterateTimers([&](BaseTimer<TimerWindow> *timer) {
 		timer->Elapsed(delta);
-	}
+	});
 }
 
 #ifdef WITH_ASSERT

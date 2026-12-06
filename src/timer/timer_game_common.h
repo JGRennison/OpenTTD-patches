@@ -84,6 +84,11 @@ public:
 	};
 
 	struct TStorage {};
+
+	static TPeriod ToSortKey(TPeriod key)
+	{
+		return key;
+	}
 };
 
 #endif /* TIMER_GAME_COMMON_H */

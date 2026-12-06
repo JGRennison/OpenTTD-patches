@@ -53,9 +53,9 @@ void TimeoutTimer<TimerGameRealtime>::Elapsed(TimerGameRealtime::TElapsed delta)
 template <>
 void TimerManager<TimerGameRealtime>::Elapsed(TimerGameRealtime::TElapsed delta)
 {
-	for (auto timer : TimerManager<TimerGameRealtime>::GetTimers()) {
+	TimerManager<TimerGameRealtime>::IterateTimers([&](BaseTimer<TimerGameRealtime> *timer) {
 		timer->Elapsed(delta);
-	}
+	});
 }
 
 #ifdef WITH_ASSERT

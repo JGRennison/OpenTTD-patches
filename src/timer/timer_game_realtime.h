@@ -65,6 +65,11 @@ public:
 	struct TStorage {
 		TimeType::Milliseconds elapsed;
 	};
+
+	static TPeriod ToSortKey(TPeriod key)
+	{
+		return key;
+	}
 };
 
 #endif /* TIMER_GAME_REALTIME_H */

@@ -48,9 +48,9 @@ void TimeoutTimer<TimerGameTick>::Elapsed(TimerGameTick::TElapsed delta)
 template <>
 void TimerManager<TimerGameTick>::Elapsed(TimerGameTick::TElapsed delta)
 {
-	for (auto timer : TimerManager<TimerGameTick>::GetTimerVector()) {
+	TimerManager<TimerGameTick>::IterateTimers([&](BaseTimer<TimerGameTick> *timer) {
 		timer->Elapsed(delta);
-	}
+	});
 }
 
 #ifdef WITH_ASSERT
@@ -63,8 +63,8 @@ void TimerManager<TimerGameTick>::Validate(TimerGameTick::TPeriod period)
 	 * entry on the same priority. There can only be one timer on
 	 * a specific priority, to ensure we are deterministic, and to avoid
 	 * container sort order invariant issues with timer period saveload. */
-	for (const auto &timer : TimerManager<TimerGameTick>::GetTimers()) {
+	TimerManager<TimerGameTick>::IterateTimersForValidation([&](BaseTimer<TimerGameTick> *timer) {
 		assert(timer->period.priority != period.priority);
-	}
+	});
 }
 #endif /* WITH_ASSERT */

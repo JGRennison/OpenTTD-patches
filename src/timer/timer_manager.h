@@ -13,7 +13,7 @@
 #ifndef TIMER_MANAGER_H
 #define TIMER_MANAGER_H
 
-#include "../3rdparty/cpp-btree/btree_set.h"
+#include "../3rdparty/cpp-btree/btree_map.h"
 
 template <typename TTimerType>
 class BaseTimer;
@@ -45,7 +45,7 @@ public:
 #ifdef WITH_ASSERT
 		Validate(timer.period);
 #endif /* WITH_ASSERT */
-		GetTimers().insert(&timer);
+		GetTimerState().Add(&timer);
 	}
 
 	/**
@@ -55,7 +55,7 @@ public:
 	 */
 	static void UnregisterTimer(BaseTimer<TTimerType> &timer)
 	{
-		GetTimers().erase(&timer);
+		GetTimerState().Remove(&timer);
 	}
 
 	/**
@@ -66,13 +66,35 @@ public:
 	 */
 	static void ChangeRegisteredTimerPeriod(BaseTimer<TTimerType> &timer, TPeriod new_period)
 	{
-		/* Unregistration and re-registration is necessary because the period is used as the sort key in base_timer_sorter */
-		UnregisterTimer(timer);
-		timer.period = new_period;
-		RegisterTimer(timer);
+		/* Unregistration and re-registration is necessary because the period is used as the sort key in TimerState::timers */
+		if (TTimerType::ToSortKey(timer.period) == TTimerType::ToSortKey(new_period)) {
+			/* Sort key has not changed. */
+			timer.period = new_period;
+		} else {
+			UnregisterTimer(timer);
+			timer.period = new_period;
+			RegisterTimer(timer);
+		}
 	}
 
 #ifdef WITH_ASSERT
+private:
+	/**
+	 * Iterate timers for validation purposes, iteration is not in timer sort order.
+	 */
+	template <typename F>
+	static void IterateTimersForValidation(F handler)
+	{
+		TimerState &state = GetTimerState();
+		for (const auto &it : state.timers) {
+			if (it.second != nullptr) handler(it.second);
+		}
+		for (const auto &it : state.new_timers) {
+			handler(it);
+		}
+	}
+
+public:
 	/**
 	 * Validate that a new period is actually valid.
 	 *
@@ -98,17 +120,41 @@ public:
 	static void Elapsed(TElapsed value);
 
 private:
-	/**
-	 * Sorter for timers.
-	 *
-	 * It will sort based on the period, smaller first. If the period is the
-	 * same, it will sort based on the pointer value.
-	 */
-	struct base_timer_sorter {
-		bool operator() (BaseTimer<TTimerType> *a, BaseTimer<TTimerType> *b) const
+	struct TimerState {
+		btree::btree_multimap<TPeriod, BaseTimer<TTimerType> *> timers; ///< Elements are only added/removed during ApplyUpdates. The timer pointer of elements may be cleared to nullptr at any time.
+		std::vector<BaseTimer<TTimerType> *> new_timers;
+		bool remove_pending = false;
+
+		void Add(BaseTimer<TTimerType> *timer)
 		{
-			if (a->period == b->period) return a < b;
-			return a->period < b->period;
+			this->new_timers.push_back(timer);
+		}
+
+		void Remove(BaseTimer<TTimerType> *timer)
+		{
+			const TPeriod period = TTimerType::ToSortKey(timer->period);
+			for (auto iter = this->timers.lower_bound(period); iter != this->timers.end() && iter->first == period; ++iter) {
+				if (iter->second == timer) {
+					iter->second = nullptr; // Clear the timer pointer but leave the element, to allow safe concurrent iteration.
+					this->remove_pending = true;
+					break;
+				}
+			}
+			std::erase(this->new_timers, timer);
+		}
+
+		void ApplyUpdates()
+		{
+			if (this->remove_pending) {
+				this->timers.erase_count_if(this->timers.begin(), this->timers.size(), [](const std::pair<TPeriod, BaseTimer<TTimerType> *> &it) -> bool {
+					return it.second == nullptr;
+				});
+				this->remove_pending = false;
+			}
+			for (BaseTimer<TTimerType> *timer : this->new_timers) {
+				this->timers.insert({ TTimerType::ToSortKey(timer->period), timer });
+			}
+			this->new_timers.clear();
 		}
 	};
 
@@ -116,23 +162,23 @@ private:
 	 * Singleton list, to store all the active timers.
 	 * @return The set of timers.
 	 */
-	static btree::btree_set<BaseTimer<TTimerType> *, base_timer_sorter> &GetTimers()
+	static TimerState &GetTimerState()
 	{
-		static btree::btree_set<BaseTimer<TTimerType> *, base_timer_sorter> timers;
-		return timers;
+		static TimerState timer_state;
+		return timer_state;
 	}
 
-	/** List of active timers, as a std::vector, to allow for timers to be added/removed during iteration. */
-	static std::vector<BaseTimer<TTimerType> *> GetTimerVector()
+	/**
+	 * Iterate timers for evaluation. Calls to this method must not be nested.
+	 */
+	template <typename F>
+	static void IterateTimers(F handler)
 	{
-		std::vector<BaseTimer<TTimerType> *> result;
-
-		const auto &timers = TimerManager::GetTimers();
-		result.reserve(timers.size());
-		for (BaseTimer<TTimerType> * timer : timers) {
-			result.push_back(timer);
+		TimerState &state = GetTimerState();
+		state.ApplyUpdates();
+		for (const auto &it : state.timers) {
+			if (it.second != nullptr) handler(it.second);
 		}
-		return result;
 	}
 };
 

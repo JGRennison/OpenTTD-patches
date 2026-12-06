@@ -61,6 +61,13 @@ public:
 	struct TStorage {
 		uint elapsed;
 	};
+
+	static TPeriod ToSortKey(TPeriod key)
+	{
+		/* For priority levels other than None, the value may change unexpectedly, and only one timer is allowed per priority level. */
+		if (key.priority != Priority::None) key.value = 0;
+		return key;
+	}
 };
 
 #endif /* TIMER_GAME_TICK_H */
