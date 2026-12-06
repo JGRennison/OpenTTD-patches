@@ -16,16 +16,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-        - container_image: "ubuntu:24.04"
-          bundle_name: "noble"
-          compiler: "g++"
-          c_compiler: "gcc"
         - container_image: "ubuntu:26.04"
           bundle_name: "resolute"
-          compiler: "g++"
-          c_compiler: "gcc"
-        - container_image: "debian:bookworm"
-          bundle_name: "bookworm"
           compiler: "g++"
           c_compiler: "gcc"
 
