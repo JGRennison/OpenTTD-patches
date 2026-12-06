@@ -11,7 +11,6 @@ add_files(
     build_industry.h
     cargo_const.h
     clear_land.h
-    common.h
     company_face.h
     control_codes.h
     darklight_colours.h
