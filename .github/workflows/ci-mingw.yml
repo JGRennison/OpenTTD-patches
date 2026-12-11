@@ -38,6 +38,7 @@ jobs:
         install: >-
           git
           make
+          unzip
         pacboy: >-
           cmake:p
           gcc:p
