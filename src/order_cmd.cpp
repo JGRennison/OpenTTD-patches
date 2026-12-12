@@ -3722,12 +3722,13 @@ VehicleOrderID ProcessConditionalOrder(const Order *order, const Vehicle *v, Pro
 			/* Simple case, not a train, not using improved breakdowns, or only one engine. */
 			return field;
 		}
-		for (const Vehicle *u = v->Next(); u != nullptr; u = u->Next()) {
-			if (Train::From(u)->IsEngine() || Train::From(u)->IsMultiheaded()) {
+		const Train *t = Train::From(v);
+		for (const Train *u = t->Next(); u != nullptr; u = u->Next()) {
+			if (u->IsEngine() || u->IsMultiheaded()) {
 				field += get_field(u);
 			}
 		}
-		return field / Train::From(v)->tcache.cached_num_engines;
+		return field / t->tcache.cached_num_engines;
 	};
 	auto get_reliability = [&]() -> uint {
 		return get_reliability_field([](const Vehicle *u) { return u->reliability; });
