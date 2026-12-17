@@ -316,6 +316,8 @@ static void DrawTile_Town(TileInfo *ti, DrawTileProcParams params)
 		} else {
 			house_id = HouseSpec::Get(house_id)->grf_prop.subst_id;
 		}
+
+		if (house_id >= NEW_HOUSE_OFFSET) return;
 	}
 
 	/* Retrieve pointer to the draw town tile struct */
@@ -338,8 +340,7 @@ static void DrawTile_Town(TileInfo *ti, DrawTileProcParams params)
 
 	{
 		int proc = dcts->draw_proc - 1;
-
-		if (proc >= 0) _town_draw_tile_procs[proc](ti);
+		if (IsInsideMM(proc, 0, std::size(_town_draw_tile_procs))) _town_draw_tile_procs[proc](ti);
 	}
 }
 
