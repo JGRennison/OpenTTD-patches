@@ -218,6 +218,9 @@ static void LoadSpriteTables()
 		DupSprite(SPR_ORIGINAL_SIGNALS_BASE + i, SPR_DUP_ORIGINAL_SIGNALS_BASE + i);
 	}
 
+	extern void CreateGeneratedSprites();
+	CreateGeneratedSprites();
+
 	/*
 	 * The second basic file always starts at the given location and does
 	 * contain a different amount of sprites depending on the "type"; DOS

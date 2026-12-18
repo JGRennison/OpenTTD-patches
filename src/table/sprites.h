@@ -382,8 +382,12 @@ static const uint16_t DUP_ORIGINAL_SIGNALS_SPRITE_COUNT = 16;
 static const SpriteID SPR_DUP_SIGNALS_BASE = SPR_DUP_ORIGINAL_SIGNALS_BASE + DUP_ORIGINAL_SIGNALS_SPRITE_COUNT;
 static const uint16_t DUP_SIGNALS_SPRITE_COUNT = PRESIGNAL_SEMAPHORE_AND_PBS_SPRITE_COUNT;
 
+/* Generated sprites */
+static const SpriteID SPR_GENERATED_SPRITES_BASE = SPR_DUP_SIGNALS_BASE + DUP_SIGNALS_SPRITE_COUNT;
+static const uint16_t GENERATED_SPRITES_COUNT = 1;
+
 /* From where can we start putting NewGRFs? */
-static const SpriteID SPR_NEWGRFS_BASE = SPR_DUP_SIGNALS_BASE + DUP_SIGNALS_SPRITE_COUNT;
+static const SpriteID SPR_NEWGRFS_BASE = SPR_GENERATED_SPRITES_BASE + GENERATED_SPRITES_COUNT;
 
 /* Manager face sprites */
 static const SpriteID SPR_GRADIENT = 874; // background gradient behind manager face
@@ -1687,5 +1691,6 @@ static const PaletteID PALETTE_CHURCH_CREAM        = 1439; ///< Recolour sprite 
 static const PaletteID PALETTE_ALL_BLACK           = SPR_PALETTE_BASE; ///< Exchange any colour by black, needed for painting fictive tiles outside map
 
 static const PaletteID PALETTE_WHITE_TINT          = SPR_MISC_GUI_BASE + 1;
+static const PaletteID PALETTE_ERROR_PINK          = SPR_GENERATED_SPRITES_BASE + 0;
 
 #endif /* SPRITES_H */

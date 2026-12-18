@@ -88,6 +88,8 @@ void DupSprite(SpriteID old_spr, SpriteID new_spr);
 uint32_t GetSpriteMainColour(SpriteID sprite_id, PaletteID palette_id);
 #endif /* !DEDICATED */
 
+void CreateGeneratedSprites();
+
 struct SpritePointerHolder {
 private:
 	robin_hood::unordered_map<uint32_t, const void *> cache;

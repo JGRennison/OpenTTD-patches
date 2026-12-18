@@ -1253,3 +1253,22 @@ void DumpSpriteCacheStats(format_target &buffer)
 }
 
 /* static */ SpriteCollMap<ReusableBuffer<SpriteLoader::CommonPixel>> SpriteLoader::Sprite::buffer;
+
+static SpriteCache *MakeEmptyRecolourSprite(SpriteID spr)
+{
+	SpriteCache *sc = AllocateSpriteCache(spr);
+	sc->Clear(); // Clear existing entry before changing type field
+	sc->file = nullptr;
+	sc->file_pos = SIZE_MAX; // Some placeholder non-zero value
+	sc->SetType(SpriteType::Recolour);
+	sc->id = 0;
+	sc->count = 0;
+	sc->flags = 0;
+	return sc;
+}
+
+void CreateGeneratedSprites()
+{
+	_recolour_cache.GetBuffer().fill(0xE2);
+	MakeEmptyRecolourSprite(PALETTE_ERROR_PINK)->AssignRecolourSpriteData(_recolour_cache.GetCachePtr());
+}
