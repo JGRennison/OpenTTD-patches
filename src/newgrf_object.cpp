@@ -483,8 +483,8 @@ void DrawObjectLandscapeGround(TileInfo *ti)
 				break;
 
 			default:
-				/* This should never be reached, just draw a black sprite to make the problem clear without being unnecessarily punitive */
-				DrawGroundSprite(SPR_FLAT_BARE_LAND + SlopeToSpriteOffset(ti->tileh), PALETTE_ALL_BLACK);
+				/* This should never be reached, just draw a pink error sprite to make the problem clear without being unnecessarily punitive */
+				DrawGroundSprite(SPR_FLAT_BARE_LAND + SlopeToSpriteOffset(ti->tileh), PALETTE_ERROR_PINK);
 				break;
 		}
 	}

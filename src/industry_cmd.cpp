@@ -353,7 +353,10 @@ static void DrawTile_Industry(TileInfo *ti, DrawTileProcParams params)
 			}
 		}
 
-		if (gfx >= NEW_INDUSTRYTILEOFFSET) return;
+		if (gfx >= NEW_INDUSTRYTILEOFFSET) {
+			DrawGroundSprite(SPR_FLAT_BARE_LAND + SlopeToSpriteOffset(ti->tileh), PALETTE_ERROR_PINK);
+			return;
+		}
 	}
 
 	const DrawBuildingsTileStruct *dits = &_industry_draw_tile_data[gfx << 2 | (indts->anim_state ?

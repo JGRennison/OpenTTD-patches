@@ -317,7 +317,10 @@ static void DrawTile_Town(TileInfo *ti, DrawTileProcParams params)
 			house_id = HouseSpec::Get(house_id)->grf_prop.subst_id;
 		}
 
-		if (house_id >= NEW_HOUSE_OFFSET) return;
+		if (house_id >= NEW_HOUSE_OFFSET) {
+			DrawGroundSprite(SPR_FLAT_BARE_LAND + SlopeToSpriteOffset(ti->tileh), PALETTE_ERROR_PINK);
+			return;
+		}
 	}
 
 	/* Retrieve pointer to the draw town tile struct */
