@@ -818,13 +818,18 @@ static bool ProcessArrivalHistory(Departure *d, std::span<ArrivalHistoryEntry> a
 	 * arrival_offset is thus usable to transform either arrival or departure times in the arrival_history timebase to StateTicks. */
 	const StateTicks arrival_offset = d->scheduled_tick - arrival_tick;
 
-	std::vector<std::pair<StationID, uint>> possible_origins;
+	struct PossibleOrigin {
+		OrderType type;
+		DestinationID destination;
+		uint index;
+	};
+	std::vector<PossibleOrigin> possible_origins;
 
 	for (uint i = 0; i < (uint)arrival_history.size(); i++) {
 		const Order *o = arrival_history[i].order;
 
 		if (IsCallingPointTargetOrder(o)) {
-			if (source.StationMatches(o->GetDestination().ToStationID())) {
+			if (source.OrderMatches(o)) {
 				/* Same as source order, remove all possible origins */
 				possible_origins.clear();
 			} else if (!calling_settings.ShowAllStops() && o->IsType(OT_GOTO_STATION) && o->GetLoadType() == OrderLoadType::NoLoad && (o->GetUnloadType() == OrderUnloadType::Transfer || o->GetUnloadType() == OrderUnloadType::Unload)) {
@@ -833,15 +838,15 @@ static bool ProcessArrivalHistory(Departure *d, std::span<ArrivalHistoryEntry> a
 			} else {
 				/* Remove all possible origins of this station */
 				for (auto &item : possible_origins) {
-					if (item.first == o->GetDestination().ToStationID()) {
-						item.first = StationID::Invalid();
+					if (item.type == o->GetType() && item.destination == o->GetDestination()) {
+						item.type = OT_NOTHING;
 					}
 				}
 
 				if (o->IsType(OT_GOTO_WAYPOINT) || o->IsType(OT_GOTO_DEPOT)) {
-					if (calling_settings.ShowAllStops()) possible_origins.push_back({ o->GetDestination().ToStationID(), i });
+					if (calling_settings.ShowAllStops()) possible_origins.push_back({ o->GetType(), o->GetDestination(), i });
 				} else {
-					if (calling_settings.ShowAllStops() || o->GetLoadType() != OrderLoadType::NoLoad) possible_origins.push_back({ o->GetDestination().ToStationID(), i });
+					if (calling_settings.ShowAllStops() || o->GetLoadType() != OrderLoadType::NoLoad) possible_origins.push_back({ o->GetType(), o->GetDestination(), i });
 				}
 			}
 		}
@@ -850,9 +855,9 @@ static bool ProcessArrivalHistory(Departure *d, std::span<ArrivalHistoryEntry> a
 	ArrivalHistoryEntry origin = { nullptr, 0 };
 	uint origin_arrival_history_index = 0;
 	for (const auto &item : possible_origins) {
-		if (item.first != StationID::Invalid()) {
-			origin_arrival_history_index = item.second;
-			origin = arrival_history[item.second];
+		if (item.type != OT_NOTHING) {
+			origin_arrival_history_index = item.index;
+			origin = arrival_history[item.index];
 			break;
 		}
 	}
