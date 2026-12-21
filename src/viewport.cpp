@@ -5168,14 +5168,61 @@ static void SetSelectionTilesDirty()
 		int interval_a = a_size < 0 ? -(int)TILE_SIZE : (int)TILE_SIZE;
 		int interval_b = b_size < 0 ? -(int)TILE_SIZE : (int)TILE_SIZE;
 
-		for (int a = -interval_a; a != a_size + interval_a; a += interval_a) {
-			for (int b = -interval_b; b != b_size + interval_b; b += interval_b) {
-				uint x = (_thd.pos.x + (a + b) / 2) / TILE_SIZE;
-				uint y = (_thd.pos.y + (a - b) / 2) / TILE_SIZE;
+		for (int b = -interval_b; b != b_size + interval_b; b += interval_b) {
+			int x1 = (_thd.pos.x + (-interval_a + b) / 2);
+			int y1 = (_thd.pos.y + (-interval_a - b) / 2);
 
-				if (x < Map::MaxX() && y < Map::MaxY()) {
-					MarkTileDirtyByTile(TileXY(x, y), VMDF_NOT_MAP_MODE);
+			int x2 = (_thd.pos.x + (a_size + b) / 2);
+			int y2 = (_thd.pos.y + (a_size - b) / 2);
+
+			if (x1 > x2) {
+				std::swap(x1, x2);
+				std::swap(y1, y2);
+			}
+
+			/* (x1, y2) is now the top of a tile column, (x2, y2) the bottom of that tile column.
+			 * Clamp the tile column to the map bounds. */
+
+			auto clamp_min = [&](int &coord, int &other) {
+				if (coord < 0) {
+					other -= coord;
+					coord = 0;
 				}
+			};
+			clamp_min(x1, y1);
+			clamp_min(y1, x1);
+
+			auto clamp_max = [&](int &coord, int &other, int max_value) {
+				if (coord > max_value) {
+					other -= (coord - max_value);
+					coord = max_value;
+				}
+			};
+			clamp_max(x2, y2, Map::MaxX() * TILE_SIZE);
+			clamp_max(y2, x2, Map::MaxY() * TILE_SIZE);
+
+			/* Check whether column is in map bounds (top not below bottom). */
+			if (x1 <= x2) {
+				/* topmost dirty point */
+				TileIndex top_tile = TileVirtXY(x1, y1);
+				Point top = RemapCoords(x1, y1, GetTileMaxPixelZ(top_tile));
+
+				/* bottommost point */
+				TileIndex bottom_tile = TileVirtXY(x2, y2);
+				Point bot = RemapCoords(x2 + TILE_SIZE, y2 + TILE_SIZE, GetTilePixelZ(bottom_tile));
+
+				/* the 'x' coordinate of 'top' and 'bot' is the same (and always in the same distance from tile middle),
+				 * tile height/slope affects only the 'y' on-screen coordinate! */
+
+				int l = top.x - TILE_PIXELS * ZOOM_BASE; // 'x' coordinate of left   side of the dirty rectangle
+				int t = top.y;                           // 'y' coordinate of top    side of the dirty rectangle
+				int r = top.x + TILE_PIXELS * ZOOM_BASE; // 'x' coordinate of right  side of the dirty rectangle
+				int b = bot.y;                           // 'y' coordinate of bottom side of the dirty rectangle
+
+				const int OVERLAY_WIDTH = 4 * ZOOM_BASE; // part of selection sprites is drawn outside the selected area (in particular: terraforming)
+
+				/* For halftile foundations on SLOPE_STEEP_S the sprite extents some more towards the top */
+				MarkAllViewportsDirty(l - OVERLAY_WIDTH, t - OVERLAY_WIDTH - TILE_HEIGHT * ZOOM_BASE, r + OVERLAY_WIDTH, b + OVERLAY_WIDTH, VMDF_NOT_MAP_MODE);
 			}
 		}
 	}
