@@ -108,6 +108,7 @@ void GetTrainSpriteSize(EngineID engine, uint &width, uint &height, int &xoffs, 
 
 bool TrainOnCrossing(TileIndex tile);
 void NormalizeTrainVehInDepot(const Train *u);
+bool IsTrainFullyInDepot(const Train *v);
 
 /** Flags for TrainCache::cached_tflags */
 enum TrainCacheFlags : uint8_t {

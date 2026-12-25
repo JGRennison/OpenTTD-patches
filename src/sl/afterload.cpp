@@ -3377,8 +3377,10 @@ bool AfterLoadGame()
 
 			/* Front not in depot -> consist not entering depot */
 			if (t->track != TRACK_BIT_DEPOT) continue;
-			/* Back in depot -> consist completely in depot */
-			if (t->Last()->track == TRACK_BIT_DEPOT) continue;
+
+			/* Train fully in depot, no need to reverse. */
+			if (IsTrainFullyInDepot(t)) continue;
+
 			for (Train *u = t; u->track == TRACK_BIT_DEPOT; u = u->Next()) {
 				u->direction = ReverseDir(u->direction);
 			}

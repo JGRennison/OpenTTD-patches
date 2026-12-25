@@ -3509,6 +3509,20 @@ static void CheckNextTrainTile(Train *moving_front)
 }
 
 /**
+ * Test if a train is fully inside a depot.
+ * @param v The train.
+ * @return \c true iff the train is fully inside a depot.
+ */
+bool IsTrainFullyInDepot(const Train *v)
+{
+	for (const Train *u = v; u != nullptr; u = u->Next()) {
+		if (u->track != TRACK_BIT_DEPOT || u->tile != v->tile) return false;
+	}
+
+	return true;
+}
+
+/**
  * Will the train stay in the depot the next tick?
  * @param v %Train to check.
  * @return True if it stays in the depot, false otherwise.
@@ -3516,9 +3530,7 @@ static void CheckNextTrainTile(Train *moving_front)
 static bool CheckTrainStayInDepot(Train *v)
 {
 	/* bail out if not all wagons are in the same depot or not in a depot at all */
-	for (const Train *u = v; u != nullptr; u = u->Next()) {
-		if (u->track != TRACK_BIT_DEPOT || u->tile != v->tile) return false;
-	}
+	if (!IsTrainFullyInDepot(v)) return false;
 
 	/* if the train got no power, then keep it in the depot */
 	if (v->gcache.cached_power == 0) {
