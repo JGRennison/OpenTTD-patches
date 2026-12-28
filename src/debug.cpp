@@ -256,6 +256,7 @@ void SetDebugString(std::string_view s, SetDebugStringErrorFunc error_func)
 		}
 		if (found == DebugLevelID::END) {
 			error_func(fmt::format("Unknown debug level '{}'", key));
+			return;
 		}
 
 		/* Do not skip lowercase letters, so 'net misc=2' won't be resolved
