@@ -1394,7 +1394,7 @@ class NIHCargo : public NIHelper {
 
 		output.Print("  Weight: {}, Capacity multiplier: {}", spec->weight, spec->multiplier);
 		output.Print("  Initial payment: {}, Current payment: {}, Transit periods: ({}, {})",
-				spec->initial_payment, (int64_t)spec->current_payment, spec->transit_periods[0], spec->transit_periods[1]);
+				spec->initial_payment, spec->current_payment, spec->transit_periods[0], spec->transit_periods[1]);
 		output.Print("  Freight: {}, Town acceptance effect: {}, Town production effect: {}",
 				spec->is_freight ? "yes" : "no", spec->town_acceptance_effect, spec->town_production_effect);
 	}

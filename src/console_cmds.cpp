@@ -92,6 +92,7 @@
 
 /* scriptfile handling */
 static uint _script_current_depth; ///< Depth of scripts running (used to abort execution when #ConReturn is encountered).
+static bool ConExec(std::span<std::string_view> argv);
 
 /* Scheduled execution handling. */
 static std::string _scheduled_monthly_script; ///< Script scheduled to execute by the 'schedule' console command (empty if no script is scheduled).
@@ -108,7 +109,8 @@ static const IntervalTimer<TimerGameCalendar> _scheduled_monthly_timer = {{Timer
 	_scheduled_monthly_script.clear();
 
 	IConsolePrint(CC_DEFAULT, "Executing scheduled script file '{}'...", filename);
-	IConsoleCmdExec(fmt::format("exec {}", filename));
+	std::array<std::string_view, 2> args{"exec", filename};
+	ConExec(args);
 }};
 
 /**
@@ -2257,7 +2259,7 @@ static bool ConCompanies(std::span<std::string_view> argv)
 		std::string colour = GetString(STR_COLOUR_DARK_BLUE + to_underlying(_company_colours[c->index]));
 		IConsolePrint(CC_INFO, "#:{}({}) Company Name: '{}'  Year Founded: {}  Age: {}  Money: {}  Loan: {}  Value: {}  (T:{}, R:{}, P:{}, S:{}) {}",
 			c->index + 1, colour, company_name,
-			c->InauguratedDisplayYear(), c->age_years, (int64_t)c->money, (int64_t)c->current_loan, (int64_t)CalculateCompanyValue(c),
+			c->InauguratedDisplayYear(), c->age_years, c->money, c->current_loan, CalculateCompanyValue(c),
 			c->group_all[VehicleType::Train].num_vehicle,
 			c->group_all[VehicleType::Road].num_vehicle,
 			c->group_all[VehicleType::Aircraft].num_vehicle,

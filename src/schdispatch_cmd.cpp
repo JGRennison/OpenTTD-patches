@@ -1069,7 +1069,7 @@ bool DispatchSchedule::UpdateScheduledDispatchToDate(StateTicks now)
 	if (last_dispatch != INVALID_SCHEDULED_DISPATCH_OFFSET) {
 		last_dispatch -= (new_start - old_start).base();
 		if (last_dispatch <= INT32_MIN || last_dispatch >= INT32_MAX) last_dispatch = INVALID_SCHEDULED_DISPATCH_OFFSET;
-		this->scheduled_dispatch_last_dispatch = static_cast<int32_t>(last_dispatch);
+		this->scheduled_dispatch_last_dispatch = static_cast<int32_t>(last_dispatch.base());
 	}
 
 	return true;

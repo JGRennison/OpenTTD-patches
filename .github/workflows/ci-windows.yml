@@ -29,7 +29,7 @@ jobs:
 
     - name: Setup vcpkg
       id: vcpkg
-      uses: OpenTTD/actions/setup-vcpkg@v7
+      uses: OpenTTD/actions/setup-vcpkg@v8
 
     - name: Install OpenGFX
       shell: bash
@@ -42,7 +42,7 @@ jobs:
         echo "::endgroup::"
 
         echo "::group::Unpack OpenGFX"
-        unzip opengfx-all.zip
+        7z x opengfx-all.zip
         echo "::endgroup::"
 
         rm -f opengfx-all.zip
@@ -51,7 +51,7 @@ jobs:
       uses: ammaraskar/msvc-problem-matcher@master
 
     - name: Configure developer command prompt for ${{ inputs.arch }}
-      uses: ilammy/msvc-dev-cmd@v1
+      uses: step-security/msvc-dev-cmd@v1
       with:
         arch: ${{ inputs.arch }}
 
