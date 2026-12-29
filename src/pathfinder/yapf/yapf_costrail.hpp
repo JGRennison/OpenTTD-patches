@@ -467,7 +467,7 @@ public:
 						if (IsRestrictedSignal(tile)) {
 							TraceRestrictProgramResult out;
 							if (ExecuteTraceRestrict(n, tile, trackdir, cost, out, &is_reserve_through, nullptr)) {
-								return -1;
+								return cost;
 							}
 						}
 						if (GetSignalAlwaysReserveThrough(tile, TrackdirToTrack(trackdir))) is_reserve_through = true;
@@ -495,7 +495,7 @@ public:
 								ExecutePathfindTraceRestrictProgram(prog, n, tile, trackdir, out);
 								if (out.flags & TRPRF_DENY) {
 									n.segment->end_segment_reason.Set(EndSegmentReason::DeadEnd);
-									return -1;
+									return cost;
 								}
 								cost += out.penalty;
 							}
@@ -506,7 +506,7 @@ public:
 						if (ShouldCheckTraceRestrict(n, tile)) {
 							TraceRestrictProgramResult out;
 							if (ExecuteTraceRestrict(n, tile, trackdir, cost, out, nullptr, &no_add_cost)) {
-								return -1;
+								return cost;
 							}
 						}
 
@@ -532,7 +532,7 @@ public:
 			if (ShouldCheckTunnelBridgeTraceRestrict(n, tile)) {
 				TraceRestrictProgramResult out;
 				if (ExecuteTunnelBridgeTraceRestrict(n, tile, trackdir, cost, out)) {
-					return -1;
+					return cost;
 				}
 			}
 			if ((TrackFollower::DoTrackMasking() || n.flags_u.flags_s.reverse_pending) && entering && IsTunnelBridgeSignalSimulationEntrance(tile)) {
