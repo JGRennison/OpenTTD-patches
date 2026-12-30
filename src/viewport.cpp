@@ -1771,6 +1771,28 @@ static void HighlightTownLocalAuthorityTiles(const TileInfo *ti)
 
 }
 
+static void DrawTileSelectionPointDrag(const TileInfo *ti)
+{
+	if (IsInsideSelectedRectangle(ti->x, ti->y)) {
+		/* Figure out the Z coordinate for the single dot. */
+		int z = 0;
+		FoundationPart foundation_part = FoundationPart::Normal;
+		if (ti->tileh & SLOPE_N) {
+			z += TILE_HEIGHT;
+			if (RemoveHalftileSlope(ti->tileh) == SLOPE_STEEP_N) z += TILE_HEIGHT;
+		}
+		if (IsHalftileSlope(ti->tileh)) {
+			Corner halftile_corner = GetHalftileSlopeCorner(ti->tileh);
+			if ((halftile_corner == Corner::W) || (halftile_corner == Corner::E)) z += TILE_HEIGHT;
+			if (halftile_corner != Corner::S) {
+				foundation_part = FoundationPart::Halftile;
+				if (IsSteepSlope(ti->tileh)) z -= TILE_HEIGHT;
+			}
+		}
+		DrawSelectionSprite(SPR_DOT, PAL_NONE, ti, z, foundation_part);
+	}
+}
+
 /**
  * Checks if the specified tile is selected and if so draws selection using correct selectionstyle.
  * @param *ti TileInfo Tile that is being drawn
@@ -1805,24 +1827,7 @@ static void DrawTileSelection(const TileInfo *ti)
 			break;
 
 		case HT_POINT:
-			if (IsInsideSelectedRectangle(ti->x, ti->y)) {
-				/* Figure out the Z coordinate for the single dot. */
-				int z = 0;
-				FoundationPart foundation_part = FoundationPart::Normal;
-				if (ti->tileh & SLOPE_N) {
-					z += TILE_HEIGHT;
-					if (RemoveHalftileSlope(ti->tileh) == SLOPE_STEEP_N) z += TILE_HEIGHT;
-				}
-				if (IsHalftileSlope(ti->tileh)) {
-					Corner halftile_corner = GetHalftileSlopeCorner(ti->tileh);
-					if ((halftile_corner == Corner::W) || (halftile_corner == Corner::E)) z += TILE_HEIGHT;
-					if (halftile_corner != Corner::S) {
-						foundation_part = FoundationPart::Halftile;
-						if (IsSteepSlope(ti->tileh)) z -= TILE_HEIGHT;
-					}
-				}
-				DrawSelectionSprite(SPR_DOT, PAL_NONE, ti, z, foundation_part);
-			}
+			DrawTileSelectionPointDrag(ti);
 			break;
 
 		case HT_RAIL:
@@ -1973,9 +1978,14 @@ static void ViewportAddLandscape()
 
 				bool no_ground_tiles = min_visible_height > 0;
 				_tile_type_procs[tile_type]->draw_tile_proc(&_cur_ti, { min_visible_height, no_ground_tiles });
-				if (_cur_ti.tile != INVALID_TILE && min_visible_height <= 0) {
-					DrawTileSelection(&_cur_ti);
-					DrawTileZoning(&_cur_ti);
+				if (_cur_ti.tile != INVALID_TILE) {
+					if (min_visible_height <= 0) {
+						DrawTileSelection(&_cur_ti);
+						DrawTileZoning(&_cur_ti);
+					} else if ((_thd.drawstyle & HT_DRAG_MASK) == HT_POINT) {
+						/* Point mode drag overlay extends outside the tile ground bounds, so ignore min_visible_height for this. */
+						DrawTileSelectionPointDrag(&_cur_ti);
+					}
 				}
 			}
 		}
