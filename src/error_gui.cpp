@@ -219,7 +219,7 @@ public:
 	void OnMouseLoop() override
 	{
 		/* Disallow closing the window too easily, if timeout is disabled */
-		if (_right_button_down && !this->display_timer.HasElapsed()) this->Close();
+		if (IsRightButtonDown() && !this->display_timer.HasElapsed()) this->Close();
 	}
 
 	void OnRealtimeTick(uint delta_ms) override

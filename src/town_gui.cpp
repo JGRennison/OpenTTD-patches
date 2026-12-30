@@ -697,7 +697,7 @@ public:
 	{
 		switch (widget) {
 			case WID_TV_CENTER_VIEW: // scroll to location
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(this->town->xy);
 				} else {
 					ScrollMainWindowToTile(this->town->xy);
@@ -1255,7 +1255,7 @@ public:
 
 				const Town *t = *it;
 				assert(t != nullptr);
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(t->xy);
 				} else {
 					ScrollMainWindowToTile(t->xy);
@@ -1542,7 +1542,7 @@ public:
 				tile, this->town_size, this->city, this->town_layout, random, townnameparts, std::move(name));
 
 		/* Rerandomise name, if success and no cost-estimation. */
-		if (success && !_shift_pressed) this->RandomTownName();
+		if (success && !IsShiftPressed()) this->RandomTownName();
 	}
 
 	void OnClick([[maybe_unused]] Point pt, WidgetID widget, [[maybe_unused]] int click_count) override
@@ -2296,7 +2296,7 @@ public:
 	{
 		CommandContainer<Commands::PlaceHouse> cmd_container(STR_ERROR_CAN_T_BUILD_HOUSE, tile,
 				CmdPayload<Commands::PlaceHouse>::Make(spec->Index(), BuildHouseWindow::house_protected, TownID::Invalid(), BuildHouseWindow::replace), CommandCallback::PlaySound_CONSTRUCTION_OTHER);
-		if (_ctrl_pressed) {
+		if (IsCtrlPressed()) {
 			ShowSelectTownWindow(cmd_container);
 		} else {
 			DoCommandPContainer(cmd_container);
@@ -2335,7 +2335,7 @@ public:
 			this->PlaceSingleHouse(HouseSpec::Get(house_type), start_tile);
 		} else {
 			Command<Commands::PlaceHouseArea>::Post(STR_ERROR_CAN_T_BUILD_HOUSE, CommandCallback::PlaySound_CONSTRUCTION_OTHER,
-					end_tile, start_tile, house_types, BuildHouseWindow::house_protected, TownID::Invalid(), BuildHouseWindow::replace, _ctrl_pressed);
+					end_tile, start_tile, house_types, BuildHouseWindow::house_protected, TownID::Invalid(), BuildHouseWindow::replace, IsCtrlPressed());
 		}
 	}
 

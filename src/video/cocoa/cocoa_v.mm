@@ -441,16 +441,17 @@ void VideoDriver_Cocoa::InputLoop()
 {
 	NSUInteger cur_mods = [ NSEvent modifierFlags ];
 
-	bool old_ctrl_pressed = _ctrl_pressed;
-	bool old_shift_pressed = _shift_pressed;
+	const ControlInputs old_pressed = _input_pressed;
 
-	_ctrl_pressed = ((cur_mods & ( _settings_client.gui.right_mouse_btn_emulation != RMBE_CONTROL ? NSEventModifierFlagControl : NSEventModifierFlagCommand)) != 0) != _invert_ctrl;
-	_shift_pressed = ((cur_mods & NSEventModifierFlagShift) != 0) != _invert_shift;
+	_input_pressed.Set(ControlInput::Ctrl, (cur_mods & ( _settings_client.gui.right_mouse_btn_emulation != RMBE_CONTROL ? NSEventModifierFlagControl : NSEventModifierFlagCommand)) != 0);
+	_input_pressed.Set(ControlInput::Shift, (cur_mods & NSEventModifierFlagShift) != 0);
+	_input_pressed.Flip(_invert_pressed);
 
 	this->fast_forward_key_pressed = _tab_is_down;
 
-	if (old_ctrl_pressed != _ctrl_pressed) HandleCtrlChanged();
-	if (old_shift_pressed != _shift_pressed) HandleShiftChanged();
+	const ControlInputs pressed_changed = old_pressed ^ _input_pressed;
+	if (pressed_changed.Test(ControlInput::Ctrl)) HandleCtrlChanged();
+	if (pressed_changed.Test(ControlInput::Shift)) HandleShiftChanged();
 }
 
 /** Main game loop. */

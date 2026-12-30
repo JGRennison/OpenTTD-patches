@@ -41,19 +41,14 @@
 
 #include "safeguards.h"
 
+ControlInputs _input_pressed; ///< Control inputs that are currently pressed.
+ControlInputs _input_clicked; ///< Control inputs that have been actioned.
+ControlInputs _invert_pressed;
 DirectionKeys _dirkeys; ///< Pressed direction keys.
 bool _fullscreen;
 Support8bpp _support8bpp; ///< State of the support for 8bpp graphics.
 CursorVars _cursor;
-bool _ctrl_pressed;   ///< Is Ctrl pressed?
-bool _shift_pressed;  ///< Is Shift pressed?
-bool _invert_ctrl;
-bool _invert_shift;
 uint16_t _game_speed = 100; ///< Current game-speed; 100 is 1x, 0 is infinite.
-bool _left_button_down;     ///< Is left mouse button pressed?
-bool _left_button_clicked;  ///< Is left mouse button clicked?
-bool _right_button_down;    ///< Is right mouse button pressed?
-bool _right_button_clicked; ///< Is right mouse button clicked?
 DrawPixelInfo _screen;
 bool _screen_disable_anim = false;   ///< Disable palette animation (important for 32bpp-anim blitter during giant screenshot)
 bool _check_special_modes;
@@ -2283,6 +2278,40 @@ void SortResolutions()
 }
 
 /**
+ * Calculate target interface scale for a given window size.
+ * @param width The window width.
+ * @param height The window height.
+ * @return The target interface scale.
+ */
+static int GetTargetScale(float width, float height)
+{
+	float xs = _screen.width / width;
+	float ys = _screen.height / height;
+	int scale = std::min(xs, ys) * 100;
+	/* Round down scaling to 25% increments and clamp to limits. */
+	return Clamp((scale / 25) * 25, MIN_INTERFACE_SCALE, MAX_INTERFACE_SCALE);
+}
+
+/**
+ * Get the interface scale for automatic scaling.
+ * @return The automatic interface scale.
+ */
+int GetAutomaticScale()
+{
+	/* Upstream minimum design size of the game is 640x480, use 1080x720 as a more realistic base size. */
+	return GetTargetScale(1080, 720);
+}
+
+/**
+ * Get the maximum interface scale.
+ * @return The maximum interface scale.
+ */
+int GetMaximumScale()
+{
+	return GetTargetScale(480, 360);
+}
+
+/**
  * Resolve GUI zoom level, if auto-suggestion is requested.
  */
 void UpdateGUIZoom()
@@ -2291,14 +2320,9 @@ void UpdateGUIZoom()
 
 	/* Determine real GUI zoom to use. */
 	if (_gui_scale_cfg == -1) {
-		/* Upstream minimum design size of the game is 640x480, use 1080x720 as a more realistic base size. */
-		float xs = _screen.width / 1080.f;
-		float ys = _screen.height / 720.f;
-		int scale = std::min(xs, ys) * 100;
-		/* Round down scaling to 25% increments and clamp to limits. */
-		_gui_scale = Clamp((scale / 25) * 25, MIN_INTERFACE_SCALE, MAX_INTERFACE_SCALE);
+		_gui_scale = GetAutomaticScale();
 	} else {
-		_gui_scale = Clamp(_gui_scale_cfg, MIN_INTERFACE_SCALE, MAX_INTERFACE_SCALE);
+		_gui_scale = Clamp(_gui_scale_cfg, MIN_INTERFACE_SCALE, GetMaximumScale());
 	}
 
 	ZoomLevel new_zoom = ScaleGUITrad(1) <= 1 ? ZoomLevel::Normal : ScaleGUITrad(1) >= 4 ? ZoomLevel::In4x : ZoomLevel::In2x;

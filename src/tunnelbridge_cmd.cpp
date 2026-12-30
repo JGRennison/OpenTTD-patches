@@ -3047,7 +3047,7 @@ static void TileLoop_TunnelBridge(TileIndex tile)
 /** @copydoc ClickTileProc */
 static bool ClickTile_TunnelBridge(TileIndex tile)
 {
-	if (_ctrl_pressed && IsTunnelBridgeWithSignalSimulation(tile)) {
+	if (IsCtrlPressed() && IsTunnelBridgeWithSignalSimulation(tile)) {
 		TrackBits trackbits = TrackdirBitsToTrackBits(GetTileTrackdirBits(tile, TransportType::Rail, 0));
 
 		if (trackbits & TRACK_BIT_VERT) { // N-S direction

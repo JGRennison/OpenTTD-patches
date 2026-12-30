@@ -1183,7 +1183,7 @@ STR_GAME_OPTIONS_VIDEO_DRIVER_INFO                              :Τρέχων ο
 STR_GAME_OPTIONS_INTERFACE                                      :Διεπαφή
 
 STR_GAME_OPTIONS_GUI_SCALE_FRAME                                :Μέγεθος διεπαφής
-STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Σύρετε το κουμπί για να ορίσετε το μέγεθος της διεπαφής. Ctrl+Σύρσιμο για συνεχή προσαρμογή
+STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Σύρετε τον ρυθμιστή για να ορίσετε το μέγεθος της διεπαφής. Το εύρος περιορίζεται από το μέγεθος του παραθύρου. Κρατήστε πατημένο το Ctrl και σύρετε για συνεχή προσαρμογή
 STR_GAME_OPTIONS_GUI_SCALE_AUTO                                 :Αυτόματος εντοπισμός μεγέθους
 STR_GAME_OPTIONS_GUI_SCALE_AUTO_TOOLTIP                         :Τσεκάρετέ το για να ανιχνεύεται το μέγεθος της διεπαφής αυτόματα
 

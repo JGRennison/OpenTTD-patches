@@ -1113,7 +1113,7 @@ static void OnStartGame(bool dedicated_server)
 	} else {
 		SetLocalCompany(dedicated_server ? COMPANY_SPECTATOR : GetDefaultLocalCompany());
 	}
-	if (_ctrl_pressed && !dedicated_server) {
+	if (IsCtrlPressed() && !dedicated_server) {
 		Command<Commands::Pause>::Post(PauseMode::Normal, true);
 	}
 

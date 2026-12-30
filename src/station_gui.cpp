@@ -131,7 +131,7 @@ template <typename T>
 void FindStationsAroundSelection()
 {
 	/* With distant join we don't know which station will be selected, so don't show any */
-	if (_ctrl_pressed) {
+	if (IsCtrlPressed()) {
 		SetViewportCatchmentSpecializedStation<typename T::StationType>(nullptr, true);
 		return;
 	}
@@ -183,9 +183,9 @@ void CheckRedrawStationCoverage(Window *w)
 {
 	/* Test if ctrl state changed */
 	static bool _last_ctrl_pressed;
-	if (_ctrl_pressed != _last_ctrl_pressed) {
+	if (IsCtrlPressed() != _last_ctrl_pressed) {
 		_thd.dirty = 0xff;
-		_last_ctrl_pressed = _ctrl_pressed;
+		_last_ctrl_pressed = IsCtrlPressed();
 	}
 
 	if (_thd.dirty & 1) {
@@ -202,9 +202,9 @@ bool CheckRedrawWaypointCoverageCommon(Window *w)
 {
 	/* Test if ctrl state changed */
 	static bool _last_ctrl_pressed;
-	if (_ctrl_pressed != _last_ctrl_pressed) {
+	if (IsCtrlPressed() != _last_ctrl_pressed) {
 		_thd.dirty = 0xff;
-		_last_ctrl_pressed = _ctrl_pressed;
+		_last_ctrl_pressed = IsCtrlPressed();
 	}
 
 	if (_thd.dirty & 1) {
@@ -713,7 +713,7 @@ public:
 				/* do not check HasStationInUse - it is slow and may be invalid */
 				assert(st->owner == (Owner)this->window_number || st->owner == OWNER_NONE);
 
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(st->xy);
 				} else {
 					ScrollMainWindowToTile(st->xy);
@@ -726,7 +726,7 @@ public:
 			case WID_STL_BUS:
 			case WID_STL_AIRPLANE:
 			case WID_STL_SHIP:
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					this->filter.facilities.Flip(static_cast<StationFacility>(widget - WID_STL_TRAIN));
 					this->ToggleWidgetLoweredState(widget);
 				} else {
@@ -786,14 +786,14 @@ public:
 			FilterState oldstate = this->filter;
 
 			if (index >= 0 && index < NUM_CARGO) {
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					this->filter.cargoes.Flip(static_cast<CargoType>(index));
 				} else {
 					this->filter.cargoes = static_cast<CargoType>(index);
 					this->filter.include_no_rating = false;
 				}
 			} else if (index == CargoFilterCriteria::CF_NO_RATING) {
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					this->filter.include_no_rating = !this->filter.include_no_rating;
 				} else {
 					this->filter.include_no_rating = true;
@@ -813,11 +813,11 @@ public:
 				this->SetDirty();
 
 				/* Only refresh the list if it's changed. */
-				if (_ctrl_pressed) ReplaceDropDownList(this, this->BuildCargoDropDownList(this->filter_expanded));
+				if (IsCtrlPressed()) ReplaceDropDownList(this, this->BuildCargoDropDownList(this->filter_expanded));
 			}
 
 			/* Always close the list if ctrl is not pressed. */
-			if (!_ctrl_pressed) HideDropDownMenu(this);
+			if (!IsCtrlPressed()) HideDropDownMenu(this);
 		}
 	}
 
@@ -2136,7 +2136,7 @@ struct StationViewWindow : public Window {
 	void HandleCargoWaitingClick(int row)
 	{
 		if (row < 0 || (uint)row >= this->displayed_rows.size()) return;
-		if (_ctrl_pressed) {
+		if (IsCtrlPressed()) {
 			this->scroll_to_row = row;
 		} else {
 			RowDisplay &display = this->displayed_rows[row];
@@ -2170,7 +2170,7 @@ struct StationViewWindow : public Window {
 				break;
 
 			case WID_SV_LOCATION:
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(Station::Get(this->window_number)->xy);
 				} else {
 					ScrollMainWindowToTile(Station::Get(this->window_number)->xy);
@@ -2193,7 +2193,7 @@ struct StationViewWindow : public Window {
 			}
 
 			case WID_SV_RENAME:
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					this->ToggleWidgetLoweredState(widget);
 					this->SetWidgetDirty(widget);
 					if (this->IsWidgetLowered(widget)) {
@@ -2257,7 +2257,7 @@ struct StationViewWindow : public Window {
 			}
 
 			case WID_SV_ACCEPT_RATING_LIST: {
-				if (this->owner != _local_company || !_ctrl_pressed || this->GetWidget<NWidgetCore>(WID_SV_ACCEPTS_RATINGS)->GetString() == STR_STATION_VIEW_RATINGS_BUTTON) break;
+				if (this->owner != _local_company || !IsCtrlPressed() || this->GetWidget<NWidgetCore>(WID_SV_ACCEPTS_RATINGS)->GetString() == STR_STATION_VIEW_RATINGS_BUTTON) break;
 				int row = this->GetRowFromWidget(pt.y, WID_SV_ACCEPT_RATING_LIST, WidgetDimensions::scaled.framerect.top, GetCharacterHeight(FontSize::Normal));
 				if (row < 1) break;
 				const Station *st = Station::Get(this->window_number);
@@ -2397,7 +2397,7 @@ struct StationViewWindow : public Window {
 	{
 		if (!str.has_value()) return;
 
-		Command<Commands::RenameStation>::Post(STR_ERROR_CAN_T_RENAME_STATION, this->window_number, _ctrl_pressed, *str);
+		Command<Commands::RenameStation>::Post(STR_ERROR_CAN_T_RENAME_STATION, this->window_number, IsCtrlPressed(), *str);
 	}
 
 	void OnResize() override
@@ -2714,7 +2714,7 @@ static bool StationJoinerNeeded(const StationPickerCmdProc &proc)
 	}
 
 	/* only show the popup, if we press ctrl */
-	if (!_ctrl_pressed) return false;
+	if (!IsCtrlPressed()) return false;
 
 	/* Now check if we could build there */
 	return proc(true, StationID::Invalid());
@@ -3097,7 +3097,7 @@ public:
 
 	void OnMouseLoop() override
 	{
-		if (!_cursor.in_window || !(_settings_client.gui.hover_delay_ms == 0 ? _right_button_down : _mouse_hovering)) {
+		if (!_cursor.in_window || !(_settings_client.gui.hover_delay_ms == 0 ? IsRightButtonDown() : _mouse_hovering)) {
 			this->Close();
 		}
 	}

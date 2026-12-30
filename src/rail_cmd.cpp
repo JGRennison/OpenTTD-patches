@@ -4515,7 +4515,7 @@ static TrackStatus GetTileTrackStatus_Rail(TileIndex tile, TransportType mode, u
 /** @copydoc ClickTileProc */
 static bool ClickTile_Rail(TileIndex tile)
 {
-	if (_ctrl_pressed && IsPlainRailTile(tile)) {
+	if (IsCtrlPressed() && IsPlainRailTile(tile)) {
 		TrackBits trackbits = TrackdirBitsToTrackBits(GetTileTrackdirBits(tile, TransportType::Rail, 0));
 
 		if (trackbits & TRACK_BIT_VERT) { // N-S direction

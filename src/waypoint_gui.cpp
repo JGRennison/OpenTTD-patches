@@ -151,7 +151,7 @@ public:
 
 		switch (widget) {
 			case WID_W_CENTER_VIEW: // scroll to location
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(this->GetCentreTile());
 				} else {
 					ScrollMainWindowToTile(this->GetCentreTile());
@@ -159,7 +159,7 @@ public:
 				break;
 
 			case WID_W_RENAME: // rename
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					this->ToggleWidgetLoweredState(widget);
 					this->SetWidgetDirty(widget);
 					if (this->IsWidgetLowered(widget)) {

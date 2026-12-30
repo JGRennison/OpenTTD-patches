@@ -1007,8 +1007,8 @@ struct NewGRFWindow : public Window, NewGRFScanCallback {
 				int pos = this->GetCurrentActivePosition();
 				if (pos <= 0) break;
 
-				int target = _ctrl_pressed ? 0 : pos - 1;
-				if (_ctrl_pressed) {
+				int target = IsCtrlPressed() ? 0 : pos - 1;
+				if (IsCtrlPressed()) {
 					std::rotate(this->actives.begin(), this->actives.begin() + pos, this->actives.begin() + pos + 1);
 				} else {
 					std::swap(this->actives[target], this->actives[pos]);
@@ -1026,8 +1026,8 @@ struct NewGRFWindow : public Window, NewGRFScanCallback {
 				int pos = this->GetCurrentActivePosition();
 				if (pos == -1 || static_cast<size_t>(pos) >= this->actives.size() - 1) break;
 
-				int target = _ctrl_pressed ? static_cast<int>(this->actives.size() - 1) : pos + 1;
-				if (_ctrl_pressed) {
+				int target = IsCtrlPressed() ? static_cast<int>(this->actives.size() - 1) : pos + 1;
+				if (IsCtrlPressed()) {
 					std::rotate(this->actives.begin() + pos, this->actives.begin() + pos + 1, this->actives.end());
 				} else {
 					std::swap(this->actives[pos], this->actives[target]);
@@ -1093,7 +1093,7 @@ struct NewGRFWindow : public Window, NewGRFScanCallback {
 
 			case WID_NS_UPGRADE: { // Upgrade GRF.
 				if (!this->editable || this->actives.empty()) break;
-				this->UpgradeCurrent(_ctrl_pressed);
+				this->UpgradeCurrent(IsCtrlPressed());
 				this->InvalidateData(GOID_NEWGRF_LIST_EDITED);
 				break;
 			}
@@ -1233,7 +1233,7 @@ struct NewGRFWindow : public Window, NewGRFScanCallback {
 	void SetUpgradeButtonDisableState()
 	{
 		NWidgetCore *upgrade = this->GetWidget<NWidgetCore>(WID_NS_UPGRADE);
-		bool disable = !this->editable || this->actives.empty() || !this->CanUpgradeCurrent(_ctrl_pressed);
+		bool disable = !this->editable || this->actives.empty() || !this->CanUpgradeCurrent(IsCtrlPressed());
 		if (upgrade->IsDisabled() != disable) {
 			upgrade->SetDisabled(disable);
 			upgrade->SetDirty(this);

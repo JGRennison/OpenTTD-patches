@@ -1152,7 +1152,7 @@ struct SchdispatchWindow : GeneralVehicleWindow {
 		std::tie(slot, is_header) = this->GetSlotFromMatrixPoint(x, y);
 
 		if (slot == nullptr) {
-			if (!_ctrl_pressed && !this->selected_slots.empty()) {
+			if (!IsCtrlPressed() && !this->selected_slots.empty()) {
 				this->selected_slots.clear();
 				this->SetWidgetDirty(WID_SCHDISPATCH_MATRIX);
 			}
@@ -1164,7 +1164,7 @@ struct SchdispatchWindow : GeneralVehicleWindow {
 			return;
 		}
 
-		if (_ctrl_pressed) {
+		if (IsCtrlPressed()) {
 			auto [iter, inserted] = this->selected_slots.insert(slot->offset);
 			if (!inserted) {
 				/* Slot was already in selection. */
@@ -1227,7 +1227,7 @@ struct SchdispatchWindow : GeneralVehicleWindow {
 				if (!this->IsScheduleSelected()) break;
 				if (_settings_time.time_in_minutes) {
 					void ShowScheduledDispatchAddSlotsWindow(SchdispatchWindow *parent, WindowNumber window_number, bool multiple);
-					ShowScheduledDispatchAddSlotsWindow(this, v->index, _ctrl_pressed);
+					ShowScheduledDispatchAddSlotsWindow(this, v->index, IsCtrlPressed());
 				} else {
 					ShowSetDateWindow(this, v->index.base(), _state_ticks, EconTime::CurYear(), EconTime::CurYear() + 15,
 							ScheduleAddCallback, reinterpret_cast<void *>(static_cast<uintptr_t>(this->schedule_index)), STR_SCHDISPATCH_ADD, STR_SCHDISPATCH_ADD_TOOLTIP);
@@ -1343,7 +1343,7 @@ struct SchdispatchWindow : GeneralVehicleWindow {
 				CharSetFilter charset_filter = _settings_client.gui.timetable_in_ticks ? CS_NUMERAL_SIGNED : CS_NUMERAL_DECIMAL_SIGNED;
 				StringID caption = STR_SCHDISPATCH_ADJUST_CAPTION_MINUTE + this->GetQueryStringCaptionOffset();
 
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					uint32_t first_slot_offset = 0;
 					uint32_t slot_count = 0;
 					this->IterateSelectedSlots([&](const DispatchSlot &slot) {

@@ -239,7 +239,7 @@ static void PlaceRail_Station(TileIndex tile)
 		RailType rt = _cur_railtype;
 		uint8_t numtracks = _settings_client.gui.station_numtracks;
 		uint8_t platlength = _settings_client.gui.station_platlength;
-		bool adjacent = _ctrl_pressed;
+		bool adjacent = IsCtrlPressed();
 
 		auto proc = [=](bool test, StationID to_join) -> bool {
 			if (test) {
@@ -322,7 +322,7 @@ static void GenericPlaceSignals(TileIndex tile)
 	}
 
 	BuildSignalFlags build_flags{};
-	if (_ctrl_pressed) build_flags |= BuildSignalFlags::CtrlPressed;
+	if (IsCtrlPressed()) build_flags |= BuildSignalFlags::CtrlPressed;
 	if (_settings_client.gui.adv_sig_bridge_tun_modes) build_flags |= BuildSignalFlags::PermitBidiTunnelBridge;
 
 	SignalVariant sigvar;
@@ -476,14 +476,14 @@ static void HandleAutodirPlacement()
 	/* When overbuilding existing tracks in polyline mode we just want to move the
 	 * snap point without altering the user with the "already built" error. Don't
 	 * execute the command right away, firstly check if tracks are being overbuilt. */
-	if (!(_thd.place_mode & HT_POLY) || _shift_pressed ||
+	if (!(_thd.place_mode & HT_POLY) || IsShiftPressed() ||
 			std::visit([](const auto &val) -> StringID { return DoCommandContainer(val, {DoCommandFlag::Auto, DoCommandFlag::NoWater}).GetErrorMessage(); }, cmd) != STR_ERROR_ALREADY_BUILT) {
 		/* place tracks */
 		if (!std::visit([](const auto &val) -> bool { return DoCommandPContainer(val); }, cmd)) return;
 	}
 
 	/* save new snap points for the polyline tool */
-	if (!_shift_pressed && _rail_track_endtile != INVALID_TILE) {
+	if (!IsShiftPressed() && _rail_track_endtile != INVALID_TILE) {
 		StoreRailPlacementEndpoints(start_tile, _rail_track_endtile, track, true);
 	}
 }
@@ -506,7 +506,7 @@ static void HandleAutoSignalPlacement()
 	const Window *w = FindWindowById(WindowClass::BuildSignal, 0);
 
 	SignalDragFlags drag_flags{};
-	if (_ctrl_pressed) drag_flags |= SignalDragFlags::Autofill;
+	if (IsCtrlPressed()) drag_flags |= SignalDragFlags::Autofill;
 	if (_settings_client.gui.drag_signals_skip_stations) drag_flags |= SignalDragFlags::SkipOverStations;
 	if (!_settings_client.gui.drag_signals_fixed_distance) drag_flags |= SignalDragFlags::MinimiseGaps;
 
@@ -527,7 +527,7 @@ static void HandleAutoSignalPlacement()
 	TileIndex end_tile = TileVirtXY(_thd.selend.x, _thd.selend.y);
 	if (_remove_button_clicked) {
 		RemoveSignalFlags remove_flags{};
-		if (_ctrl_pressed && _settings_client.gui.drag_signals_stop_restricted_signal) remove_flags |= RemoveSignalFlags::NoRemoveRestricted;
+		if (IsCtrlPressed() && _settings_client.gui.drag_signals_stop_restricted_signal) remove_flags |= RemoveSignalFlags::NoRemoveRestricted;
 		Command<Commands::RemoveSignalLong>::Post(STR_ERROR_CAN_T_REMOVE_SIGNALS_FROM, CommandCallback::PlaySound_CONSTRUCTION_RAIL,
 				start_tile, end_tile, track, drag_flags, remove_flags);
 	} else {
@@ -753,7 +753,7 @@ struct BuildRailToolbarWindow : Window {
 			case WID_RAT_BUILD_SIGNALS: return HT_RECT;
 			case WID_RAT_BUILD_BRIDGE: return HT_RECT;
 			case WID_RAT_BUILD_TUNNEL: return HT_SPECIAL | HT_TUNNEL;
-			case WID_RAT_CONVERT_RAIL: return _ctrl_pressed ? HT_RAIL : HT_RECT | HT_DIAGONAL;
+			case WID_RAT_CONVERT_RAIL: return IsCtrlPressed() ? HT_RAIL : HT_RECT | HT_DIAGONAL;
 			default: NOT_REACHED();
 		}
 	}
@@ -767,13 +767,13 @@ struct BuildRailToolbarWindow : Window {
 
 		if (widget == WID_RAT_REMOVE) {
 			BuildRailClick_Remove(this);
-			if (_ctrl_pressed) RailToolbar_CtrlChanged(this);
+			if (IsCtrlPressed()) RailToolbar_CtrlChanged(this);
 			return;
 		}
 
 		auto guard = scope_guard([this, widget]() {
 			this->UpdateRemoveWidgetStatus(widget);
-			if (_ctrl_pressed) RailToolbar_CtrlChanged(this);
+			if (IsCtrlPressed()) RailToolbar_CtrlChanged(this);
 		});
 
 		if (widget == WID_RAT_POLYRAIL) {
@@ -792,7 +792,7 @@ struct BuildRailToolbarWindow : Window {
 			} else if (this->last_user_action == HOTKEY_NEW_POLYRAIL) {
 				do_snap = false;
 				do_open = !was_open || was_snap;
-			} else if (_ctrl_pressed) {
+			} else if (IsCtrlPressed()) {
 				do_snap = !was_open || !was_snap;
 				do_open = true;
 			} else {
@@ -834,14 +834,14 @@ struct BuildRailToolbarWindow : Window {
 				break;
 
 			case WID_RAT_BUILD_SIGNALS: {
-				if (started != _ctrl_pressed) {
+				if (started != IsCtrlPressed()) {
 					ShowSignalBuilder(this);
 				}
 				break;
 			}
 
 			case WID_RAT_CONVERT_RAIL: {
-				if (started && _ctrl_pressed) _thd.square_palette = SPR_ZONING_INNER_HIGHLIGHT_GREEN;
+				if (started && IsCtrlPressed()) _thd.square_palette = SPR_ZONING_INNER_HIGHLIGHT_GREEN;
 				break;
 			}
 		}
@@ -985,7 +985,7 @@ struct BuildRailToolbarWindow : Window {
 					break;
 
 				case DDSP_CONVERT_RAIL:
-					Command<Commands::ConvertRail>::Post(STR_ERROR_CAN_T_CONVERT_RAIL, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, _cur_railtype, _ctrl_pressed);
+					Command<Commands::ConvertRail>::Post(STR_ERROR_CAN_T_CONVERT_RAIL, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, _cur_railtype, IsCtrlPressed());
 					break;
 
 				case DDSP_CONVERT_RAIL_TRACK: {
@@ -999,7 +999,7 @@ struct BuildRailToolbarWindow : Window {
 					if (this->IsWidgetLowered(WID_RAT_BUILD_STATION)) {
 						/* Station */
 						if (_remove_button_clicked) {
-							bool keep_rail = !_ctrl_pressed;
+							bool keep_rail = !IsCtrlPressed();
 							Command<Commands::RemoveFromRailStation>::Post(STR_ERROR_CAN_T_REMOVE_PART_OF_STATION, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, keep_rail);
 						} else {
 							HandleStationPlacement(start_tile, end_tile);
@@ -1007,12 +1007,12 @@ struct BuildRailToolbarWindow : Window {
 					} else {
 						/* Waypoint */
 						if (_remove_button_clicked) {
-							bool keep_rail = !_ctrl_pressed;
+							bool keep_rail = !IsCtrlPressed();
 							Command<Commands::RemoveFromRailWaypoint>::Post(STR_ERROR_CAN_T_REMOVE_RAIL_WAYPOINT, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, keep_rail);
 						} else {
 							TileArea ta(start_tile, end_tile);
 							Axis axis = select_method == VPM_X_LIMITED ? Axis::X : Axis::Y;
-							bool adjacent = _ctrl_pressed;
+							bool adjacent = IsCtrlPressed();
 
 							auto proc = [=](bool test, StationID to_join) -> bool {
 								if (test) {
@@ -1221,7 +1221,7 @@ static void HandleStationPlacement(TileIndex start, TileIndex end)
 
 	StationPickerSelection params = _station_gui;
 	RailType rt = _cur_railtype;
-	bool adjacent = _ctrl_pressed;
+	bool adjacent = IsCtrlPressed();
 
 	auto proc = [=](bool test, StationID to_join) -> bool {
 		if (test) {

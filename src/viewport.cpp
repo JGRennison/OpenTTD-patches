@@ -5545,7 +5545,7 @@ HandleViewportClickedResult HandleViewportClicked(const Viewport *vp, int x, int
 		if (IsCompanyBuildableVehicleType(v)) {
 			v = v->First();
 			WindowClass wc = _thd.GetCallbackWnd()->window_class;
-			if (_ctrl_pressed && IsVehicleControlAllowed(v, _local_company)) {
+			if (IsCtrlPressed() && IsVehicleControlAllowed(v, _local_company)) {
 				StartStopVehicle(v, true);
 			} else if (wc != WindowClass::TemplateReplacementCreateTemplate && wc != WindowClass::TemplateReplacementGuiMain) {
 				ShowVehicleViewWindow(v);
@@ -5692,7 +5692,7 @@ void TileHighlightData::Reset()
  */
 bool TileHighlightData::IsDraggingDiagonal()
 {
-	return (this->place_mode & HT_DIAGONAL) != 0 && _ctrl_pressed && _left_button_down;
+	return (this->place_mode & HT_DIAGONAL) != 0 && IsCtrlPressed() && IsLeftButtonDown();
 }
 
 /**
@@ -6859,19 +6859,19 @@ EventState VpHandlePlaceSizingDrag()
 		return EventState::Handled;
 	}
 
-	if (_left_button_down && _special_mouse_mode == SpecialMouseMode::Dragging) {
+	if (IsLeftButtonDown() && _special_mouse_mode == SpecialMouseMode::Dragging) {
 		/* Only register a drag event when the mouse moved. */
 		if (_thd.new_pos.x == _thd.selstart.x && _thd.new_pos.y == _thd.selstart.y) return EventState::Handled;
 		_thd.selstart.x = _thd.new_pos.x;
 		_thd.selstart.y = _thd.new_pos.y;
 	}
 
-	if (_left_button_down || _thd.place_mode & HT_POLY) {
+	if (IsLeftButtonDown() || _thd.place_mode & HT_POLY) {
 		/* While dragging execute the drag procedure of the corresponding window (mostly VpSelectTilesWithMethod() ).
 		 * Do it even if the button is no longer pressed to make sure that OnPlaceDrag was called at least once. */
 		w->OnPlaceDrag(_thd.select_method, _thd.select_proc, GetTileBelowCursor());
 	}
-	if (_left_button_down) return EventState::Handled;
+	if (IsLeftButtonDown()) return EventState::Handled;
 
 	/* Mouse button released. */
 	_special_mouse_mode = SpecialMouseMode::None;
@@ -7404,7 +7404,7 @@ bool IsViewportMouseHoverActive()
 {
 	if (_settings_client.gui.hover_delay_ms == 0) {
 		/* right click mode */
-		return _right_button_down || _settings_client.gui.instant_tile_tooltip;
+		return IsRightButtonDown() || _settings_client.gui.instant_tile_tooltip;
 	} else {
 		/* normal mode */
 		return _mouse_hovering;

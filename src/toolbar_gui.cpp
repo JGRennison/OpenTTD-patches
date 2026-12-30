@@ -1380,7 +1380,7 @@ static CallBackFunction MenuClickHelp(int index)
 		case HME_HELP:           ShowHelpWindow();                 break;
 		case HME_SCREENSAVER:    ToggleScreensaverMode();          break;
 		case HME_CONSOLE:        IConsoleSwitch();                 break;
-		case HME_SCRIPT_DEBUG:   ShowScriptDebugWindow(CompanyID::Invalid(), _ctrl_pressed); break;
+		case HME_SCRIPT_DEBUG:   ShowScriptDebugWindow(CompanyID::Invalid(), IsCtrlPressed()); break;
 		case HME_SCREENSHOT:     ShowScreenshotWindow();           break;
 		case HME_FRAMERATE:      ShowFramerateWindow();            break;
 		case HME_MODIFIER_KEYS:  ShowModifierKeyToggleWindow();    break;
@@ -1430,7 +1430,7 @@ static CallBackFunction ToolbarScenDateBackward(Window *w)
 
 		SetStartingYear(_settings_game.game_creation.starting_year - 1);
 	}
-	_left_button_clicked = false;
+	_input_clicked.Reset(ControlInput::Left);
 	return CallBackFunction::None;
 }
 
@@ -1443,7 +1443,7 @@ static CallBackFunction ToolbarScenDateForward(Window *w)
 
 		SetStartingYear(_settings_game.game_creation.starting_year + 1);
 	}
-	_left_button_clicked = false;
+	_input_clicked.Reset(ControlInput::Left);
 	return CallBackFunction::None;
 }
 

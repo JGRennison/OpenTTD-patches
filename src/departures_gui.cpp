@@ -532,7 +532,7 @@ public:
 			case WID_DB_SHOW_ROADVEHS: // Show road vehicles to this station
 			case WID_DB_SHOW_SHIPS:    // Show ships to this station
 			case WID_DB_SHOW_PLANES: {  // Show aircraft to this station
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					for (int w = WID_DB_SHOW_TRAINS; w <= WID_DB_SHOW_PLANES; w++) {
 						if (w == widget) {
 							this->show_types[static_cast<VehicleType>(w - WID_DB_SHOW_TRAINS)] = true;
@@ -654,7 +654,7 @@ public:
 				} else {
 					tile = BaseStation::Get(this->window_number)->xy;
 				}
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					ShowExtraViewportWindow(tile);
 				} else {
 					ScrollMainWindowToTile(tile);

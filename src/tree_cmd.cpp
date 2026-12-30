@@ -989,7 +989,7 @@ void SendSyncTrees(TileIndex cmd_tile)
 	/* Iterate through the trees the user intends to place. - Iteration exists to apply limit to try and avoid excessive network traffic. */
 	for (const auto &it : _tree_placer_memory) {
 		cmd_data.plant_tree_data.emplace_back(it.first, it.second);
-		if (!_shift_pressed && _networking && cmd_data.plant_tree_data.size() >= BulkTreeCmdData::MAX_SERIALISED_COUNT) {
+		if (!IsShiftPressed() && _networking && cmd_data.plant_tree_data.size() >= BulkTreeCmdData::MAX_SERIALISED_COUNT) {
 			/* Don't chunk command in cost estimation mode or when not networking */
 			flush();
 		}
@@ -997,7 +997,7 @@ void SendSyncTrees(TileIndex cmd_tile)
 	}
 	_tree_placer_memory.clear();
 
-	if (_shift_pressed) {
+	if (IsShiftPressed()) {
 		/* Cost estimation mode */
 		DoCommandP<Commands::BulkTree>(cmd_tile, cmd_data, STR_ERROR_CAN_T_PLANT_TREE_HERE);
 	} else {

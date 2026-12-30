@@ -122,7 +122,7 @@ static void TrainDepotMoveVehicle(const Vehicle *wagon, VehicleID sel, const Veh
 	if (wagon == v) return;
 
 	VehicleID target = (wagon == nullptr) ? VehicleID::Invalid() : wagon->index;
-	MoveRailVehicleFlags move_flags = (_ctrl_pressed ? MoveRailVehicleFlags::MoveChain : MoveRailVehicleFlags::None);
+	MoveRailVehicleFlags move_flags = (IsCtrlPressed() ? MoveRailVehicleFlags::MoveChain : MoveRailVehicleFlags::None);
 	Command<Commands::MoveVirtualRailVehicle>::Post(STR_ERROR_CAN_T_MOVE_VEHICLE, CommandCallback::VirtualTrainWagonsMoved, v->index, target, move_flags);
 }
 
@@ -412,7 +412,7 @@ public:
 		CargoArray capacity{}, loaded{};
 
 		/* Display info for single (articulated) vehicle, or for whole chain starting with selected vehicle */
-		bool whole_chain = _ctrl_pressed;
+		bool whole_chain = IsCtrlPressed();
 
 		/* loop through vehicle chain and collect cargoes */
 		uint num = 0;
@@ -466,7 +466,7 @@ public:
 				GetDepotVehiclePtData gdvp = { nullptr, nullptr };
 
 				if (this->GetVehicleFromDepotWndPt(pt.x - nwi->pos_x, pt.y - nwi->pos_y, &v, &gdvp) == MODE_DRAG_VEHICLE && sel != VehicleID::Invalid()) {
-					if (gdvp.wagon != nullptr && gdvp.wagon->index == sel && _ctrl_pressed) {
+					if (gdvp.wagon != nullptr && gdvp.wagon->index == sel && IsCtrlPressed()) {
 						Command<Commands::ReverseTrainDirection>::Post(STR_ERROR_CAN_T_REVERSE_DIRECTION_RAIL_VEHICLE, CommandCallback::VirtualTrainWagonsMoved, Vehicle::Get(sel)->tile, Vehicle::Get(sel)->index, true);
 					} else if (gdvp.wagon == nullptr || gdvp.wagon->index != sel) {
 						this->vehicle_over = VehicleID::Invalid();
@@ -484,14 +484,14 @@ public:
 				this->pending_deletions.insert(this->sel);
 
 				if (this->virtual_train == train_to_delete) {
-					if (_ctrl_pressed) {
+					if (IsCtrlPressed()) {
 						this->virtual_train = nullptr;
 					} else {
 						this->RearrangeVirtualTrain();
 					}
 				}
 
-				SellVehicleFlags sell_flags = _ctrl_pressed ? SellVehicleFlags::SellChain : SellVehicleFlags::None;
+				SellVehicleFlags sell_flags = IsCtrlPressed() ? SellVehicleFlags::SellChain : SellVehicleFlags::None;
 				Command<Commands::SellVirtualVehicle>::Post(STR_ERROR_CAN_T_SELL_TRAIN, CommandCallback::DeleteVirtualTrain, this->sel, sell_flags, ClientID::Invalid);
 
 				this->sel = VehicleID::Invalid();
@@ -643,7 +643,7 @@ public:
 		} else if (v != nullptr) {
 			SetObjectToPlaceWnd(SPR_CURSOR_MOUSE, PAL_NONE, HT_DRAG, this);
 			SetMouseCursorVehicle(v, EngineImageType::InDepot);
-			_cursor.vehchain = _ctrl_pressed;
+			_cursor.vehchain = IsCtrlPressed();
 
 			this->sel = v->index;
 			this->SetDirty();
@@ -653,7 +653,7 @@ public:
 	EventState OnCTRLStateChange() override
 	{
 		if (this->sel != VehicleID::Invalid()) {
-			_cursor.vehchain = _ctrl_pressed;
+			_cursor.vehchain = IsCtrlPressed();
 			this->SetWidgetDirty(TCW_NEW_TMPL_PANEL);
 			return EventState::Handled;
 		}

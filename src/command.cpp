@@ -414,7 +414,7 @@ bool DoCommandPImplementation(Commands cmd, TileIndex tile, const CommandPayload
 	 * However, in case of incoming network commands,
 	 * map generation or the pause button we do want
 	 * to execute. */
-	bool estimate_only = _shift_pressed && IsLocalCompany() &&
+	bool estimate_only = IsShiftPressed() && IsLocalCompany() &&
 			!_generating_world &&
 			!(intl_flags & DCIF_NETWORK_COMMAND) &&
 			!(intl_flags & DCIF_NO_ESTIMATE) &&

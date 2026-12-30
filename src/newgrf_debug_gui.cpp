@@ -973,7 +973,7 @@ struct NewGRFInspectWindow final : Window {
 				if (line == INT32_MAX) return;
 
 				if (this->sprite_dump) {
-					if (_ctrl_pressed) {
+					if (IsCtrlPressed()) {
 						uint32_t highlight_tag = 0;
 						auto iter = this->highlight_tag_lines.find(line);
 						if (iter != this->highlight_tag_lines.end()) highlight_tag = iter->second;
@@ -981,7 +981,7 @@ struct NewGRFInspectWindow final : Window {
 							this->SelectHighlightTag(highlight_tag);
 							this->SetWidgetDirty(WID_NGRFI_MAINPANEL);
 						}
-					} else if (_shift_pressed) {
+					} else if (IsShiftPressed()) {
 						const SpriteGroup *group = nullptr;
 						auto iter = this->sprite_group_lines.find(line);
 						if (iter != this->sprite_group_lines.end()) group = iter->second;
@@ -1693,7 +1693,7 @@ struct SpriteAlignerWindow : Window {
 				if (this->offs_start_map.count(this->current_sprite) == 0) {
 					this->offs_start_map[this->current_sprite] = {spr->x_offs, spr->y_offs};
 				}
-				int amt = ScaleByZoom(_ctrl_pressed ? 8 : 1, SpriteAlignerWindow::zoom);
+				int amt = ScaleByZoom(IsCtrlPressed() ? 8 : 1, SpriteAlignerWindow::zoom);
 				for (Sprite *s = spr; s != nullptr; s = s->next) {
 					switch (widget) {
 						/* Move eight units at a time if ctrl is pressed. */

@@ -1025,7 +1025,7 @@ DropDownList GetSlotDropDownList(Owner owner, TraceRestrictSlotID slot_id, int &
 {
 	DropDownList dlist;
 
-	if (_shift_pressed && IsInfrastructureSharingEnabled(vehtype)) {
+	if (IsShiftPressed() && IsInfrastructureSharingEnabled(vehtype)) {
 		for (const Company *c : Company::Iterate()) {
 			if (c->index == owner) continue;
 
@@ -1046,7 +1046,7 @@ DropDownList GetSlotDropDownList(Owner owner, TraceRestrictSlotID slot_id, int &
 		dlist.emplace_back(std::move(new_item));
 		dlist.push_back(MakeDropDownListDividerItem());
 
-		GetSlotDropDownListIntl(dlist, owner, slot_id, selected, vehtype, show_other_types, _ctrl_pressed, false);
+		GetSlotDropDownListIntl(dlist, owner, slot_id, selected, vehtype, show_other_types, IsCtrlPressed(), false);
 	}
 
 	return dlist;
@@ -1059,7 +1059,7 @@ DropDownList GetSlotGroupDropDownList(Owner owner, TraceRestrictSlotGroupID slot
 {
 	DropDownList dlist;
 
-	if (_shift_pressed && IsInfrastructureSharingEnabled(vehtype)) {
+	if (IsShiftPressed() && IsInfrastructureSharingEnabled(vehtype)) {
 		for (const Company *c : Company::Iterate()) {
 			if (c->index == owner) continue;
 
@@ -1075,7 +1075,7 @@ DropDownList GetSlotGroupDropDownList(Owner owner, TraceRestrictSlotGroupID slot
 			dlist.insert(dlist.end(), std::make_move_iterator(clist.begin()), std::make_move_iterator(clist.end()));
 		}
 	} else {
-		GetSlotDropDownListIntlGroupOnly(dlist, owner, slot_group_id, selected, vehtype, false, _ctrl_pressed, false);
+		GetSlotDropDownListIntlGroupOnly(dlist, owner, slot_group_id, selected, vehtype, false, IsCtrlPressed(), false);
 	}
 
 	return dlist;
@@ -1126,7 +1126,7 @@ DropDownList GetCounterDropDownList(Owner owner, TraceRestrictCounterID ctr_id, 
 {
 	DropDownList dlist;
 
-	if (_shift_pressed && IsInfrastructureSharingEnabled(VehicleType::Train)) {
+	if (IsShiftPressed() && IsInfrastructureSharingEnabled(VehicleType::Train)) {
 		for (const Company *c : Company::Iterate()) {
 			if (c->index == owner) continue;
 
@@ -1147,7 +1147,7 @@ DropDownList GetCounterDropDownList(Owner owner, TraceRestrictCounterID ctr_id, 
 		dlist.emplace_back(std::move(new_item));
 		dlist.push_back(MakeDropDownListDividerItem());
 
-		GetCounterDropDownListIntl(dlist, owner, ctr_id, selected, _ctrl_pressed, false);
+		GetCounterDropDownListIntl(dlist, owner, ctr_id, selected, IsCtrlPressed(), false);
 	}
 
 	return dlist;
@@ -2387,7 +2387,7 @@ public:
 			case TR_WIDGET_INSTRUCTION_LIST: {
 				int sel = this->GetItemIndexFromPt(pt.y);
 
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					/* Scroll to target (for stations, waypoints, depots) */
 
 					if (sel == -1) return;
@@ -2487,7 +2487,7 @@ public:
 					return;
 				}
 
-				this->PostInstructionCommand(_ctrl_pressed ? TRDCT_SHALLOW_REMOVE_ITEM : TRDCT_REMOVE_ITEM, 0, STR_TRACE_RESTRICT_ERROR_CAN_T_REMOVE_ITEM);
+				this->PostInstructionCommand(IsCtrlPressed() ? TRDCT_SHALLOW_REMOVE_ITEM : TRDCT_REMOVE_ITEM, 0, STR_TRACE_RESTRICT_ERROR_CAN_T_REMOVE_ITEM);
 				break;
 			}
 
@@ -2500,7 +2500,7 @@ public:
 
 				TraceRestrictProgramSignalMoveFlags move_value{};
 				if (widget == TR_WIDGET_UP_BTN) move_value.Set(TraceRestrictProgramSignalMoveFlag::Up);
-				if (_ctrl_pressed) move_value.Set(TraceRestrictProgramSignalMoveFlag::Shallow);
+				if (IsCtrlPressed()) move_value.Set(TraceRestrictProgramSignalMoveFlag::Shallow);
 
 				uint32_t offset = this->selected_instruction - 1;
 				this->IsUpDownBtnUsable(widget == TR_WIDGET_UP_BTN, true); // Modifies this->selected_instruction
@@ -2645,7 +2645,7 @@ public:
 					case TRVT_GROUP_INDEX: {
 						int selected;
 						DropDownList dlist;
-						if (_shift_pressed && IsInfrastructureSharingEnabled(VehicleType::Train)) {
+						if (IsShiftPressed() && IsInfrastructureSharingEnabled(VehicleType::Train)) {
 							selected = -1;
 							if (item.GetValue() == DEFAULT_GROUP) selected = DEFAULT_GROUP.base();
 							dlist.push_back(MakeDropDownListStringItem(STR_GROUP_DEFAULT_TRAINS, DEFAULT_GROUP.base(), false));
@@ -3492,7 +3492,7 @@ public:
 			}
 
 			case TR_WIDGET_REMOVE: {
-				if (!_ctrl_pressed && this->display_remove_count > 1) {
+				if (!IsCtrlPressed() && this->display_remove_count > 1) {
 					return GetString(STR_TRACE_RESTRICT_REMOVE_N, this->display_remove_count);
 				}
 				return GetString(STR_TRACE_RESTRICT_REMOVE);
@@ -3710,7 +3710,7 @@ private:
 
 		std::vector<TraceRestrictProgramItem> items = prog->items; // copy
 		uint32_t offset = this->selected_instruction - 1;
-		if (TraceRestrictProgramMoveItemAt(items, offset, up, _ctrl_pressed).Succeeded()) {
+		if (TraceRestrictProgramMoveItemAt(items, offset, up, IsCtrlPressed()).Succeeded()) {
 			TraceRestrictProgramActionsUsedFlags actions_used_flags;
 			if (TraceRestrictProgram::Validate(items, actions_used_flags).Succeeded()) {
 				if (update_selection) this->selected_instruction = offset + 1;
@@ -3742,13 +3742,13 @@ private:
 
 		if (!(widget == TR_WIDGET_COPY || widget == TR_WIDGET_COPY_APPEND)) {
 			NWidgetStacked *copy_sel = this->GetWidget<NWidgetStacked>(TR_WIDGET_SEL_COPY);
-			copy_sel->SetDisplayedPlane(_ctrl_pressed ? DPC_APPEND : this->base_copy_plane);
+			copy_sel->SetDisplayedPlane(IsCtrlPressed() ? DPC_APPEND : this->base_copy_plane);
 			this->SetDirty();
 		}
 
 		if (!(widget == TR_WIDGET_SHARE || widget == TR_WIDGET_SHARE_ONTO)) {
 			NWidgetStacked *share_sel  = this->GetWidget<NWidgetStacked>(TR_WIDGET_SEL_SHARE);
-			share_sel->SetDisplayedPlane(_ctrl_pressed ? DPS_SHARE_ONTO : this->base_share_plane);
+			share_sel->SetDisplayedPlane(IsCtrlPressed() ? DPS_SHARE_ONTO : this->base_share_plane);
 			this->SetDirty();
 		}
 	}
@@ -5243,7 +5243,7 @@ public:
 				const GUISlotListItem &item = this->slots[id_s];
 				if (item.item.type != SlotItemType::Slot) return; // Not a slot
 
-				if (_ctrl_pressed && this->slot_sel.type == SlotItemType::Slot) {
+				if (IsCtrlPressed() && this->slot_sel.type == SlotItemType::Slot) {
 					/* Remove from old group */
 					Command<Commands::RemoveVehicleTracerestrictSlot>::Post(STR_TRACE_RESTRICT_ERROR_SLOT_CAN_T_REMOVE_VEHICLE, TraceRestrictSlotID(this->slot_sel.id), vindex);
 				}

@@ -1235,7 +1235,7 @@ STR_GAME_OPTIONS_VIDEO_DRIVER_INFO                              :Видеодр�
 STR_GAME_OPTIONS_INTERFACE                                      :Интерфейс
 
 STR_GAME_OPTIONS_GUI_SCALE_FRAME                                :Масштаб интерфейса
-STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Изменяйте масштаб интерфейса с помощью ползунка. Удерживайте Ctrl для плавной настройки.
+STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Изменяйте масштаб интерфейса с помощью ползунка. Он ограничен размерами окна. Удерживайте Ctrl для плавной настройки.
 STR_GAME_OPTIONS_GUI_SCALE_AUTO                                 :Автоопределение
 STR_GAME_OPTIONS_GUI_SCALE_AUTO_TOOLTIP                         :Установить масштаб интерфейса автоматически
 

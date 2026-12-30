@@ -355,14 +355,14 @@ void SaveHotkeysToConfig()
 }
 
 struct HotkeyModifierSaveState {
-	bool saved_shift;
-	bool saved_ctrl;
+	static inline constexpr ControlInputs mask{ControlInput::Shift, ControlInput::Ctrl};
 
-	HotkeyModifierSaveState() : saved_shift(_shift_pressed), saved_ctrl(_ctrl_pressed)
+	ControlInputs saved_pressed;
+
+	HotkeyModifierSaveState() : saved_pressed(_input_pressed & HotkeyModifierSaveState::mask)
 	{
 		HotkeyModifierSaveState::current = this;
-		_shift_pressed = false;
-		_ctrl_pressed = false;
+		_input_pressed.Reset(HotkeyModifierSaveState::mask);
 	}
 
 	~HotkeyModifierSaveState()
@@ -373,8 +373,8 @@ struct HotkeyModifierSaveState {
 
 	void Restore() const
 	{
-		_shift_pressed = this->saved_shift;
-		_ctrl_pressed = this->saved_ctrl;
+		_input_pressed.Reset(HotkeyModifierSaveState::mask);
+		_input_pressed |= this->saved_pressed;
 	}
 
 	static const HotkeyModifierSaveState *current;

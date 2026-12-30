@@ -82,7 +82,7 @@ static void GenerateDesertArea(TileIndex end, TileIndex start)
 
 	TileArea ta(start, end);
 	for (TileIndex tile : ta) {
-		SetTropicZone(tile, (_ctrl_pressed) ? TropicZone::Normal : TropicZone::Desert);
+		SetTropicZone(tile, (IsCtrlPressed()) ? TropicZone::Normal : TropicZone::Desert);
 		Command<Commands::LandscapeClear>::Post(tile);
 		MarkTileDirtyByTile(tile);
 	}
@@ -261,9 +261,9 @@ bool GUIPlaceProcDragXY(ViewportDragDropSelectionProcess proc, TileIndex start_t
 	switch (proc) {
 		case DDSP_DEMOLISH_AREA: {
 			_demolish_area_command = CommandContainer<Commands::ClearArea>(STR_ERROR_CAN_T_CLEAR_THIS_AREA, end_tile,
-					CmdPayload<Commands::ClearArea>::Make(start_tile, _ctrl_pressed), CommandCallback::PlaySound_EXPLOSION);
+					CmdPayload<Commands::ClearArea>::Make(start_tile, IsCtrlPressed()), CommandCallback::PlaySound_EXPLOSION);
 
-			if (!_shift_pressed && IsQueryConfirmIndustryOrRailStationInArea(start_tile, end_tile, _ctrl_pressed)) {
+			if (!IsShiftPressed() && IsQueryConfirmIndustryOrRailStationInArea(start_tile, end_tile, IsCtrlPressed())) {
 				ShowQuery(GetEncodedString(STR_QUERY_CLEAR_AREA_CAPTION), GetEncodedString(STR_CLEAR_AREA_CONFIRMATION_TEXT), nullptr, DemolishAreaConfirmationCallback);
 			} else {
 				DemolishAreaConfirmationCallback(nullptr, true);
@@ -271,25 +271,25 @@ bool GUIPlaceProcDragXY(ViewportDragDropSelectionProcess proc, TileIndex start_t
 			break;
 		}
 		case DDSP_RAISE_AND_LEVEL_AREA:
-			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, _ctrl_pressed, LevelMode::Raise);
+			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, IsCtrlPressed(), LevelMode::Raise);
 			break;
 		case DDSP_LOWER_AND_LEVEL_AREA:
-			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, _ctrl_pressed, LevelMode::Lower);
+			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, IsCtrlPressed(), LevelMode::Lower);
 			break;
 		case DDSP_LEVEL_AREA:
-			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, _ctrl_pressed, LevelMode::Level);
+			Command<Commands::LevelLand>::Post(STR_ERROR_CAN_T_RAISE_LAND_HERE, CommandCallback::Terraform, end_tile, start_tile, IsCtrlPressed(), LevelMode::Level);
 			break;
 		case DDSP_CREATE_ROCKS:
-			PlaceRockyArea(end_tile, start_tile, _ctrl_pressed);
+			PlaceRockyArea(end_tile, start_tile, IsCtrlPressed());
 			break;
 		case DDSP_CREATE_ROUGH:
-			PlaceRoughGround(end_tile, start_tile, _ctrl_pressed);
+			PlaceRoughGround(end_tile, start_tile, IsCtrlPressed());
 			break;
 		case DDSP_CREATE_DESERT:
 			GenerateDesertArea(end_tile, start_tile);
 			break;
 		case DDSP_BUY_LAND:
-			Command<Commands::PurchaseLandArea>::Post(STR_ERROR_CAN_T_PURCHASE_THIS_LAND, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, _ctrl_pressed);
+			Command<Commands::PurchaseLandArea>::Post(STR_ERROR_CAN_T_PURCHASE_THIS_LAND, CommandCallback::PlaySound_CONSTRUCTION_RAIL, end_tile, start_tile, IsCtrlPressed());
 			break;
 		default:
 			return false;
@@ -1058,7 +1058,7 @@ struct ScenarioEditorLandscapeGenerationWindow : Window {
 			case WID_ETT_PLACE_DESERT:
 			case WID_ETT_PLACE_ROUGH:
 				if (this->IsWidgetLowered(this->last_user_action)) {
-					SetSelectionRed(_ctrl_pressed);
+					SetSelectionRed(IsCtrlPressed());
 					return EventState::Handled;
 				}
 				break;

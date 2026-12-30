@@ -1040,7 +1040,7 @@ struct TimetableWindow : GeneralVehicleWindow {
 			}
 
 			case WID_VT_START_DATE: { // Change the date that the timetable starts.
-				bool set_all = _ctrl_pressed && v->orders->IsCompleteTimetable();
+				bool set_all = IsCtrlPressed() && v->orders->IsCompleteTimetable();
 				if (EconTime::UsingWallclockUnits() && !_settings_time.time_in_minutes) {
 					this->set_start_date_all = set_all;
 					ShowQueryString({}, STR_TIMETABLE_START_SECONDS_QUERY, 6, this, CS_NUMERAL, QueryStringFlag::AcceptUnchanged);
@@ -1073,7 +1073,7 @@ struct TimetableWindow : GeneralVehicleWindow {
 				}
 
 				this->query_is_speed_query = false;
-				this->change_timetable_all = (order != nullptr) && (selected % 2 == 0) && _ctrl_pressed;
+				this->change_timetable_all = (order != nullptr) && (selected % 2 == 0) && IsCtrlPressed();
 				CharSetFilter charset_filter = _settings_client.gui.timetable_in_ticks ? CS_NUMERAL : CS_NUMERAL_DECIMAL;
 				ShowQueryString(current, STR_TIMETABLE_CHANGE_TIME_QUERY, 31, this, charset_filter, QueryStringFlag::AcceptUnchanged);
 				break;
@@ -1094,18 +1094,18 @@ struct TimetableWindow : GeneralVehicleWindow {
 				}
 
 				this->query_is_speed_query = true;
-				this->change_timetable_all = (order != nullptr) && _ctrl_pressed;
+				this->change_timetable_all = (order != nullptr) && IsCtrlPressed();
 				ShowQueryString(current, STR_TIMETABLE_CHANGE_SPEED_QUERY, 31, this, CS_NUMERAL, {});
 				break;
 			}
 
 			case WID_VT_CLEAR_TIME: { // Clear travel/waiting time.
-				ExecuteTimetableCommand(v, _ctrl_pressed, this->sel_index, (this->sel_index % 2 == 1) ? MTF_TRAVEL_TIME : MTF_WAIT_TIME, 0, true);
+				ExecuteTimetableCommand(v, IsCtrlPressed(), this->sel_index, (this->sel_index % 2 == 1) ? MTF_TRAVEL_TIME : MTF_WAIT_TIME, 0, true);
 				break;
 			}
 
 			case WID_VT_CLEAR_SPEED: { // Clear max speed button.
-				ExecuteTimetableCommand(v, _ctrl_pressed, this->sel_index, MTF_TRAVEL_SPEED, UINT16_MAX, false);
+				ExecuteTimetableCommand(v, IsCtrlPressed(), this->sel_index, MTF_TRAVEL_SPEED, UINT16_MAX, false);
 				break;
 			}
 
@@ -1121,16 +1121,16 @@ struct TimetableWindow : GeneralVehicleWindow {
 					locked = (selected % 2 == 1) ? order->IsTravelFixed() : order->IsWaitFixed();
 				}
 
-				ExecuteTimetableCommand(v, _ctrl_pressed, this->sel_index, ((selected % 2 == 1) ? MTF_SET_TRAVEL_FIXED : MTF_SET_WAIT_FIXED), locked ? 0 : 1, false);
+				ExecuteTimetableCommand(v, IsCtrlPressed(), this->sel_index, ((selected % 2 == 1) ? MTF_SET_TRAVEL_FIXED : MTF_SET_WAIT_FIXED), locked ? 0 : 1, false);
 				break;
 			}
 
 			case WID_VT_RESET_LATENESS: // Reset the vehicle's late counter.
-				Command<Commands::SetVehicleOnTime>::Post(STR_ERROR_CAN_T_TIMETABLE_VEHICLE, v->index, _ctrl_pressed);
+				Command<Commands::SetVehicleOnTime>::Post(STR_ERROR_CAN_T_TIMETABLE_VEHICLE, v->index, IsCtrlPressed());
 				break;
 
 			case WID_VT_AUTOFILL: { // Autofill the timetable.
-				Command<Commands::AutofillTimetable>::Post(STR_ERROR_CAN_T_TIMETABLE_VEHICLE, v->index, !v->vehicle_flags.Test(VehicleFlag::AutofillTimetable), _ctrl_pressed);
+				Command<Commands::AutofillTimetable>::Post(STR_ERROR_CAN_T_TIMETABLE_VEHICLE, v->index, !v->vehicle_flags.Test(VehicleFlag::AutofillTimetable), IsCtrlPressed());
 				break;
 			}
 
@@ -1289,7 +1289,7 @@ struct TimetableWindow : GeneralVehicleWindow {
 	{
 		this->GetWidget<NWidgetStacked>(WID_VT_ARRIVAL_DEPARTURE_SELECTION)->SetDisplayedPlane(_settings_client.gui.timetable_arrival_departure ? 0 : SZSP_NONE);
 		this->GetWidget<NWidgetStacked>(WID_VT_EXPECTED_SELECTION)->SetDisplayedPlane(_settings_client.gui.timetable_arrival_departure ? 0 : 1);
-		this->GetWidget<NWidgetStacked>(WID_VT_SEL_SHARED)->SetDisplayedPlane(this->vehicle->owner == _local_company && _ctrl_pressed ? 1 : 0);
+		this->GetWidget<NWidgetStacked>(WID_VT_SEL_SHARED)->SetDisplayedPlane(this->vehicle->owner == _local_company && IsCtrlPressed() ? 1 : 0);
 	}
 
 	const Vehicle *GetVehicle()

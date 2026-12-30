@@ -575,7 +575,7 @@ bool LinkGraphOverlay::ShowTooltip(Point pt, TooltipCloseCondition close_cond)
 			return ((a * a) / b) <= 16;
 		};
 		const auto &link = i->prop;
-		if ((link.Usage() > 0 || (_ctrl_pressed && link.capacity > 0)) &&
+		if ((link.Usage() > 0 || (IsCtrlPressed() && link.capacity > 0)) &&
 				pt.x + 2 >= std::min(pta.x, ptb.x) &&
 				pt.x - 2 <= std::max(pta.x, ptb.x) &&
 				pt.y + 2 >= std::min(pta.y, ptb.y) &&
@@ -606,7 +606,7 @@ bool LinkGraphOverlay::ShowTooltip(Point pt, TooltipCloseCondition close_cond)
 				add_travel_time(info_link.time);
 			};
 
-			if (_ctrl_pressed) {
+			if (IsCtrlPressed()) {
 				add_extra_info(link);
 			}
 
@@ -615,22 +615,22 @@ bool LinkGraphOverlay::ShowTooltip(Point pt, TooltipCloseCondition close_cond)
 			for (LinkList::const_reverse_iterator j = std::next(i); j != this->cached_links.rend(); ++j) {
 				if (j->from_id == i->to_id && j->to_id == i->from_id) {
 					back_time = j->prop.time;
-					if (j->prop.Usage() > 0 || (_ctrl_pressed && j->prop.capacity > 0)) {
-						if (_ctrl_pressed) buf.push_back('\n');
+					if (j->prop.Usage() > 0 || (IsCtrlPressed() && j->prop.capacity > 0)) {
+						if (IsCtrlPressed()) buf.push_back('\n');
 						AppendStringInPlace(buf, STR_LINKGRAPH_STATS_TOOLTIP_RETURN_EXTENSION, j->prop.cargo, j->prop.Usage(), j->prop.Usage() * 100 / (j->prop.capacity + 1));
-						if (_ctrl_pressed) {
+						if (IsCtrlPressed()) {
 							add_extra_info(j->prop);
 						}
 					}
 					break;
 				}
 			}
-			if (!_ctrl_pressed) {
+			if (!IsCtrlPressed()) {
 				/* Add information about the travel time if known. */
 				add_travel_time(link.time ? (back_time ? ((link.time + back_time) / 2) : link.time) : back_time);
 			}
 
-			if (_ctrl_pressed) {
+			if (IsCtrlPressed()) {
 				/* Add distance information */
 				buf.append("\n\n");
 				TileIndex t0 = Station::Get(i->from_id)->xy;

@@ -353,7 +353,7 @@ public:
 			}
 			case WID_PLN_LIST: {
 				int new_selected = this->vscroll->GetScrolledRowFromWidget(pt.y, this, WID_PLN_LIST, WidgetDimensions::scaled.framerect.top);
-				if (_ctrl_pressed) {
+				if (IsCtrlPressed()) {
 					if (new_selected != INT_MAX) {
 						TileIndex t;
 						if (this->list[new_selected].is_plan) {
@@ -625,7 +625,7 @@ public:
 
 		const TileIndex tile = TileVirtXY(pt.x, pt.y);
 		if (_current_plan != nullptr && tile < Map::Size()) {
-			if (_ctrl_pressed && _current_plan->temp_line.tiles.empty() && _current_plan->last_tile != INVALID_TILE) {
+			if (IsCtrlPressed() && _current_plan->temp_line.tiles.empty() && _current_plan->last_tile != INVALID_TILE) {
 				_current_plan->StoreTempTile(_current_plan->last_tile);
 				_current_plan->last_tile = INVALID_TILE;
 			}

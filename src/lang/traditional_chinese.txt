@@ -1090,7 +1090,7 @@ STR_GAME_OPTIONS_VIDEO_DRIVER_INFO                              :驅動程式：
 STR_GAME_OPTIONS_INTERFACE                                      :介面
 
 STR_GAME_OPTIONS_GUI_SCALE_FRAME                                :介面大小
-STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :拖曳滑動以設定介面大小。按住 <Ctrl> 鍵以精細調整
+STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :拖曳滑動以設定介面大小。範圍受視窗大小限制。按住 <Ctrl> 鍵以精細調整
 STR_GAME_OPTIONS_GUI_SCALE_AUTO                                 :自動選取大小
 STR_GAME_OPTIONS_GUI_SCALE_AUTO_TOOLTIP                         :啟用以自動選取介面大小
 
@@ -4361,10 +4361,10 @@ STR_DEPOT_VEHICLE_TOOLTIP_CHAIN                                 :{BLACK}車輛 {
 STR_DEPOT_VEHICLE_TOOLTIP_CARGO                                 :{}{CARGO_LONG}（{CARGO_SHORT}）
 
 ###length VEHICLE_TYPES
-STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可加掛或解聯，點選右鍵可顯示詳細資訊。按住 <Ctrl> 點選可同時操作該車廂與其之後的所有車廂。同時按住 <Ctrl> 及 <Shift> 鍵可顯示貨物種類
-STR_DEPOT_ROAD_VEHICLE_LIST_TOOLTIP                             :{BLACK}車輛 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可顯示貨物種類
-STR_DEPOT_SHIP_LIST_TOOLTIP                                     :{BLACK}船舶 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可顯示貨物種類
-STR_DEPOT_AIRCRAFT_LIST_TOOLTIP                                 :{BLACK}飛機 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可顯示貨物種類
+STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可加掛或解聯，點選右鍵可顯示詳細資訊。按住 <Ctrl> 點選可一併選擇之後的車廂。同時按住 <Ctrl> 及 <Shift> 鍵可覆蓋貨物種類
+STR_DEPOT_ROAD_VEHICLE_LIST_TOOLTIP                             :{BLACK}車輛 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可覆蓋貨物種類
+STR_DEPOT_SHIP_LIST_TOOLTIP                                     :{BLACK}船舶 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可覆蓋貨物種類
+STR_DEPOT_AIRCRAFT_LIST_TOOLTIP                                 :{BLACK}飛機 - 點選右鍵可顯示詳細資訊。同時按住 <Ctrl> 及 <Shift> 鍵可覆蓋貨物種類
 
 ###length VEHICLE_TYPES
 STR_DEPOT_TRAIN_SELL_TOOLTIP                                    :{BLACK}將列車拖到這裡即可出售

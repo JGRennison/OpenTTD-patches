@@ -1470,7 +1470,7 @@ STR_GAME_OPTIONS_VIDEO_DRIVER_INFO                              :Bieżący stero
 STR_GAME_OPTIONS_INTERFACE                                      :Interfejs
 
 STR_GAME_OPTIONS_GUI_SCALE_FRAME                                :Rozmiar interfejsu
-STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Przeciągnij suwak, aby ustawić rozmiar interfejsu. Przeciągnij z użyciem Ctrl, aby uzyskać płynną regulację
+STR_GAME_OPTIONS_GUI_SCALE_TOOLTIP                              :Przeciągnij suwak, aby ustawić rozmiar interfejsu. Zakres jest ograniczony przez wymiary okna gry. Przeciągnij z użyciem Ctrl, aby uzyskać płynną regulację
 STR_GAME_OPTIONS_GUI_SCALE_AUTO                                 :Wykryj rozmiar automatycznie
 STR_GAME_OPTIONS_GUI_SCALE_AUTO_TOOLTIP                         :Włącz, aby rozmiar interfejsu był wykrywany automatycznie
 
