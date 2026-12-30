@@ -87,9 +87,12 @@
 #ifdef WITH_LZO
 #include <lzo/lzo1x.h>
 #endif
-#if defined(WITH_SDL) || defined(WITH_SDL2)
+#ifdef WITH_SDL2
 #	include <SDL.h>
-#endif /* WITH_SDL || WITH_SDL2 */
+#endif
+#ifdef WITH_SDL3
+#include <SDL3/SDL_version.h>
+#endif /* WITH_SDL3 */
 #ifdef WITH_ZLIB
 # include <zlib.h>
 #endif
@@ -406,10 +409,7 @@ void CrashLog::LogLibraries(format_target_ctrl &buffer) const
 	buffer.format(" PNG:        {}\n", png_get_libpng_ver(nullptr));
 #endif /* WITH_PNG */
 
-#ifdef WITH_SDL
-	const SDL_version *sdl_v = SDL_Linked_Version();
-	buffer.format(" SDL1:       {}.{}.{}\n", sdl_v->major, sdl_v->minor, sdl_v->patch);
-#elif defined(WITH_SDL2)
+#ifdef WITH_SDL2
 	SDL_version sdl2_v;
 	SDL_GetVersion(&sdl2_v);
 	buffer.format(" SDL2:       {}.{}.{}", sdl2_v.major, sdl2_v.minor, sdl2_v.patch);
@@ -429,6 +429,11 @@ void CrashLog::LogLibraries(format_target_ctrl &buffer) const
 	if (xmod != nullptr && strstr(xmod, "@im=fcitx") != nullptr) buffer.append(" (XMODIFIERS has @im=fcitx)");
 #endif
 	buffer.push_back('\n');
+#endif
+
+#ifdef WITH_SDL3
+	int sdl_v = SDL_GetVersion();
+	buffer.format(" SDL3:       {}.{}.{} ({})\n", SDL_VERSIONNUM_MAJOR(sdl_v), SDL_VERSIONNUM_MINOR(sdl_v), SDL_VERSIONNUM_MICRO(sdl_v), SDL_GetRevision());
 #endif
 
 #ifdef WITH_ZLIB

@@ -30,6 +30,9 @@
 #ifdef WITH_SDL2
 #include <SDL.h>
 #endif
+#ifdef WITH_SDL3
+#include <SDL3/SDL_clipboard.h>
+#endif
 
 #ifdef WITH_ICONV
 #include <iconv.h>
@@ -280,7 +283,12 @@ std::optional<std::string> GetClipboardContents()
 {
 #ifdef WITH_SDL2
 	if (SDL_HasClipboardText() == SDL_FALSE) return std::nullopt;
+#endif
+#ifdef WITH_SDL3
+	if (!SDL_HasClipboardText()) return std::nullopt;
+#endif
 
+#if defined(WITH_SDL2) || defined(WITH_SDL3)
 	char *clip = SDL_GetClipboardText();
 	if (clip != nullptr) {
 		std::string result = clip;

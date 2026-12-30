@@ -60,7 +60,7 @@ jobs:
           liblzo2-dev \
           libopus-dev \
           libopusfile-dev \
-          libsdl2-dev \
+          libsdl3-dev \
           libsoxr-dev \
           zlib1g-dev \
           # EOF
