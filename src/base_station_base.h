@@ -240,7 +240,7 @@ struct SpecializedStation : public BaseStation {
 	 */
 	static inline T *Get(auto index)
 	{
-		return (T *)BaseStation::Get(index);
+		return T::From(BaseStation::Get(index));
 	}
 
 	/**
@@ -294,7 +294,7 @@ struct SpecializedStation : public BaseStation {
 	static inline T *From(BaseStation *st)
 	{
 		dbg_assert(IsExpected(st));
-		return (T *)st;
+		return static_cast<T *>(st);
 	}
 
 	/**
@@ -305,7 +305,7 @@ struct SpecializedStation : public BaseStation {
 	static inline const T *From(const BaseStation *st)
 	{
 		dbg_assert(IsExpected(st));
-		return (const T *)st;
+		return static_cast<const T *>(st);
 	}
 
 	/**

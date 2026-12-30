@@ -2038,8 +2038,13 @@ STR_CONFIG_SETTING_NEWS_COMPANY_INFORMATION_HELPTEXT            :Zobrazovat novi
 STR_CONFIG_SETTING_NEWS_INDUSTRY_OPEN                           :Otevírání průmyslu: {STRING}
 STR_CONFIG_SETTING_NEWS_INDUSTRY_OPEN_HELPTEXT                  :Zobrazovat noviny o otevírání průmyslu
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE                          :Zavírání průmyslu: {STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_HELPTEXT                 :Zobrazovat noviny o uzavírání průmyslu
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_COMPANY                  :Uzavírání průmyslu obsluhovaného společností: {STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_COMPANY_HELPTEXT         :Zobrazovat noviny o uzavření průmyslu, který jo obsluhován společností
+
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_OTHER                    :Uzavírání průmyslu obsluhovaného soupeřem/soupeři: {STRING}
+
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED                 :Uzavírání průmyslu který není obsluhován žádnou společností: {STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED_HELPTEXT        :Zobrazovat noviny o uzavření průmyslu, který není nikým obsluhován
 
 STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES                         :Změny v ekonomice: {STRING}
 STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES_HELPTEXT                :Zobrazovat noviny o globálních změnách v ekonomice
@@ -5474,12 +5479,10 @@ STR_ERROR_BRIDGE_TOO_LOW_FOR_STATION                            :most je o {HEIG
 STR_ERROR_BRIDGE_TOO_LOW_FOR_ROADSTOP                           :Most je o {HEIGHT} moc nízký pro konec silnice
 STR_ERROR_BRIDGE_TOO_LOW_FOR_DOCK                               :most je o {HEIGHT} moc nízko pro přístav
 STR_ERROR_BRIDGE_TOO_LOW_FOR_BUOY                               :most s výškou {HEIGHT} je moc nízko pro bójku
-STR_ERROR_BRIDGE_TOO_LOW_FOR_RAIL_WAYPOINT                      :Most je o {HEIGHT} moc nízko pro směřování
-STR_ERROR_BRIDGE_TOO_LOW_FOR_ROAD_WAYPOINT                      :most je o {HEIGHT} moc nízko pro směřování
-STR_ERROR_BRIDGE_TOO_LOW_FOR_LOCK                               :Most je o {HEIGHT} moc nízko pro zdymadlo
-STR_ERROR_BRIDGE_TOO_LOW_FOR_TRAIN_DEPOT                        :most je o {HEIGHT} moc nízko pro vlakové depo
+STR_ERROR_BRIDGE_TOO_LOW_FOR_RAIL_WAYPOINT                      :{WHITE}Most je o {HEIGHT} moc nízko pro směřování
+STR_ERROR_BRIDGE_TOO_LOW_FOR_ROAD_WAYPOINT                      :{WHITE}Most je o {HEIGHT} moc nízko pro směřování
+STR_ERROR_BRIDGE_TOO_LOW_FOR_LOCK                               :{WHITE}Most je o {HEIGHT} moc nízko pro zdymadlo
 STR_ERROR_BRIDGE_TOO_LOW_FOR_ROADVEH_DEPOT                      :most s výškou {HEIGHT} je moc nízký pro umístění garáží
-STR_ERROR_BRIDGE_TOO_LOW_FOR_SHIP_DEPOT                         :most je o {HEIGHT} moc nízko pro lodní depo
 STR_ERROR_BRIDGE_TOO_LOW_FOR_OBJECT                             :most s výškou {HEIGHT} je moc nízký pro umístění objektu
 
 # Tunnel related errors
