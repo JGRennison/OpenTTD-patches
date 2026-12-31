@@ -969,6 +969,8 @@ private:
 		Name,
 		Population,
 		Rating,
+		Production,
+		Transported,
 		GrowthSpeed,
 	};
 
