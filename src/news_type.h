@@ -171,6 +171,17 @@ struct CompanyNewsInformation : NewsAllocatedData {
 	CompanyNewsInformation(StringID title, const struct Company *c, const struct Company *other = nullptr);
 };
 
+/** Data that needs to be stored for news about an auction, to be able to show the auction again. */
+struct AuctionNewsInformation : CompanyNewsInformation {
+	CompanyID seller;   ///< The company which started the auction.
+	uint64_t layout;    ///< Checksum of what is on offer, to distinguish this from later auctions of the same company.
+	bool vehicle_sale;  ///< Whether this is an auction of vehicles, instead of infrastructure.
+
+	AuctionNewsInformation(StringID title, const struct Company *c, uint64_t layout, bool vehicle_sale);
+
+	bool IsAuctionActive() const;
+};
+
 using NewsContainer = std::list<NewsItem>; ///< Container type for storing news items.
 using NewsIterator = NewsContainer::const_iterator; ///< Iterator type for news items.
 

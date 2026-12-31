@@ -114,3 +114,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}NewGRF A
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}KI-Astellungen opman
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Spillscriptastellungen opman
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Versteigerung vun Infrastruktur un aner Firmen erlaben: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Wann aktivéiert, kënne Firmen a Multiplayer-Spiller Infrastruktur un déi aner Firme versteigeren, iwwer d'Infrastrukturfënster vun der Firma
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Versteigerung vu Gefierer un aner Firmen erlaben: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Wann aktivéiert, kënne Firmen a Multiplayer-Spiller Gefiergruppen un déi aner Firme versteigeren, iwwer d'Gefierlëscht. Gedeelt Infrastruktur muss fir dës Zort Gefier aktivéiert sinn
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Firmen erlaben, mat geléinte Suen ze bidden: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Wann desaktivéiert, kënne Firme bei Infrastrukturversteigerungen nëmme Sue bidden, déi iwwer hire Prêt erausginn
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Infrastruktur verkafen
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Versteigerung weisen
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Infrastruktur un déi aner Firme versteigeren, oder déi aktuell Versteigerung weisen
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Infrastruktur verkafen
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Iwwer e Beräich op der Kaart zéien, fir déi ausgewielten Zorten Infrastruktur ze versteigeren. Statioune ginn nëmme verkaaft, wann déi ganz Statioun am Beräich ass an all hir Zorten ausgewielt sinn. Ctrl+Klick+Zéien wielt d'Areal diagonal
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Kann nëmme versteigert ginn, wann gedeelt Infrastruktur aktivéiert ass fir: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Dës Infrastruktur versteigeren? De geschätzte Wäert ass {CURRENCY_LONG}.{}{}{STRING}{}{}Dat héchst Gebuet gewënnt, wann et de Mindestpräis erreecht. Signalprogrammer a Routing-Aschränkunge ginn ewechgeholl
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Mindestpräis aginn
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Dauer vun der Versteigerung an echte Minutten (1 bis 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} huet deng Infrastruktur fir {CURRENCY_LONG} kaaft
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}D'Versteigerung vun der Infrastruktur ass ouni Gebueter eriwwergaang
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}D'Versteigerung ass ouni Verkaf eriwwer, well dat héchst Gebuet ënner dem Mindestpräis louch
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}D'Infrastruktur huet sech zanter dem Ufank vun der Versteigerung geännert
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}D'Versteigerung gouf ofgebrach, well gedeelt Infrastruktur desaktivéiert gouf
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Versteigerung ofbriechen
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}D'Versteigerung ofbriechen. Dëst geet nëmmen, soulaang et keng Gebueter gëtt
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Héchst Gebuet unhuelen
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Direkt un den Héchstbidder verkafen, och wann d'Gebuet ënner dem Mindestpräis läit
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} versteigert Infrastruktur:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Mindestpräis: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Héchst Gebuet: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Nach keng Gebueter
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Verbleiwend Zäit (Echtzäit): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Bidden
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}E Gebuet maachen. D'Geld gëtt direkt ofgezunn an zréckginn, wann eng aner Firma méi bitt oder de Verkaf ofgebrach gëtt. Gebueter ënner dem Mindestpräis gewannen nëmmen, wann de Verkeefer se unhëlt
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Däi Gebuet aginn
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Du hues Infrastruktur vu(n) {COMPANY} fir {CURRENCY_LONG} kaaft
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Haaptusiicht op d'Infrastruktur zentréieren. Ctrl+Klick fir eng nei Usiicht op der Plaz opzemaachen
+
+STR_SELL_VEHICLES_BUTTON                                        :Gefierer versteigeren
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Dës Gefiergrupp versteigeren? De geschätzte Wäert ass {CURRENCY_LONG}.{}{}{STRING}{}{}Dat héchst Gebuet gewënnt, wann et de Mindestpräis erreecht. Optrag, déi mat denger anere Gefierer gedeelt sinn, gi kopéiert, an d'Gefierer ginn aus denge Slots geholl
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} huet deng Gefierer fir {CURRENCY_LONG} kaaft
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}D'Versteigerung vun de Gefierer ass ouni Gebueter eriwwergaang
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}D'Gefiergrupp huet sech zanter dem Ufank vun der Versteigerung geännert
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} versteigert eng Zuchgrupp:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} versteigert eng Stroossegefiergrupp:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} versteigert eng Schëffsgrupp:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} versteigert eng Fligergrupp:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Gefierer insgesamt: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Lafend Versteigerunge weisen
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Lafend Versteigerungen
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} versteigert Infrastruktur
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} versteigert eng Zuchgrupp: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} versteigert eng Stroossegefiergrupp: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} versteigert eng Schëffsgrupp: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} versteigert eng Fligergrupp: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Versteigerung!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} versteigert Infrastruktur
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} versteigert eng Zuchgrupp:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} versteigert eng Stroossegefiergrupp:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} versteigert eng Schëffsgrupp:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} versteigert eng Fligergrupp:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} huet Infrastruktur vun {STRING} fir {CURRENCY_LONG} kaaft!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} huet e Gefiergrupp vun {STRING} fir {CURRENCY_LONG} kaaft:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Du hues Gefierer vu(n) {COMPANY} fir {CURRENCY_LONG} kaaft
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Gefierer kucken
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Kann Infrastruktur net versteigeren...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Kann net op Infrastruktur bidden...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Kann Gefierer net versteigeren...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Kann net op Gefierer bidden...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... et si keng Gefierer an dëser Grupp
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Kann d'Versteigerung net ofbriechen...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... eng Firma huet schonn e Gebuet gemaach
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Kann d'Gebuet net unhuelen...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... dëst Gebuet ass net méi disponibel
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... nëmmen am Multiplayer disponibel
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... deng lescht Versteigerung ass nach net eriwwer
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... gedeelt Infrastruktur ass fir déi ausgewielten Zorten net aktivéiert
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... du hues keng Infrastruktur vun den ausgewielten Zorten an dësem Beräich
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... et gëtt keng aner Firmen, déi bidde kënnen
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... dës Versteigerung ass eriwwer
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... d'Gebuet muss op d'mannst {CURRENCY_LONG} sinn
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... du kanns net mat geléinte Suen bidden

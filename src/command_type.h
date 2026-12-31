@@ -600,6 +600,11 @@ enum class Commands : uint8_t {
 	SellShareInCompany,                     ///< sell a share from a company
 	BuyCompany,                             ///< buy a company which is bankrupt
 	DeclineBuyCompany,                      ///< decline to buy a company which is bankrupt
+	OfferInfrastructureForSale,             ///< offer infrastructure for sale to other companies
+	OfferVehiclesForSale,                   ///< offer a group of vehicles for sale to other companies
+	BidForInfrastructure,                   ///< bid for infrastructure offered by another company
+	CancelInfrastructureSale,               ///< cancel an auction of infrastructure which has no bids
+	AcceptInfrastructureBid,                ///< accept the highest bid in an auction of infrastructure
 
 	FoundTown,                              ///< found a town
 	RenameTown,                             ///< rename a town

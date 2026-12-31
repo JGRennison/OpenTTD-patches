@@ -98,3 +98,84 @@ STR_COMPANY_VIEW_SET_PASSWORD                                   :{BLACK}ตั�
 STR_INTRO_NEWGRF_SETTINGS                                       :{BLACK}การตั้งค่า NewGRF
 STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}แสดงการกำหนดค่า NewGRF
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :อนุญาตให้ประมูลโครงสร้างพื้นฐานแก่บริษัทอื่น: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :เมื่อเปิดใช้งาน บริษัทในเกมแบบผู้เล่นหลายคนสามารถประมูลขายโครงสร้างพื้นฐานแก่บริษัทอื่นได้จากหน้าต่างโครงสร้างพื้นฐานของบริษัท
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :อนุญาตให้ประมูลยานพาหนะแก่บริษัทอื่น: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :เมื่อเปิดใช้งาน บริษัทในเกมแบบผู้เล่นหลายคนสามารถประมูลขายกลุ่มยานพาหนะแก่บริษัทอื่นได้จากรายการยานพาหนะ ต้องเปิดใช้โครงสร้างพื้นฐานร่วมกันสำหรับยานพาหนะประเภทนั้น
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :อนุญาตให้บริษัทเสนอราคาด้วยเงินกู้: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :เมื่อปิดใช้งาน ในการประมูลโครงสร้างพื้นฐาน บริษัทจะเสนอราคาได้เฉพาะเงินส่วนที่เกินจากเงินกู้ของตน
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}ขายโครงสร้างพื้นฐาน
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :ดูการประมูล
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}ประมูลขายโครงสร้างพื้นฐานแก่บริษัทอื่น หรือดูการประมูลปัจจุบัน
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}ขายโครงสร้างพื้นฐาน
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}ลากบนพื้นที่ของแผนที่เพื่อประมูลขายโครงสร้างพื้นฐานประเภทที่เลือก สถานีจะถูกขายเมื่ออยู่ในพื้นที่ทั้งหมดและเลือกทุกประเภทของสถานีแล้วเท่านั้น. กด Ctrl เพื่อเลือกพื้นที่แบบทะแยง
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}ประมูลขายได้เฉพาะเมื่อเปิดใช้โครงสร้างพื้นฐานร่วมกันสำหรับ: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}ต้องการประมูลขายโครงสร้างพื้นฐานนี้หรือไม่? มูลค่าโดยประมาณคือ {CURRENCY_LONG}{}{}{STRING}{}{}ผู้เสนอราคาสูงสุดที่ถึงราคาขั้นต่ำเป็นผู้ชนะ โปรแกรมสัญญาณและข้อจำกัดเส้นทางจะถูกลบ
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}ใส่ราคาขั้นต่ำ
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}ระยะเวลาประมูลเป็นนาทีตามเวลาจริง (1 ถึง 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} ซื้อโครงสร้างพื้นฐานของคุณในราคา {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}การประมูลโครงสร้างพื้นฐานจบลงโดยไม่มีผู้เสนอราคา
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}การประมูลจบลงโดยไม่มีการขายเพราะราคาสูงสุดต่ำกว่าราคาขั้นต่ำ
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}โครงสร้างพื้นฐานเปลี่ยนแปลงไปตั้งแต่เริ่มการประมูล
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}การประมูลถูกยกเลิกเพราะการใช้โครงสร้างพื้นฐานร่วมกันถูกปิด
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}ยกเลิกการประมูล
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}ยกเลิกการประมูล ทำได้เฉพาะเมื่อยังไม่มีผู้เสนอราคา
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}ยอมรับราคาสูงสุด
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}ขายให้ผู้เสนอราคาสูงสุดทันที แม้ราคาจะต่ำกว่าราคาขั้นต่ำ
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} กำลังประมูลขายโครงสร้างพื้นฐาน:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}ราคาขั้นต่ำ: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}ราคาเสนอสูงสุด: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}ยังไม่มีผู้เสนอราคา
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}เวลาที่เหลือ (เวลาจริง): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}เสนอราคา
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}เสนอราคา เงินจะถูกหักทันที และคืนให้หากบริษัทอื่นเสนอราคาสูงกว่าหรือการขายถูกยกเลิก ราคาที่ต่ำกว่าราคาขั้นต่ำจะชนะก็ต่อเมื่อผู้ขายยอมรับ
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}ใส่ราคาที่คุณเสนอ
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}คุณซื้อโครงสร้างพื้นฐานจาก {COMPANY} ในราคา {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}เลื่อนมุมมองหลักไปยังโครงสร้างพื้นฐาน กด Ctrl+คลิก เพื่อเปิดมุมมองใหม่ที่ตำแหน่งนั้น
+
+STR_SELL_VEHICLES_BUTTON                                        :ประมูลยานพาหนะ
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}ต้องการประมูลขายกลุ่มยานพาหนะนี้หรือไม่? มูลค่าโดยประมาณคือ {CURRENCY_LONG}{}{}{STRING}{}{}ผู้เสนอราคาสูงสุดที่ถึงราคาขั้นต่ำเป็นผู้ชนะ คำสั่งที่ใช้ร่วมกับยานพาหนะอื่นของคุณจะถูกคัดลอก และยานพาหนะจะถูกนำออกจากสล็อตของคุณ
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} ซื้อยานพาหนะของคุณในราคา {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}การประมูลยานพาหนะจบลงโดยไม่มีผู้เสนอราคา
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}กลุ่มยานพาหนะเปลี่ยนแปลงไปตั้งแต่เริ่มการประมูล
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} กำลังประมูลขายกลุ่มรถไฟ:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} กำลังประมูลขายกลุ่มรถยนต์:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} กำลังประมูลขายกลุ่มเรือ:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} กำลังประมูลขายกลุ่มเครื่องบิน:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :ยานพาหนะทั้งหมด: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :ดูการประมูลที่กำลังดำเนินอยู่
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}การประมูลที่กำลังดำเนินอยู่
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} กำลังประมูลขายโครงสร้างพื้นฐาน
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} กำลังประมูลขายกลุ่มรถไฟ: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} กำลังประมูลขายกลุ่มรถยนต์: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} กำลังประมูลขายกลุ่มเรือ: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} กำลังประมูลขายกลุ่มเครื่องบิน: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}ประมูล!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} กำลังประมูลขายโครงสร้างพื้นฐาน
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} กำลังประมูลขายกลุ่มรถไฟ:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} กำลังประมูลขายกลุ่มรถยนต์:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} กำลังประมูลขายกลุ่มเรือ:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} กำลังประมูลขายกลุ่มเครื่องบิน:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} ซื้อโครงสร้างพื้นฐานจาก {STRING} ในราคา {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} ซื้อกลุ่มยานพาหนะจาก {STRING} ในราคา {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}คุณซื้อยานพาหนะจาก {COMPANY} ในราคา {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}ดูยานพาหนะ
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}ไม่สามารถประมูลขายโครงสร้างพื้นฐานได้...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}ไม่สามารถเสนอราคาโครงสร้างพื้นฐานได้...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}ไม่สามารถประมูลขายยานพาหนะได้...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}ไม่สามารถเสนอราคายานพาหนะได้...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... ไม่มียานพาหนะในกลุ่มนี้
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}ไม่สามารถยกเลิกการประมูลได้...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... มีบริษัทเสนอราคาแล้ว
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}ไม่สามารถยอมรับราคาได้...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ราคาที่เสนอนี้ไม่มีแล้ว
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... ใช้ได้เฉพาะในโหมดผู้เล่นหลายคน
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... การประมูลก่อนหน้าของคุณยังไม่สิ้นสุด
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... ไม่ได้เปิดใช้โครงสร้างพื้นฐานร่วมกันสำหรับประเภทที่เลือก
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... คุณไม่มีโครงสร้างพื้นฐานประเภทที่เลือกในพื้นที่นี้
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... ไม่มีบริษัทอื่นที่สามารถเสนอราคาได้
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... การประมูลนี้สิ้นสุดแล้ว
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ราคาเสนอต้องไม่น้อยกว่า {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... คุณไม่สามารถเสนอราคาด้วยเงินกู้ได้

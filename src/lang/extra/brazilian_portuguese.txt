@@ -116,3 +116,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Abrir co
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Abrir configurações de IA
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Abrir configurações de Script de Jogo
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permitir leiloar infraestrutura para outras empresas: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Se ativado, as empresas em jogos multijogador podem leiloar infraestrutura para as outras empresas, na janela de infraestrutura da empresa
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permitir leiloar veículos para outras empresas: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Se ativado, as empresas em jogos multijogador podem leiloar grupos de veículos para as outras empresas, na lista de veículos. O compartilhamento de infraestrutura precisa estar ativado para esse tipo de veículo
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permitir que empresas deem lances com dinheiro emprestado: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Se desativado, as empresas só podem dar lances em leilões de infraestrutura com o dinheiro que exceda seu empréstimo
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vender infraestrutura
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Ver leilão
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Leiloar infraestrutura para as outras empresas, ou ver o leilão atual
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vender infraestrutura
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Arraste sobre uma área do mapa para leiloar os tipos de infraestrutura selecionados. Estações só são vendidas se estiverem inteiras na área e todos os seus tipos estiverem selecionados. Ctrl+Clique+Arraste para selecionar a área diagonalmente
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Só pode ser leiloado se o compartilhamento de infraestrutura estiver ativado para: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Leiloar esta infraestrutura? O valor estimado é {CURRENCY_LONG}.{}{}{STRING}{}{}O maior lance vence se atingir o preço de reserva. Programas de sinais e restrições de rota são removidos
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Digite o preço de reserva
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Duração do leilão em minutos reais (1 a 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} comprou sua infraestrutura por {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}O leilão de infraestrutura terminou sem lances
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}O leilão terminou sem venda porque o maior lance ficou abaixo do preço de reserva
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}A infraestrutura mudou desde o início do leilão
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}O leilão foi cancelado porque o compartilhamento de infraestrutura foi desativado
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Cancelar leilão
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Cancelar o leilão. Só é possível enquanto não houver lances
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Aceitar o maior lance
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vender imediatamente a quem deu o maior lance, mesmo que abaixo do preço de reserva
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} está leiloando infraestrutura:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Preço de reserva: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Maior lance: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Nenhum lance ainda
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Tempo restante (tempo real): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Dar lance
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Dar um lance. O dinheiro é retirado imediatamente e devolvido se outra empresa oferecer mais ou se a venda for cancelada. Lances abaixo do preço de reserva só vencem se o vendedor os aceitar
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Digite seu lance
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Você comprou infraestrutura de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centralizar a visão principal na infraestrutura. Ctrl+Clique para abrir uma nova janela no local
+
+STR_SELL_VEHICLES_BUTTON                                        :Leiloar veículos
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Leiloar este grupo de veículos? O valor estimado é {CURRENCY_LONG}.{}{}{STRING}{}{}O maior lance vence se atingir o preço de reserva. As ordens compartilhadas com seus outros veículos são copiadas e os veículos são removidos dos seus slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} comprou seus veículos por {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}O leilão de veículos terminou sem lances
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}O grupo de veículos mudou desde o início do leilão
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} está leiloando um grupo de trens:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} está leiloando um grupo de veículos rodoviários:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} está leiloando um grupo de embarcações:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} está leiloando um grupo de aeronaves:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total de veículos: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Ver leilões ativos
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Leilões ativos
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} está leiloando infraestrutura
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} está leiloando um grupo de trens: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} está leiloando um grupo de veículos rodoviários: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} está leiloando um grupo de embarcações: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} está leiloando um grupo de aeronaves: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Leilão!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} está leiloando infraestrutura
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} está leiloando um grupo de trens:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} está leiloando um grupo de veículos rodoviários:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} está leiloando um grupo de embarcações:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} está leiloando um grupo de aeronaves:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} comprou infraestrutura de {STRING} por {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} comprou um grupo de veículos de {STRING} por {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Você comprou veículos de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Ver os veículos
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Não é possível leiloar infraestrutura...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Não é possível dar lance em infraestrutura...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Não é possível leiloar veículos...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Não é possível dar lance em veículos...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... não há veículos neste grupo
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Não é possível cancelar o leilão...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... uma empresa já deu um lance
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Não é possível aceitar o lance...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... este lance não está mais disponível
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... disponível apenas em multijogador
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... seu leilão anterior ainda não terminou
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... o compartilhamento de infraestrutura não está ativado para os tipos selecionados
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... você não possui infraestrutura dos tipos selecionados nesta área
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... não há outras empresas que possam dar lances
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... este leilão terminou
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... o lance deve ser de pelo menos {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... você não pode dar lances com dinheiro emprestado

@@ -2464,3 +2464,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Abrir a 
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Abrir axustes da IA
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Abrir os axustes dos scripts do xogo
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permitir poxar infraestrutura a outras compañías: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Se se activa, as compañías en partidas multixogador poden poxar infraestrutura ás outras compañías dende a xanela de infraestrutura da compañía
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permitir poxar vehículos a outras compañías: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Se se activa, as compañías en partidas multixogador poden poxar grupos de vehículos ás outras compañías dende a lista de vehículos. A infraestrutura compartida debe estar activada para ese tipo de vehículo
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permitir que as compañías oferten con diñeiro prestado: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Se se desactiva, nas poxas de infraestrutura as compañías só poden ofertar o diñeiro que supere o seu préstamo
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vender infraestrutura
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Ver poxa
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Poxar infraestrutura ás outras compañías, ou ver a poxa actual
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vender infraestrutura
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Arrastrar sobre unha área do mapa para poxar os tipos de infraestrutura seleccionados. As estacións só se venden se están enteiras na área e todos os seus tipos están seleccionados. Ctrl+Clic+Arrastrar para seleccionar a área diagonalmente
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Só se pode poxar se a infraestrutura compartida está activada para: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Queres poxar esta infraestrutura? O seu valor estimado é {CURRENCY_LONG}.{}{}{STRING}{}{}Gaña a oferta máis alta se chega ao prezo de reserva. Elimínanse os programas de sinais e as restricións de ruta
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Introduce o prezo de reserva
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Duración da poxa en minutos reais (1 a 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} mercou a túa infraestrutura por {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}A poxa de infraestrutura rematou sen ofertas
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}A poxa rematou sen venda porque a oferta máis alta era inferior ao prezo de reserva
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}A infraestrutura cambiou dende que comezou a poxa
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}A poxa cancelouse porque se desactivou a infraestrutura compartida
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Cancelar poxa
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Cancelar a poxa. Só é posible mentres non haxa ofertas
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Aceptar a oferta máis alta
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vender de inmediato ao mellor ofertante, aínda que a oferta sexa inferior ao prezo de reserva
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} poxa infraestrutura:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Prezo de reserva: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Oferta máis alta: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Aínda non hai ofertas
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Tempo restante (tempo real): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Ofertar
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Facer unha oferta. O diñeiro cóbrase de inmediato e devólvese se outra compañía oferta máis ou se cancela a venda. As ofertas inferiores ao prezo de reserva só gañan se o vendedor as acepta
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Introduce a túa oferta
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Mercaches infraestrutura de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centrar a vista principal na infraestrutura. Ctrl+Clic para abrir unha nova vista na súa localización
+
+STR_SELL_VEHICLES_BUTTON                                        :Poxar vehículos
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Queres poxar este grupo de vehículos? O seu valor estimado é {CURRENCY_LONG}.{}{}{STRING}{}{}Gaña a oferta máis alta se chega ao prezo de reserva. As ordes compartidas cos teus outros vehículos cópianse e os vehículos retíranse dos teus slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} mercou os teus vehículos por {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}A poxa de vehículos rematou sen ofertas
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}O grupo de vehículos cambiou dende que comezou a poxa
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} poxa un grupo de trens:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} poxa un grupo de vehículos de estrada:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} poxa un grupo de barcos:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} poxa un grupo de avións:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total de vehículos: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Ver poxas activas
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Poxas activas
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} poxa infraestrutura
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} poxa un grupo de trens: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} poxa un grupo de vehículos de estrada: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} poxa un grupo de barcos: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} poxa un grupo de avións: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Poxa!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} poxa infraestrutura
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} poxa un grupo de trens:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} poxa un grupo de vehículos de estrada:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} poxa un grupo de barcos:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} poxa un grupo de avións:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} mercou infraestrutura de {STRING} por {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} mercou un grupo de vehículos de {STRING} por {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Mercaches vehículos de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Ver os vehículos
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Non se pode poxar infraestrutura...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Non se pode ofertar por infraestrutura...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Non se poden poxar vehículos...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Non se pode ofertar por vehículos...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... non hai vehículos neste grupo
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Non se pode cancelar a poxa...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... unha compañía xa fixo unha oferta
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Non se pode aceptar a oferta...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... esta oferta xa non está dispoñible
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... só dispoñible en multixogador
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... a túa poxa anterior aínda non rematou
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... a infraestrutura compartida non está activada para os tipos seleccionados
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... non tes infraestrutura dos tipos seleccionados nesta área
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... non hai outras compañías que poidan ofertar
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... esta poxa rematou
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... a oferta debe ser de polo menos {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... non podes ofertar con diñeiro prestado

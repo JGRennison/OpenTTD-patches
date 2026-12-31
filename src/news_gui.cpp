@@ -33,6 +33,8 @@
 #include "settings_internal.h"
 #include "guitimer_func.h"
 #include "group_gui.h"
+#include "infrastructure_sale_func.h"
+#include "error.h"
 #include "zoom_func.h"
 #include "news_cmd.h"
 #include "news_func.h"
@@ -357,6 +359,16 @@ NewsDisplay NewsTypeData::GetDisplay() const
 	return static_cast<NewsDisplay>(sd->AsIntSetting()->Read(nullptr));
 }
 
+/**
+ * Get the information about the auction which a news item is about.
+ * @param ni The news item.
+ * @return The information, or nullptr if the news is not about an auction.
+ */
+static const AuctionNewsInformation *GetAuctionNewsInformation(const NewsItem &ni)
+{
+	return dynamic_cast<const AuctionNewsInformation *>(ni.data.get());
+}
+
 /** Window class displaying a news item. */
 struct NewsWindow : Window {
 	uint16_t chat_height = 0; ///< Height of the chat window.
@@ -600,7 +612,18 @@ struct NewsWindow : Window {
 				}
 				break;
 			default:
-				if (std::holds_alternative<VehicleID>(ni->ref1)) {
+				if (const AuctionNewsInformation *ani = GetAuctionNewsInformation(*this->ni); ani != nullptr) {
+					if (ani->IsAuctionActive()) {
+						ShowBuyInfrastructureDialog(ani->seller);
+						/* Don't cover the auction with the newspaper. */
+						NewsWindow::duration = 0;
+						this->Close();
+						_forced_news = std::end(_news);
+					} else {
+						ShowErrorMessage(GetEncodedString(ani->vehicle_sale ? STR_ERROR_CAN_T_BUY_VEHICLES : STR_ERROR_CAN_T_BUY_INFRASTRUCTURE),
+								GetEncodedString(STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED), WarningLevel::Info);
+					}
+				} else if (std::holds_alternative<VehicleID>(ni->ref1)) {
 					const Vehicle *v = Vehicle::Get(std::get<VehicleID>(this->ni->ref1))->GetMovingFront();
 					ScrollMainWindowTo(v->x_pos, v->y_pos, v->z_pos);
 				} else {
@@ -903,7 +926,7 @@ NewsItem::NewsItem(EncodedString &&headline, NewsType type, NewsStyle style, New
 std::string NewsItem::GetStatusText() const
 {
 	if (this->data != nullptr) {
-		/* CompanyNewsInformation is the only type of additional data used. */
+		/* CompanyNewsInformation, or a type derived from it, is the only type of additional data used. */
 		const CompanyNewsInformation &cni = *static_cast<const CompanyNewsInformation*>(this->data.get());
 		return GetString(STR_MESSAGE_NEWS_FORMAT, cni.title, this->headline.GetDecodedString());
 	}
@@ -1090,6 +1113,8 @@ void DeleteInvalidEngineNews()
 static void RemoveOldNewsItems()
 {
 	DeleteNews<MIN_NEWS_AMOUNT>([](const auto &ni) {
+		/* Keep the news of current auctions, as it is used to return to the auction. */
+		if (const AuctionNewsInformation *ani = GetAuctionNewsInformation(ni); ani != nullptr && ani->IsAuctionActive()) return false;
 		return _scaled_tick_counter - ni.creation_tick > (uint)(_news_type_data[ni.type].age * _settings_client.gui.news_message_timeout * DAY_TICKS);
 	});
 }

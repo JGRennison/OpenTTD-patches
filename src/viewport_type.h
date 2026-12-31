@@ -188,6 +188,7 @@ enum ViewportDragDropSelectionProcess : uint8_t {
 	DDSP_MEASURE,              ///< Measurement tool
 	DDSP_DRAW_PLANLINE,        ///< Draw a line for a plan
 	DDSP_BUY_LAND,             ///< Purchase land
+	DDSP_SELL_INFRASTRUCTURE,  ///< Offer infrastructure for sale
 	DDSP_BUILD_OBJECT,         ///< Build an object
 	DDSP_PLACE_HOUSE,          ///< Place a house
 

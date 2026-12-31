@@ -72,6 +72,7 @@
 #include "zoom_func.h"
 #include "help_gui.h"
 #include "industry_map.h"
+#include "infrastructure_sale_func.h"
 #include "misc_cmd.h"
 #include "core/string_consumer.hpp"
 #include "screensaver.h"
@@ -181,6 +182,7 @@ static void PopupMainToolbarMenu(Window *w, WidgetID widget, const std::initiali
 /* Special values used in the dropdowns related to companies.
  * They cannot interfere with valid IDs for companies. */
 static const int CTMN_CLIENT_LIST = MAX_COMPANIES; ///< Indicates the "all connected players" entry.
+static const int CTMN_ACTIVE_AUCTIONS = MAX_COMPANIES + 1; ///< Indicates the "view active auctions" entry.
 static const int CTMN_SPECTATE = COMPANY_SPECTATOR.base(); ///< Indicates the "become spectator" entry.
 static const int CTMN_SPECTATOR = CompanyID::Invalid().base(); ///< Indicates that a window is being opened for the spectator.
 
@@ -203,6 +205,10 @@ static void PopupMainCompanyToolbMenu(Window *w, WidgetID widget, CompanyMask gr
 
 			if (_local_company != COMPANY_SPECTATOR) {
 				list.push_back(MakeDropDownListStringItem(STR_NETWORK_COMPANY_LIST_SPECTATE, CTMN_SPECTATE));
+			}
+
+			if (_settings_game.economy.infrastructure_sale || _settings_game.economy.vehicle_sale) {
+				list.push_back(MakeDropDownListStringItem(STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS, CTMN_ACTIVE_AUCTIONS));
 			}
 			break;
 		case WID_TN_STORY:
@@ -639,6 +645,10 @@ static CallBackFunction MenuClickCompany(int index)
 		switch (index) {
 			case CTMN_CLIENT_LIST:
 				ShowClientList();
+				return CallBackFunction::None;
+
+			case CTMN_ACTIVE_AUCTIONS:
+				ShowActiveAuctions();
 				return CallBackFunction::None;
 
 			case CTMN_SPECTATE:

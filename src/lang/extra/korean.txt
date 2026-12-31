@@ -2547,3 +2547,84 @@ STR_CONFIG_SETTING_NEWS_CARGO_FLOW                              :역에서 화�
 STR_CONFIG_SETTING_NEWS_CARGO_FLOW_HELPTEXT                     :화물이 쌓이고 있는 역에 대해 경고합니다.{}화물이 쌓여있는지 여부는 특정 수치가 아닌 화물 기록 그래프의 형태를 기반으로 판단합니다.
 
 STR_STATION_CARGO_OVERFLOW                                      :{WHITE}{1:STATION}에 {0:CARGO_LIST} 화물이 너무 많이 쌓여있습니다
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :다른 회사에 기반시설 경매 허용: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :이 설정을 켜면 멀티플레이 게임에서 회사가 회사 기반시설 창을 통해 다른 회사에 기반시설을 경매할 수 있습니다
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :다른 회사에 차량 경매 허용: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :이 설정을 켜면 멀티플레이 게임에서 회사가 차량 목록 창을 통해 다른 회사에 차량 그룹을 경매할 수 있습니다. 해당 차량 종류의 기반시설 공유가 켜져 있어야 합니다
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :회사가 대출금으로 입찰하는 것을 허용: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :이 설정을 끄면 기반시설 경매에서 회사는 대출금을 초과하는 돈으로만 입찰할 수 있습니다
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}기반시설 판매
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :경매 보기
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}다른 회사에 기반시설을 경매하거나 현재 경매를 봅니다
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}기반시설 판매
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}지도에서 영역을 드래그하여 선택한 종류의 기반시설을 경매합니다. 역은 전체가 영역 안에 있고 모든 종류가 선택된 경우에만 판매됩니다. CTRL+클릭+드래그하면 대각선 영역 선택이 가능합니다
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}다음의 기반시설 공유가 켜져 있어야만 경매할 수 있습니다: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}이 기반시설을 경매하시겠습니까? 예상 가치는 {CURRENCY_LONG}입니다.{}{}{STRING}{}{}최저 낙찰가 이상인 최고 입찰이 낙찰됩니다. 신호 프로그램과 경로 제한은 제거됩니다
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}최저 낙찰가를 입력하세요
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}경매 시간 (실제 시간, 1~10분)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY}에서 당신의 기반시설을 {CURRENCY_LONG}에 구입했습니다
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}기반시설 경매가 입찰 없이 끝났습니다
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}최고 입찰가가 최저 낙찰가보다 낮아 경매가 판매 없이 끝났습니다
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}경매가 시작된 후 기반시설이 변경되었습니다
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}기반시설 공유가 꺼져서 경매가 취소되었습니다
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}경매 취소
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}경매를 취소합니다. 입찰이 없을 때만 가능합니다
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}최고 입찰 수락
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}최저 낙찰가보다 낮더라도 최고 입찰자에게 즉시 판매합니다
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY}에서 기반시설을 경매합니다:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}최저 낙찰가: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}최고 입찰가: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}아직 입찰 없음
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}남은 시간 (실제 시간): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}입찰
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}입찰합니다. 돈은 즉시 차감되며, 다른 회사가 더 높게 입찰하거나 판매가 취소되면 반환됩니다. 최저 낙찰가보다 낮은 입찰은 판매자가 수락해야만 낙찰됩니다
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}입찰가를 입력하세요
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}{COMPANY}의 기반시설을 {CURRENCY_LONG}에 구입했습니다
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}기반시설이 있는 곳으로 이동합니다. CTRL+클릭하면 새로운 외부 화면으로 봅니다
+
+STR_SELL_VEHICLES_BUTTON                                        :차량 경매
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}이 차량 그룹을 경매하시겠습니까? 예상 가치는 {CURRENCY_LONG}입니다.{}{}{STRING}{}{}최저 낙찰가 이상인 최고 입찰이 낙찰됩니다. 다른 차량과 공유한 경로는 복사되며, 차량은 슬롯에서 제거됩니다
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY}에서 당신의 차량을 {CURRENCY_LONG}에 구입했습니다
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}차량 경매가 입찰 없이 끝났습니다
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}경매가 시작된 후 차량 그룹이 변경되었습니다
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY}에서 열차 그룹을 경매합니다:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY}에서 자동차 그룹을 경매합니다:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY}에서 선박 그룹을 경매합니다:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY}에서 항공기 그룹을 경매합니다:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :총 차량 수: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :진행 중인 경매 보기
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}진행 중인 경매
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY}에서 기반시설을 경매합니다
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY}에서 열차 그룹을 경매합니다: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY}에서 자동차 그룹을 경매합니다: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY}에서 선박 그룹을 경매합니다: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY}에서 항공기 그룹을 경매합니다: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}경매!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING}에서 기반시설을 경매합니다
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING}에서 열차 그룹을 경매합니다:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING}에서 자동차 그룹을 경매합니다:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING}에서 선박 그룹을 경매합니다:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING}에서 항공기 그룹을 경매합니다:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING}이(가) {STRING}에게서 인프라를 {CURRENCY_LONG}에 구입했습니다!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING}이(가) {STRING}에게서 차량 그룹을 {CURRENCY_LONG}에 구입했습니다:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}{COMPANY}의 차량을 {CURRENCY_LONG}에 구입했습니다
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}차량 보기
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}기반시설을 경매할 수 없습니다...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}기반시설에 입찰할 수 없습니다...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}차량을 경매할 수 없습니다...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}차량에 입찰할 수 없습니다...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... 이 그룹에 차량이 없습니다
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}경매를 취소할 수 없습니다...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... 이미 입찰한 회사가 있습니다
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}입찰을 수락할 수 없습니다...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... 이 입찰은 더 이상 유효하지 않습니다
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... 멀티플레이에서만 사용할 수 있습니다
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... 이전 경매가 아직 끝나지 않았습니다
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... 선택한 종류의 기반시설 공유가 켜져 있지 않습니다
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... 이 영역에 선택한 종류의 기반시설을 소유하고 있지 않습니다
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... 입찰할 수 있는 다른 회사가 없습니다
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... 이 경매는 끝났습니다
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... 입찰가는 {CURRENCY_LONG} 이상이어야 합니다
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... 대출금으로는 입찰할 수 없습니다

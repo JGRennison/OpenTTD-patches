@@ -20,6 +20,7 @@ add_files(
     goal_sl.cpp
     group_sl.cpp
     industry_sl.cpp
+    infrastructure_sale_sl.cpp
     labelmaps_sl.cpp
     league_sl.cpp
     linkgraph_sl.cpp

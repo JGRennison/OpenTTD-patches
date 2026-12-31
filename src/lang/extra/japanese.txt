@@ -197,3 +197,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}NewGRF�
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}AI設定を表示
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}ゲームスクリプト設定を表示
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :他社へのインフラの競売を許可: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :有効にすると、マルチプレイで各社が会社のインフラウィンドウから他社にインフラを競売できます
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :他社への車両の競売を許可: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :有効にすると、マルチプレイで各社が車両リストから他社に車両グループを競売できます。その種類の車両のインフラ共有を有効にする必要があります
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :借入金での入札を許可: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :無効にすると、インフラの競売で各社は借入金を超える分の資金でのみ入札できます
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}インフラを売却
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :競売を表示
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}他社にインフラを競売します。または現在の競売を表示します
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}インフラを売却
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}マップ上の範囲をドラッグして、選択した種類のインフラを競売に出します。停留施設は、全体が範囲内にあり、そのすべての種類が選択されている場合のみ売却されます。Ctrlで斜めに選択できます
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}競売に出すには次のインフラ共有を有効にする必要があります: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}このインフラを競売に出しますか？推定価値は{CURRENCY_LONG}です。{}{}{STRING}{}{}最低落札価格に達した最高入札者が落札します。信号プログラムと経路制限は削除されます。
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}最低落札価格を入力
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}競売時間 (実時間の分、1～10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY}があなたのインフラを{CURRENCY_LONG}で購入しました
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}インフラの競売は入札なしで終了しました
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}最高入札額が最低落札価格を下回ったため、競売は不成立となりました
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}競売開始後にインフラが変更されました
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}インフラ共有が無効になったため競売は中止されました
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}競売を中止
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}競売を中止します。入札がない間のみ可能です
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}最高入札を承諾
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}最低落札価格を下回っていても、直ちに最高入札者に売却します
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY}がインフラを競売中:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}最低落札価格: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}最高入札額: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}入札はまだありません
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}残り時間 (実時間): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}入札
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}入札します。代金は直ちに引き落とされ、他社がより高く入札した場合や売却が中止された場合は返金されます。最低落札価格を下回る入札は、売り手が承諾した場合のみ落札となります
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}入札額を入力
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}{COMPANY}からインフラを{CURRENCY_LONG}で購入しました
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}インフラの場所をメイン画面に表示します。Ctrl+クリックで新しいビューポートを開きます
+
+STR_SELL_VEHICLES_BUTTON                                        :車両を競売
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}この車両グループを競売に出しますか？推定価値は{CURRENCY_LONG}です。{}{}{STRING}{}{}最低落札価格に達した最高入札者が落札します。他の車両と共有している指令はコピーされ、車両はあなたのスロットから外されます。
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY}があなたの車両を{CURRENCY_LONG}で購入しました
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}車両の競売は入札なしで終了しました
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}競売開始後に車両グループが変更されました
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY}が列車グループを競売中:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY}が自動車グループを競売中:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY}が船舶グループを競売中:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY}が航空機グループを競売中:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :車両総数: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :開催中の競売を表示
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}開催中の競売
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY}がインフラを競売中
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY}が列車グループを競売中: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY}が自動車グループを競売中: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY}が船舶グループを競売中: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY}が航空機グループを競売中: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}競売！
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING}がインフラを競売中
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING}が列車グループを競売中:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING}が自動車グループを競売中:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING}が船舶グループを競売中:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING}が航空機グループを競売中:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING}が{STRING}から{CURRENCY_LONG}でインフラを購入しました！
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING}が{STRING}から{CURRENCY_LONG}で車両グループを購入しました:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}{COMPANY}から車両を{CURRENCY_LONG}で購入しました
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}車両を表示
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}インフラを競売に出せません...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}インフラに入札できません...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}車両を競売に出せません...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}車両に入札できません...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... このグループには車両がありません
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}競売を中止できません...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... すでに入札した会社があります
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}入札を承諾できません...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... この入札はもう有効ではありません
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... マルチプレイでのみ利用できます
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... 前回の競売がまだ終了していません
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... 選択した種類のインフラ共有が有効になっていません
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... この範囲に選択した種類の自社インフラがありません
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... 入札できる他社がありません
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... この競売は終了しました
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... 入札額は{CURRENCY_LONG}以上でなければなりません
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... 借入金で入札することはできません

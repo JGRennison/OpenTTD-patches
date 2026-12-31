@@ -10,6 +10,7 @@
 #include "stdafx.h"
 #include "textbuf_gui.h"
 #include "command_func.h"
+#include "error.h"
 #include "vehicle_gui.h"
 #include "vehicle_base.h"
 #include "string_func.h"
@@ -30,6 +31,10 @@
 #include "newgrf_debug.h"
 #include "group_cmd.h"
 #include "group_gui.h"
+#include "infrastructure_func.h"
+#include "infrastructure_sale_cmd.h"
+#include "infrastructure_sale_func.h"
+#include "infrastructure_sale_gui.h"
 #include "zoom_func.h"
 #include "vehicle_cmd.h"
 #include "fileio_type.h"
@@ -217,6 +222,8 @@ private:
 	GroupID group_rename = GroupID::Invalid(); ///< Group being renamed, GroupID::Invalid() if none
 	GroupID group_over = GroupID::Invalid(); ///< Group over which a vehicle is dragged, GroupID::Invalid() if none
 	GroupID group_confirm = GroupID::Invalid(); ///< Group awaiting delete confirmation
+	GroupID group_auction = GroupID::Invalid(); ///< Group for which an auction is being configured
+	AuctionTermsDialog auction_dialog{}; ///< Dialogs for the reserve price and the duration of an auction
 	GUIGroupList groups{}; ///< List of groups
 	uint tiny_step_height = 0; ///< Step height for the group list
 	Scrollbar *group_sb = nullptr;
@@ -631,7 +638,8 @@ public:
 		}
 
 		GroupID group = this->vli.ToGroupID();
-		if (!(IsAllGroupID(group) || IsDefaultGroupID(group) || Group::IsValidID(group))) {
+		/* The group may also have been sold to another company. */
+		if (!(IsAllGroupID(group) || IsDefaultGroupID(group) || (Group::IsValidID(group) && Group::Get(group)->owner == this->vli.company))) {
 			this->vli.SetIndex(ALL_GROUP);
 			HideDropDownMenu(this);
 		}
@@ -788,6 +796,48 @@ public:
 				this->DrawVehicleListItems(this->vehicle_sel, this->resize.step_height, r);
 				break;
 		}
+	}
+
+	/** Can the vehicles of the selected group be auctioned, or can the current auction be viewed? */
+	bool CanAuctionSelectedGroup() const
+	{
+		if (!CanLocalCompanySellVehicles() || this->vli.company != _local_company) return false;
+		const GroupID group = this->vli.ToGroupID();
+		return !IsTopLevelGroupID(group) && GetGroupNumVehicle(this->vli.company, group, this->vli.vtype) > 0;
+	}
+
+	/** Start configuring an auction of the selected group, or view the current auction of the company. */
+	void AuctionSelectedGroup()
+	{
+		if (!this->CanAuctionSelectedGroup()) return;
+		if (GetInfrastructureSaleOffer(this->vli.company).IsActive()) {
+			ShowBuyInfrastructureDialog(this->vli.company);
+			return;
+		}
+		if (!IsInfrastructureSharingEnabled(this->vli.vtype)) {
+			ShowErrorMessage(GetEncodedString(STR_ERROR_CAN_T_SELL_VEHICLES), GetEncodedString(STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING), WarningLevel::Info);
+			return;
+		}
+
+		this->group_auction = this->vli.ToGroupID();
+		const VehicleSaleSurvey survey = SurveyVehiclesForSale(this->vli.company, this->group_auction);
+		ShowQuery(
+			GetEncodedString(STR_SELL_VEHICLES_BUTTON),
+			GetEncodedString(STR_SELL_VEHICLES_QUERY_TEXT, survey.value, GetString(STR_GROUP_NAME, this->group_auction) + '\n' + GetString(STR_BUY_VEHICLES_COUNT, survey.count)),
+			this, AuctionGroupCallback);
+	}
+
+	/**
+	 * Callback of the query to confirm auctioning a group, this then asks for the terms of the auction.
+	 * @param win The group window.
+	 * @param confirmed Whether the player confirmed the auction.
+	 */
+	static void AuctionGroupCallback(Window *win, bool confirmed)
+	{
+		VehicleGroupWindow *w = static_cast<VehicleGroupWindow *>(win);
+		if (!confirmed || !CanLocalCompanySellVehicles() || !Group::IsValidID(w->group_auction)) return;
+		CloseWindowByClass(WindowClass::QueryString); // Cancel renaming a group.
+		w->auction_dialog.Show(w, SurveyVehiclesForSale(w->vli.company, w->group_auction).value);
 	}
 
 	static void DeleteGroupCallback(Window *win, bool confirmed)
@@ -993,6 +1043,12 @@ public:
 			case WID_GL_MANAGE_VEHICLES_DROPDOWN: {
 				DropDownList list = this->BuildActionDropdownList(true, Group::IsValidID(this->vli.ToGroupID()), this->vli.vtype == VehicleType::Train,
 						STR_NULL, false, IsTopLevelGroupID(this->vli.ToGroupID()));
+				if (this->CanAuctionSelectedGroup()) {
+					/* The current auction can always be viewed, this may also be of infrastructure or of another group. */
+					const bool auction_active = GetInfrastructureSaleOffer(this->vli.company).IsActive();
+					list.push_back(MakeDropDownListDividerItem());
+					list.push_back(MakeDropDownListStringItem(auction_active ? STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON : STR_SELL_VEHICLES_BUTTON, ADI_AUCTION));
+				}
 				ShowDropDownList(this, std::move(list), -1, WID_GL_MANAGE_VEHICLES_DROPDOWN);
 				break;
 			}
@@ -1145,6 +1201,12 @@ public:
 
 	void OnQueryTextFinished(std::optional<std::string> str) override
 	{
+		if (this->auction_dialog.IsActive()) {
+			const std::optional<AuctionTerms> terms = this->auction_dialog.OnQueryTextFinished(this, str, STR_ERROR_CAN_T_SELL_VEHICLES);
+			if (terms.has_value()) Command<Commands::OfferVehiclesForSale>::Post(STR_ERROR_CAN_T_SELL_VEHICLES, this->group_auction, terms->reserve, terms->minutes);
+			return;
+		}
+
 		if (str.has_value()) Command<Commands::AlterGroup>::Post(STR_ERROR_GROUP_CAN_T_RENAME, AlterGroupMode::Rename, this->group_rename, GroupID::Invalid(), *str);
 		this->group_rename = GroupID::Invalid();
 	}
@@ -1217,6 +1279,10 @@ public:
 						ShowTraceRestrictCounterWindow(this->owner);
 						break;
 					}
+
+					case ADI_AUCTION: // Auction the selected group
+						this->AuctionSelectedGroup();
+						break;
 
 					case ADI_EXPORT_ORDERS:
 						ShowSaveLoadDialog(AbstractFileType::Orderlist, SaveLoadOperation::Save, this->vli);

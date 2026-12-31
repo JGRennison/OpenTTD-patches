@@ -113,3 +113,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Відк
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Показати налаштування ШІ
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Відкрити налаштування ігрового скрипту
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Дозволити продаж інфраструктури іншим компаніям з аукціону: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Якщо увімкнено, компанії в мережевій грі можуть продавати інфраструктуру іншим компаніям з аукціону через вікно інфраструктури компанії
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Дозволити продаж транспорту іншим компаніям з аукціону: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Якщо увімкнено, компанії в мережевій грі можуть продавати групи транспорту іншим компаніям з аукціону зі списку транспорту. Для цього виду транспорту має бути увімкнено спільне використання інфраструктури
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Дозволити компаніям робити ставки позиченими грошима: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Якщо вимкнено, на аукціонах інфраструктури компанії можуть ставити лише гроші понад суму своєї позики
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Продати інфраструктуру
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Переглянути аукціон
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Виставити інфраструктуру на аукціон для інших компаній або переглянути поточний аукціон
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Продати інфраструктуру
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Виділіть ділянку на мапі, щоб виставити на аукціон вибрані види інфраструктури. Станції продаються, лише якщо вся станція в межах ділянки і вибрано всі її види. Ctrl+клац+протягування для виділення клітинок по діагоналі
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Можна продати з аукціону, лише якщо спільне використання інфраструктури увімкнено для: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Виставити цю інфраструктуру на аукціон? Її орієнтовна вартість - {CURRENCY_LONG}.{}{}{STRING}{}{}Перемагає найвища ставка, якщо вона не нижча за резервну ціну. Програми сигналів і обмеження маршрутів буде видалено
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Введіть резервну ціну
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Тривалість аукціону в хвилинах реального часу (від 1 до 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} купує вашу інфраструктуру за {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Аукціон інфраструктури завершився без ставок
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Аукціон завершився без продажу, бо найвища ставка була нижча за резервну ціну
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Інфраструктура змінилася від початку аукціону
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Аукціон скасовано, бо спільне використання інфраструктури було вимкнено
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Скасувати аукціон
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Скасувати аукціон. Це можливо, лише поки немає ставок
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Прийняти найвищу ставку
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Негайно продати тому, хто запропонував найбільше, навіть якщо ставка нижча за резервну ціну
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} продає з аукціону інфраструктуру:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Резервна ціна: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Найвища ставка: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Ставок ще немає
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Залишилося (реальний час): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Зробити ставку
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Зробити ставку. Гроші знімаються одразу і повертаються, якщо інша компанія запропонує більше або продаж буде скасовано. Ставки, нижчі за резервну ціну, виграють, лише якщо продавець їх прийме
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Введіть вашу ставку
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Ви купили інфраструктуру у {COMPANY} за {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Показати інфраструктуру в основному вікні. Ctrl+клац - відкрити в додатковому вікні
+
+STR_SELL_VEHICLES_BUTTON                                        :Продати з аукціону
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Виставити цю групу транспорту на аукціон? Її орієнтовна вартість - {CURRENCY_LONG}.{}{}{STRING}{}{}Перемагає найвища ставка, якщо вона не нижча за резервну ціну. Накази, спільні з іншим вашим транспортом, буде скопійовано, а транспорт вилучено з ваших слотів
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} купує ваш транспорт за {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Аукціон транспорту завершився без ставок
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Група транспорту змінилася від початку аукціону
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} продає з аукціону групу поїздів:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} продає з аукціону групу автотранспорту:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} продає з аукціону групу кораблів:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} продає з аукціону групу авіатранспорту:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Усього транспорту: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Переглянути поточні аукціони
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Поточні аукціони
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} продає з аукціону інфраструктуру
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} продає з аукціону групу поїздів: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} продає з аукціону групу автотранспорту: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} продає з аукціону групу кораблів: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} продає з аукціону групу авіатранспорту: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Аукціон!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} продає з аукціону інфраструктуру
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} продає з аукціону групу поїздів:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} продає з аукціону групу автотранспорту:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} продає з аукціону групу кораблів:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} продає з аукціону групу авіатранспорту:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} купує інфраструктуру у {STRING} за {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} купує групу транспорту у {STRING} за {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Ви купили транспорт у {COMPANY} за {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Показати транспорт
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Неможливо виставити інфраструктуру на аукціон...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Неможливо зробити ставку...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Неможливо виставити транспорт на аукціон...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Неможливо зробити ставку на транспорт...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... у цій групі немає транспорту
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Неможливо скасувати аукціон...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... одна з компаній уже зробила ставку
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Неможливо прийняти ставку...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ця ставка більше недоступна
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... доступно лише в мережевій грі
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... ваш попередній аукціон ще не завершено
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... спільне використання інфраструктури не увімкнено для вибраних видів
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... у вас немає інфраструктури вибраних видів на цій ділянці
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... немає інших компаній, які можуть зробити ставку
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... цей аукціон завершено
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ставка має бути не менше {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... не можна робити ставки позиченими грошима

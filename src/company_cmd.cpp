@@ -10,6 +10,7 @@
 #include "stdafx.h"
 #include "company_base.h"
 #include "company_cmd.h"
+#include "infrastructure_sale_func.h"
 #include "company_func.h"
 #include "company_gui.h"
 #include "town.h"
@@ -759,6 +760,7 @@ void InitializeCompanies()
 {
 	_cur_company_tick_index = 0;
 	ClearSavedPLYP();
+	ClearInfrastructureSaleOffers();
 }
 
 void UninitializeCompanies()
@@ -885,6 +887,8 @@ void OnTick_Companies(bool main_tick)
 		if (c->name_1 != 0) GenerateCompanyName(c);
 		if (c->bankrupt_asked.Any() && c->bankrupt_timeout == 0) HandleBankruptcyTakeover(c);
 	}
+
+	OnTick_InfrastructureSales();
 
 	if (_new_competitor_timeout.HasFired() && _game_mode != GameMode::Menu && AI::CanStartNew()) {
 		int32_t timeout = _settings_game.difficulty.competitors_interval * 60 * TICKS_PER_SECOND;

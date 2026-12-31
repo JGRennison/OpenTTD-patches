@@ -119,3 +119,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Hiển t
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Hiển thị tùy chỉnh AI
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Mở thiết lập kịch bản màn chơi
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Cho phép đấu giá hạ tầng cho công ty khác: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Nếu bật, các công ty trong trò chơi nhiều người có thể đấu giá hạ tầng cho các công ty khác từ cửa sổ hạ tầng của công ty
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Cho phép đấu giá phương tiện cho công ty khác: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Nếu bật, các công ty trong trò chơi nhiều người có thể đấu giá nhóm phương tiện cho các công ty khác từ danh sách phương tiện. Phải bật chia sẻ hạ tầng cho loại phương tiện đó
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Cho phép công ty trả giá bằng tiền vay: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Nếu tắt, trong các phiên đấu giá hạ tầng, công ty chỉ có thể trả giá bằng số tiền vượt quá khoản vay của mình
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Bán hạ tầng
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Xem đấu giá
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Đấu giá hạ tầng cho các công ty khác, hoặc xem phiên đấu giá hiện tại
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Bán hạ tầng
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Kéo trên một vùng bản đồ để đấu giá các loại hạ tầng đã chọn. Ga bến chỉ được bán nếu nằm trọn trong vùng và tất cả các loại của nó đều được chọn. Ctrl+Click+kéo để chọn vùng theo đường chéo
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Chỉ có thể đấu giá nếu bật chia sẻ hạ tầng cho: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Bạn có muốn đấu giá hạ tầng này không? Giá trị ước tính là {CURRENCY_LONG}.{}{}{STRING}{}{}Giá cao nhất thắng nếu đạt giá sàn. Các chương trình đèn tín hiệu và hạn chế lộ trình sẽ bị xóa
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Nhập giá sàn
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Thời lượng đấu giá theo phút thực (1 đến 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} đã mua hạ tầng của bạn với giá {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Phiên đấu giá hạ tầng kết thúc mà không có ai trả giá
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Phiên đấu giá kết thúc mà không bán được vì giá cao nhất thấp hơn giá sàn
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Hạ tầng đã thay đổi kể từ khi bắt đầu đấu giá
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Phiên đấu giá đã bị hủy vì chia sẻ hạ tầng đã bị tắt
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Hủy đấu giá
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Hủy phiên đấu giá. Chỉ có thể thực hiện khi chưa có ai trả giá
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Chấp nhận giá cao nhất
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Bán ngay cho bên trả giá cao nhất, kể cả khi giá đó thấp hơn giá sàn
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} đang đấu giá hạ tầng:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Giá sàn: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Giá cao nhất: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Chưa có ai trả giá
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Thời gian còn lại (thời gian thực): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Trả giá
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Trả giá. Tiền bị trừ ngay và được hoàn lại nếu công ty khác trả cao hơn hoặc việc bán bị hủy. Giá thấp hơn giá sàn chỉ thắng nếu bên bán chấp nhận
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Nhập giá của bạn
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Bạn đã mua hạ tầng của {COMPANY} với giá {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Đưa khung nhìn chính tới hạ tầng. Ctrl+Click để mở khung nhìn mới tại vị trí đó
+
+STR_SELL_VEHICLES_BUTTON                                        :Đấu giá phương tiện
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Bạn có muốn đấu giá nhóm phương tiện này không? Giá trị ước tính là {CURRENCY_LONG}.{}{}{STRING}{}{}Giá cao nhất thắng nếu đạt giá sàn. Lộ trình dùng chung với các phương tiện khác của bạn sẽ được sao chép, và phương tiện bị gỡ khỏi các slot của bạn
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} đã mua phương tiện của bạn với giá {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Phiên đấu giá phương tiện kết thúc mà không có ai trả giá
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Nhóm phương tiện đã thay đổi kể từ khi bắt đầu đấu giá
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} đang đấu giá một nhóm tàu hỏa:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} đang đấu giá một nhóm ô tô:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} đang đấu giá một nhóm tàu thủy:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} đang đấu giá một nhóm máy bay:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Tổng số phương tiện: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Xem các phiên đấu giá đang diễn ra
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Các phiên đấu giá đang diễn ra
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} đang đấu giá hạ tầng
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} đang đấu giá một nhóm tàu hỏa: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} đang đấu giá một nhóm ô tô: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} đang đấu giá một nhóm tàu thủy: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} đang đấu giá một nhóm máy bay: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Đấu giá!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} đang đấu giá hạ tầng
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} đang đấu giá một nhóm tàu hỏa:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} đang đấu giá một nhóm ô tô:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} đang đấu giá một nhóm tàu thủy:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} đang đấu giá một nhóm máy bay:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} đã mua hạ tầng của {STRING} với giá {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} đã mua một nhóm phương tiện của {STRING} với giá {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Bạn đã mua phương tiện của {COMPANY} với giá {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Xem các phương tiện
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Không thể đấu giá hạ tầng...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Không thể trả giá cho hạ tầng...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Không thể đấu giá phương tiện...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Không thể trả giá cho phương tiện...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... không có phương tiện nào trong nhóm này
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Không thể hủy đấu giá...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... đã có công ty trả giá
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Không thể chấp nhận giá...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... mức giá này không còn hiệu lực
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... chỉ có trong chế độ nhiều người chơi
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... phiên đấu giá trước của bạn chưa kết thúc
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... chưa bật chia sẻ hạ tầng cho các loại đã chọn
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... bạn không sở hữu hạ tầng thuộc các loại đã chọn trong vùng này
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... không có công ty nào khác có thể trả giá
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... phiên đấu giá này đã kết thúc
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... giá phải ít nhất là {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... bạn không thể trả giá bằng tiền vay

@@ -112,3 +112,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Tampilka
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Tampilkan pengaturan AI
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Tampilan pengaturan game script
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Izinkan melelang infrastruktur ke perusahaan lain: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Jika diaktifkan, perusahaan dalam permainan multipemain dapat melelang infrastruktur ke perusahaan lain dari jendela infrastruktur perusahaan
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Izinkan melelang kendaraan ke perusahaan lain: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Jika diaktifkan, perusahaan dalam permainan multipemain dapat melelang grup kendaraan ke perusahaan lain dari daftar kendaraan. Berbagi infrastruktur harus diaktifkan untuk jenis kendaraan tersebut
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Izinkan perusahaan menawar dengan uang pinjaman: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Jika dinonaktifkan, dalam lelang infrastruktur perusahaan hanya dapat menawar dengan uang yang melebihi pinjamannya
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Jual infrastruktur
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Lihat lelang
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Lelang infrastruktur ke perusahaan lain, atau lihat lelang saat ini
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Jual infrastruktur
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Seret pada suatu area peta untuk melelang jenis infrastruktur yang dipilih. Stasiun hanya dijual jika seluruhnya berada di area dan semua jenisnya dipilih. Ctrl+Klik+Geser untuk memilih area secara diagonal
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Hanya dapat dilelang jika berbagi infrastruktur diaktifkan untuk: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Lelang infrastruktur ini? Perkiraan nilainya {CURRENCY_LONG}.{}{}{STRING}{}{}Tawaran tertinggi menang jika mencapai harga minimum. Program sinyal dan pembatasan rute dihapus
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Masukkan harga minimum
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Durasi lelang dalam menit nyata (1 hingga 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} membeli infrastruktur Anda seharga {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Lelang infrastruktur berakhir tanpa tawaran
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Lelang berakhir tanpa penjualan karena tawaran tertinggi di bawah harga minimum
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktur telah berubah sejak lelang dimulai
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Lelang dibatalkan karena berbagi infrastruktur dinonaktifkan
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Batalkan lelang
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Batalkan lelang. Ini hanya bisa dilakukan selama belum ada tawaran
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Terima tawaran tertinggi
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Langsung jual kepada penawar tertinggi, meskipun tawarannya di bawah harga minimum
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} melelang infrastruktur:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Harga minimum: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Tawaran tertinggi: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Belum ada tawaran
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Sisa waktu (waktu nyata): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Tawar
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Ajukan tawaran. Uang langsung diambil, dan dikembalikan jika perusahaan lain menawar lebih tinggi atau penjualan dibatalkan. Tawaran di bawah harga minimum hanya menang jika penjual menerimanya
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Masukkan tawaran Anda
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Anda membeli infrastruktur dari {COMPANY} seharga {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Pusatkan tampilan utama pada infrastruktur. Ctrl+Klik untuk membuka viewport baru di lokasinya
+
+STR_SELL_VEHICLES_BUTTON                                        :Lelang kendaraan
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Lelang grup kendaraan ini? Perkiraan nilainya {CURRENCY_LONG}.{}{}{STRING}{}{}Tawaran tertinggi menang jika mencapai harga minimum. Perintah yang dibagi dengan kendaraan Anda yang lain akan disalin, dan kendaraan dikeluarkan dari slot Anda
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} membeli kendaraan Anda seharga {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Lelang kendaraan berakhir tanpa tawaran
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Grup kendaraan telah berubah sejak lelang dimulai
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} melelang grup kereta:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} melelang grup kendaraan jalan raya:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} melelang grup kapal:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} melelang grup pesawat:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total kendaraan: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Lihat lelang aktif
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Lelang aktif
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} melelang infrastruktur
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} melelang grup kereta: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} melelang grup kendaraan jalan raya: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} melelang grup kapal: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} melelang grup pesawat: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Lelang!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} melelang infrastruktur
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} melelang grup kereta:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} melelang grup kendaraan jalan raya:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} melelang grup kapal:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} melelang grup pesawat:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} telah membeli infrastruktur dari {STRING} seharga {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} telah membeli grup kendaraan dari {STRING} seharga {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Anda membeli kendaraan dari {COMPANY} seharga {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Lihat kendaraan
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Tidak dapat melelang infrastruktur...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Tidak dapat menawar infrastruktur...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Tidak dapat melelang kendaraan...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Tidak dapat menawar kendaraan...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... tidak ada kendaraan dalam grup ini
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Tidak dapat membatalkan lelang...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... sebuah perusahaan sudah mengajukan tawaran
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Tidak dapat menerima tawaran...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... tawaran ini sudah tidak tersedia
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... hanya tersedia dalam mode multipemain
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... lelang Anda sebelumnya belum berakhir
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... berbagi infrastruktur tidak diaktifkan untuk jenis yang dipilih
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... Anda tidak memiliki infrastruktur dari jenis yang dipilih di area ini
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... tidak ada perusahaan lain yang dapat menawar
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... lelang ini telah berakhir
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... tawaran harus sedikitnya {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... Anda tidak dapat menawar dengan uang pinjaman

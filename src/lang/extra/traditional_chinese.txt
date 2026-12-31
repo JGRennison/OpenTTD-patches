@@ -2514,3 +2514,84 @@ STR_PICKER_HOUSE_RANDOM_TOOLTIP                                 :從選擇的收
 
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE                           :線性維護成本：{STRING}
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE_HELPTEXT                  :啟用後，基礎設施維護成本採用線性增長，而非多項式增長。
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :允許向其他公司拍賣基礎設施: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :啟用後，多人遊戲中的公司可以在公司基礎設施視窗中向其他公司拍賣基礎設施
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :允許向其他公司拍賣車輛: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :啟用後，多人遊戲中的公司可以在車輛清單視窗中向其他公司拍賣車輛群組。必須為該類型的車輛啟用基礎設施共用
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :允許公司使用貸款資金出價: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :停用後，公司在基礎設施拍賣中只能使用超出其貸款額的資金出價
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}出售基礎設施
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :檢視拍賣
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}向其他公司拍賣基礎設施，或檢視目前的拍賣
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}出售基礎設施
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}在地圖上拖曳選擇區域，以拍賣選取類型的基礎設施。只有整個車站都在區域內且其所有類型都被選取時，車站才會出售。按住 <Ctrl> 以對角線選擇區域
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}僅當為以下類型啟用基礎設施共用時才能拍賣：{STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}要拍賣這些基礎設施嗎？估計價值為 {CURRENCY_LONG}。{}{}{STRING}{}{}達到底價的最高出價者獲勝。號誌程式和路由限制將被移除。
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}輸入底價
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}拍賣時長（現實時間，1 至 10 分鐘）
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} 以 {CURRENCY_LONG} 購買了您的基礎設施
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}基礎設施拍賣結束，無人出價
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}由於最高出價低於底價，拍賣流標
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}拍賣開始後基礎設施已變更
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}由於基礎設施共用被停用，拍賣已取消
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}取消拍賣
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}取消拍賣。僅在尚無出價時可用
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}接受最高出價
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}立即出售給最高出價者，即使出價低於底價
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} 正在拍賣基礎設施：{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}底價: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}最高出價: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}尚無出價
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}剩餘時間（現實時間）：{STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}出價
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}出價。款項會立即扣除，如果其他公司出價更高或出售取消則會退還。低於底價的出價僅在賣方接受時才能獲勝
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}輸入您的出價
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}您購買了 {COMPANY} 的基礎設施，價格為 {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}將主視野移至基礎設施所在位置。按住 Ctrl 點選可開啟新檢視視窗
+
+STR_SELL_VEHICLES_BUTTON                                        :拍賣車輛
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}要拍賣此車輛群組嗎？估計價值為 {CURRENCY_LONG}。{}{}{STRING}{}{}達到底價的最高出價者獲勝。與您其他車輛共用的指令將被複製，車輛將從您的槽位中移除。
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} 以 {CURRENCY_LONG} 購買了您的車輛
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}車輛拍賣結束，無人出價
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}拍賣開始後車輛群組已變更
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} 正在拍賣列車群組：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} 正在拍賣道路車輛群組：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} 正在拍賣船舶群組：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} 正在拍賣飛機群組：{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :車輛總數：{COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :檢視進行中的拍賣
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}進行中的拍賣
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} 正在拍賣基礎設施
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} 正在拍賣列車群組：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} 正在拍賣道路車輛群組：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} 正在拍賣船舶群組：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} 正在拍賣飛機群組：{STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}拍賣！
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} 正在拍賣基礎設施
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} 正在拍賣列車群組：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} 正在拍賣道路車輛群組：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} 正在拍賣船舶群組：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} 正在拍賣飛機群組：{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} 向 {STRING} 以 {CURRENCY_LONG} 購買了基礎設施！
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} 向 {STRING} 以 {CURRENCY_LONG} 購買了車輛群組：{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}您購買了 {COMPANY} 的車輛，價格為 {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}檢視車輛
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}無法拍賣基礎設施...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}無法對基礎設施出價...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}無法拍賣車輛...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}無法對車輛出價...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... 此群組中沒有車輛
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}無法取消拍賣...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... 已有公司出價
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}無法接受出價...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... 該出價已失效
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... 僅在多人遊戲中可用
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... 您的上一次拍賣尚未結束
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... 未為選取類型啟用基礎設施共用
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... 您在此區域內沒有選取類型的基礎設施
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... 沒有其他可以出價的公司
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... 此拍賣已結束
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... 出價必須至少為 {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... 您不能使用貸款資金出價

@@ -99,3 +99,84 @@ STR_COMPANY_VIEW_SET_PASSWORD                                   :{BLACK}Stel maa
 STR_INTRO_NEWGRF_SETTINGS                                       :{BLACK}NewGRF Stellings
 STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Wys NewGRF stellings
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Laat veiling van infrastruktuur aan ander maatskappye toe: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Wanneer geaktiveer, kan maatskappye in multispeler-speletjies infrastruktuur aan die ander maatskappye opveil, vanaf die maatskappy se infrastruktuurvenster
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Laat veiling van voertuie aan ander maatskappye toe: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Wanneer geaktiveer, kan maatskappye in multispeler-speletjies voertuiggroepe aan die ander maatskappye opveil, vanaf die voertuiglys. Gedeelde infrastruktuur moet vir daardie soort voertuig geaktiveer wees
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Laat maatskappye toe om met geleende geld te bie: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Wanneer gedeaktiveer, kan maatskappye by infrastruktuurveilings slegs geld bie wat hul lening oorskry
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Verkoop infrastruktuur
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Bekyk veiling
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Veil infrastruktuur op aan die ander maatskappye, of bekyk die huidige veiling
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Verkoop infrastruktuur
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Sleep oor 'n gebied op die kaart om die gekose soorte infrastruktuur op te veil. Stasies word slegs verkoop as die hele stasie in die gebied is en al sy soorte gekies is. Ctrl+Klik+Sleep om die area diagonaal te kies
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Kan slegs opgeveil word as gedeelde infrastruktuur geaktiveer is vir: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Wil jy hierdie infrastruktuur opveil? Die beraamde waarde is {CURRENCY_LONG}.{}{}{STRING}{}{}Die hoogste bod wen as dit die reserweprys haal. Seinprogramme en roetebeperkings word verwyder
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Voer die reserweprys in
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Duur van veiling in werklike minute (1 tot 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} het jou infrastruktuur vir {CURRENCY_LONG} gekoop
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Die veiling van infrastruktuur het sonder enige botte geëindig
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Die veiling het sonder verkoop geëindig omdat die hoogste bod onder die reserweprys was
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Die infrastruktuur het verander sedert die veiling begin het
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Die veiling is gekanselleer omdat gedeelde infrastruktuur gedeaktiveer is
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Kanselleer veiling
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Kanselleer die veiling. Dit is slegs moontlik terwyl daar geen botte is nie
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Aanvaar hoogste bod
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Verkoop dadelik aan die hoogste bieder, selfs al is die bod onder die reserweprys
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} veil infrastruktuur op:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Reserweprys: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Hoogste bod: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Nog geen botte nie
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Oorblywende tyd (werklike tyd): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Bie
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Maak 'n bod. Die geld word dadelik geneem en teruggegee as 'n ander maatskappy meer bie of die verkoop gekanselleer word. Botte onder die reserweprys wen slegs as die verkoper dit aanvaar
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Voer jou bod in
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Jy het infrastruktuur van {COMPANY} vir {CURRENCY_LONG} gekoop
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Sentreer die hoofaansig op die infrastruktuur. Ctrl+Klik maak 'n nuwe uitsig op die ligging oop
+
+STR_SELL_VEHICLES_BUTTON                                        :Veil voertuie op
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Wil jy hierdie voertuiggroep opveil? Die beraamde waarde is {CURRENCY_LONG}.{}{}{STRING}{}{}Die hoogste bod wen as dit die reserweprys haal. Bevele wat met jou ander voertuie gedeel word, word gekopieer en die voertuie word uit jou slots verwyder
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} het jou voertuie vir {CURRENCY_LONG} gekoop
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Die veiling van voertuie het sonder enige botte geëindig
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Die voertuiggroep het verander sedert die veiling begin het
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} veil 'n treingroep op:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} veil 'n padvoertuiggroep op:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} veil 'n skipgroep op:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} veil 'n vliegtuiggroep op:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Totale voertuie: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Bekyk aktiewe veilings
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktiewe veilings
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} veil infrastruktuur op
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} veil 'n treingroep op: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} veil 'n padvoertuiggroep op: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} veil 'n skipgroep op: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} veil 'n vliegtuiggroep op: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Veiling!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} veil infrastruktuur op
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} veil 'n treingroep op:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} veil 'n padvoertuiggroep op:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} veil 'n skipgroep op:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} veil 'n vliegtuiggroep op:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} het infrastruktuur van {STRING} vir {CURRENCY_LONG} gekoop!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} het 'n voertuiggroep van {STRING} vir {CURRENCY_LONG} gekoop:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Jy het voertuie van {COMPANY} vir {CURRENCY_LONG} gekoop
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Bekyk die voertuie
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Kan nie infrastruktuur opveil nie...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Kan nie vir infrastruktuur bie nie...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Kan nie voertuie opveil nie...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Kan nie vir voertuie bie nie...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... daar is geen voertuie in hierdie groep nie
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Kan nie veiling kanselleer nie...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... 'n maatskappy het reeds 'n bod gemaak
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Kan nie bod aanvaar nie...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... hierdie bod is nie meer beskikbaar nie
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... slegs beskikbaar in multispeler
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... jou vorige veiling het nog nie geëindig nie
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... gedeelde infrastruktuur is nie vir die gekose soorte geaktiveer nie
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... jy besit geen infrastruktuur van die gekose soorte in hierdie gebied nie
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... daar is geen ander maatskappye wat kan bie nie
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... hierdie veiling het geëindig
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... die bod moet ten minste {CURRENCY_LONG} wees
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... jy kan nie met geleende geld bie nie

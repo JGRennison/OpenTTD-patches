@@ -271,6 +271,12 @@ add_files(
     ini_type.h
     infrastructure.cpp
     infrastructure_func.h
+    infrastructure_sale_cmd.cpp
+    infrastructure_sale_cmd.h
+    infrastructure_sale_func.h
+    infrastructure_sale_gui.cpp
+    infrastructure_sale_gui.h
+    infrastructure_sale_type.h
     intro_gui.cpp
     landscape.cpp
     landscape_ppz.cpp

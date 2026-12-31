@@ -1500,6 +1500,39 @@ void InsertOrder(Vehicle *v, Order &&new_o, VehicleOrderID sel_ord)
 }
 
 /**
+ * Stop a vehicle from sharing orders, and give it its own copy of the same orders instead.
+ * The progress of the vehicle through its orders is not changed.
+ * @param v The vehicle, this must be sharing orders.
+ * @param share_with Vehicle to share the orders of afterwards, or nullptr to make a new copy.
+ * @pre The orders of \a share_with are a copy of the current orders of \a v.
+ */
+void SplitSharedOrders(Vehicle *v, Vehicle *share_with)
+{
+	assert(v->IsOrderListShared());
+
+	extern void UpdateDeparturesWindowVehicleFilter(const OrderList *order_list, bool remove);
+	UpdateDeparturesWindowVehicleFilter(v->orders, false);
+
+	OrderList *old_orders = v->orders;
+	v->RemoveFromShared();
+	v->orders = nullptr;
+
+	if (share_with != nullptr) {
+		v->orders = share_with->orders;
+		v->AddToShared(share_with);
+	} else {
+		std::vector<Order> new_orders;
+		for (const Order *order : std::as_const(*old_orders).Orders()) {
+			new_orders.emplace_back(*order);
+		}
+		assert(OrderList::CanAllocateItem());
+		v->orders = OrderList::Create(std::move(new_orders), v);
+		v->orders->GetScheduledDispatchScheduleSet() = old_orders->GetScheduledDispatchScheduleSet();
+	}
+	InvalidateVehicleOrder(v, VIWD_MODIFY_ORDERS);
+}
+
+/**
  * Declone an order-list
  * @param *dst delete the orders of this vehicle
  * @param flags execution flags

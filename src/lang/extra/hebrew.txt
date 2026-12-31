@@ -106,3 +106,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}פתח �
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}פתח הגדרות בינה מלאכותית
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}פתח הגדרות סקריפטי משחק
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :אפשר מכירה פומבית של תשתיות לחברות אחרות: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :כאשר מופעל, חברות במשחק מרובה משתתפים יכולות למכור תשתיות לחברות האחרות במכירה פומבית, מחלון התשתיות של החברה
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :אפשר מכירה פומבית של כלי רכב לחברות אחרות: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :כאשר מופעל, חברות במשחק מרובה משתתפים יכולות למכור קבוצות כלי רכב לחברות האחרות במכירה פומבית, מרשימת כלי הרכב. שיתוף התשתיות חייב להיות מופעל עבור סוג כלי הרכב
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :אפשר לחברות להציע מחיר בכסף מהלוואה: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :כאשר מושבת, במכירות פומביות של תשתיות חברות יכולות להציע רק כסף העולה על ההלוואה שלהן
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}מכור תשתיות
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :הצג מכירה פומבית
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}מכור תשתיות לחברות האחרות במכירה פומבית, או הצג את המכירה הנוכחית
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}מכור תשתיות
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}גרור על פני אזור במפה כדי להעמיד למכירה פומבית את סוגי התשתיות שנבחרו. תחנות נמכרות רק אם כל התחנה נמצאת באזור וכל הסוגים שלה נבחרו. מקש Ctrl מסמן את האזור באופן אלכנסוני
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}ניתן למכור במכירה פומבית רק אם שיתוף התשתיות מופעל עבור: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}להעמיד תשתיות אלה למכירה פומבית? ערכן המשוער הוא {CURRENCY_LONG}.{}{}{STRING}{}{}ההצעה הגבוהה ביותר זוכה אם היא מגיעה למחיר המינימום. תוכניות רמזורים והגבלות ניתוב יוסרו
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}הזן את מחיר המינימום
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}משך המכירה הפומבית בדקות אמיתיות (1 עד 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} רכשה את התשתיות שלך תמורת {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}המכירה הפומבית של התשתיות הסתיימה ללא הצעות
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}המכירה הפומבית הסתיימה ללא מכירה כי ההצעה הגבוהה ביותר הייתה נמוכה ממחיר המינימום
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}התשתיות השתנו מאז תחילת המכירה הפומבית
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}המכירה הפומבית בוטלה מכיוון ששיתוף התשתיות הושבת
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}בטל מכירה פומבית
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}בטל את המכירה הפומבית. ניתן לעשות זאת רק כל עוד אין הצעות
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}קבל את ההצעה הגבוהה ביותר
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}מכור מיד למציע הגבוה ביותר, גם אם ההצעה נמוכה ממחיר המינימום
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} מוכרת תשתיות במכירה פומבית:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}מחיר מינימום: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}ההצעה הגבוהה ביותר: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}אין עדיין הצעות
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}זמן שנותר (זמן אמת): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}הצע מחיר
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}הגש הצעה. הכסף נלקח מיד, ומוחזר אם חברה אחרת מציעה יותר או אם המכירה מבוטלת. הצעות הנמוכות ממחיר המינימום זוכות רק אם המוכר מקבל אותן
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}הזן את הצעתך
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}רכשת תשתיות מ-{COMPANY} תמורת {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}מרכז את התצוגה הראשית על התשתיות. Ctrl+לחיצה פותח חלון תצוגה חדש במיקום
+
+STR_SELL_VEHICLES_BUTTON                                        :מכירה פומבית
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}להעמיד קבוצת כלי רכב זו למכירה פומבית? ערכה המשוער הוא {CURRENCY_LONG}.{}{}{STRING}{}{}ההצעה הגבוהה ביותר זוכה אם היא מגיעה למחיר המינימום. פקודות המשותפות עם כלי הרכב האחרים שלך יועתקו, וכלי הרכב יוסרו מהמשבצות שלך
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} רכשה את כלי הרכב שלך תמורת {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}המכירה הפומבית של כלי הרכב הסתיימה ללא הצעות
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}קבוצת כלי הרכב השתנתה מאז תחילת המכירה הפומבית
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} מוכרת קבוצת רכבות במכירה פומבית:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} מוכרת קבוצת כלי רכב במכירה פומבית:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} מוכרת קבוצת ספינות במכירה פומבית:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} מוכרת קבוצת כלי טיס במכירה פומבית:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :סך כלי הרכב: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :הצג מכירות פומביות פעילות
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}מכירות פומביות פעילות
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} מוכרת תשתיות במכירה פומבית
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} מוכרת קבוצת רכבות במכירה פומבית: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} מוכרת קבוצת כלי רכב במכירה פומבית: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} מוכרת קבוצת ספינות במכירה פומבית: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} מוכרת קבוצת כלי טיס במכירה פומבית: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}מכירה פומבית!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} מוכרת תשתיות במכירה פומבית
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} מוכרת קבוצת רכבות במכירה פומבית:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} מוכרת קבוצת כלי רכב במכירה פומבית:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} מוכרת קבוצת ספינות במכירה פומבית:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} מוכרת קבוצת כלי טיס במכירה פומבית:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} קנתה תשתיות מ-{STRING} תמורת {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} קנתה קבוצת כלי רכב מ-{STRING} תמורת {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}רכשת כלי רכב מ-{COMPANY} תמורת {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}הצג את כלי הרכב
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}לא ניתן להעמיד תשתיות למכירה פומבית...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}לא ניתן להציע מחיר על תשתיות...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}לא ניתן להעמיד כלי רכב למכירה פומבית...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}לא ניתן להציע מחיר על כלי רכב...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... אין כלי רכב בקבוצה זו
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}לא ניתן לבטל את המכירה הפומבית...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... חברה כבר הגישה הצעה
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}לא ניתן לקבל את ההצעה...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... הצעה זו אינה זמינה עוד
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... זמין רק במשחק מרובה משתתפים
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... המכירה הפומבית הקודמת שלך טרם הסתיימה
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... שיתוף התשתיות אינו מופעל עבור הסוגים שנבחרו
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... אין בבעלותך תשתיות מהסוגים שנבחרו באזור זה
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... אין חברות אחרות שיכולות להציע מחיר
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... מכירה פומבית זו הסתיימה
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ההצעה חייבת להיות לפחות {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... לא ניתן להציע מחיר בכסף מהלוואה

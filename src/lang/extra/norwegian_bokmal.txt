@@ -113,3 +113,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Åpne Ne
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Åpne KI-innstillinger
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Åpne Game Script-innstillinger
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Tillat auksjon av infrastruktur til andre firmaer: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Hvis aktivert, kan firmaer i flerspillerspill auksjonere bort infrastruktur til de andre firmaene fra firmaets infrastrukturvindu
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Tillat auksjon av kjøretøy til andre firmaer: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Hvis aktivert, kan firmaer i flerspillerspill auksjonere bort kjøretøygrupper til de andre firmaene fra kjøretøylisten. Delt infrastruktur må være aktivert for den typen kjøretøy
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Tillat firmaer å by med lånte penger: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Hvis deaktivert, kan firmaer i infrastrukturauksjoner bare by penger som overstiger lånet deres
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Selg infrastruktur
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Vis auksjon
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Auksjoner bort infrastruktur til de andre firmaene, eller vis gjeldende auksjon
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Selg infrastruktur
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Dra over et område på kartet for å auksjonere bort de valgte typene infrastruktur. Stasjoner selges bare hvis hele stasjonen er i området og alle typene dens er valgt. Ctrl+klikk+dra for å velge området diagonalt
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Kan bare auksjoneres bort hvis delt infrastruktur er aktivert for: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Vil du auksjonere bort denne infrastrukturen? Anslått verdi er {CURRENCY_LONG}.{}{}{STRING}{}{}Det høyeste budet vinner hvis det når minsteprisen. Signalprogrammer og rutebegrensninger fjernes
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Skriv inn minsteprisen
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Auksjonens varighet i virkelige minutter (1 til 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} kjøpte infrastrukturen din for {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Infrastrukturauksjonen ble avsluttet uten bud
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Auksjonen ble avsluttet uten salg fordi det høyeste budet var under minsteprisen
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastrukturen er endret siden auksjonen startet
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Auksjonen ble avbrutt fordi delt infrastruktur ble deaktivert
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Avbryt auksjon
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Avbryt auksjonen. Dette er bare mulig så lenge det ikke er noen bud
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Godta høyeste bud
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Selg umiddelbart til høystbydende, selv om budet er under minsteprisen
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} auksjonerer bort infrastruktur:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Minstepris: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Høyeste bud: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Ingen bud ennå
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Gjenstående tid (virkelig tid): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}By
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Legg inn et bud. Pengene trekkes umiddelbart og returneres hvis et annet firma byr mer eller salget avbrytes. Bud under minsteprisen vinner bare hvis selgeren godtar dem
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Skriv inn budet ditt
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Du kjøpte infrastruktur fra {COMPANY} for {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Sentrer hovedvisningen på infrastrukturen. Ctrl+klikk for å åpne et nytt tilleggsvindu ved lokasjonen
+
+STR_SELL_VEHICLES_BUTTON                                        :Auksjoner kjøretøy
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Vil du auksjonere bort denne kjøretøygruppen? Anslått verdi er {CURRENCY_LONG}.{}{}{STRING}{}{}Det høyeste budet vinner hvis det når minsteprisen. Ordrer som deles med dine andre kjøretøy kopieres, og kjøretøyene fjernes fra dine slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} kjøpte kjøretøyene dine for {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Kjøretøyauksjonen ble avsluttet uten bud
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Kjøretøygruppen er endret siden auksjonen startet
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} auksjonerer bort en toggruppe:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} auksjonerer bort en veikjøretøygruppe:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} auksjonerer bort en skipsgruppe:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} auksjonerer bort en luftfartøygruppe:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Kjøretøy totalt: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Vis aktive auksjoner
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktive auksjoner
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} auksjonerer bort infrastruktur
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} auksjonerer bort en toggruppe: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} auksjonerer bort en veikjøretøygruppe: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} auksjonerer bort en skipsgruppe: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} auksjonerer bort en luftfartøygruppe: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Auksjon!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} auksjonerer bort infrastruktur
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} auksjonerer bort en toggruppe:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} auksjonerer bort en veikjøretøygruppe:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} auksjonerer bort en skipsgruppe:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} auksjonerer bort en luftfartøygruppe:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} har kjøpt infrastruktur fra {STRING} for {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} har kjøpt en kjøretøygruppe fra {STRING} for {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Du kjøpte kjøretøy fra {COMPANY} for {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Vis kjøretøyene
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Kan ikke auksjonere bort infrastruktur...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Kan ikke by på infrastruktur...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Kan ikke auksjonere bort kjøretøy...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Kan ikke by på kjøretøy...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... det er ingen kjøretøy i denne gruppen
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Kan ikke avbryte auksjonen...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... et firma har allerede lagt inn et bud
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Kan ikke godta budet...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... dette budet er ikke lenger tilgjengelig
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... kun tilgjengelig i flerspiller
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... din forrige auksjon er ikke avsluttet ennå
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... delt infrastruktur er ikke aktivert for de valgte typene
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... du eier ingen infrastruktur av de valgte typene i dette området
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... det er ingen andre firmaer som kan by
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... denne auksjonen er avsluttet
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... budet må være minst {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... du kan ikke by med lånte penger

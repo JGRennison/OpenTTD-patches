@@ -1265,6 +1265,9 @@ SettingsContainer &GetSettingsTree()
 			}
 
 			ai->Add(new SettingEntry("economy.give_money"));
+			ai->Add(new SettingEntry("economy.infrastructure_sale"));
+			ai->Add(new SettingEntry("economy.vehicle_sale"));
+			ai->Add(new ConditionallyHiddenSettingEntry("economy.infrastructure_sale_loaned_money", []() -> bool { return !GetGameSettings().economy.infrastructure_sale && !GetGameSettings().economy.vehicle_sale; }));
 			ai->Add(new SettingEntry("economy.allow_shares"));
 			ai->Add(new ConditionallyHiddenSettingEntry("economy.min_years_for_shares", []() -> bool { return !GetGameSettings().economy.allow_shares; }));
 			ai->Add(new SettingEntry("difficulty.money_cheat_in_multiplayer"));

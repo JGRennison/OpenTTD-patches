@@ -132,6 +132,8 @@ enum CompanyInfrastructureWidgets : WidgetID {
 	WID_CI_DESC,          ///< Description.
 	WID_CI_COUNT,         ///< Count.
 	WID_CI_SCROLLBAR,     ///< Scrollbar.
+	WID_CI_SELECT_SELL,   ///< Selection widget for the sell infrastructure button.
+	WID_CI_SELL,          ///< Button to open the sell infrastructure toolbar, or to view the current auction.
 };
 
 /** Widgets of the #BuyCompanyWindow class. */
@@ -141,6 +143,37 @@ enum BuyCompanyWidgets : WidgetID {
 	WID_BC_QUESTION, ///< Question text.
 	WID_BC_NO,       ///< No button.
 	WID_BC_YES,      ///< Yes button.
+};
+
+/** Widgets of the #ActiveAuctionsWindow class. */
+enum ActiveAuctionsWidgets : WidgetID {
+	WID_AA_LIST,      ///< List of the auctions.
+	WID_AA_SCROLLBAR, ///< Scrollbar of the list.
+};
+
+/** Widgets of the #BuyInfrastructureWindow class. */
+enum BuyInfrastructureWidgets : WidgetID {
+	WID_BI_CAPTION,  ///< Caption of window.
+	WID_BI_LOCATION, ///< Button to view the location of the infrastructure.
+	WID_BI_FACE,     ///< Face of the seller's manager.
+	WID_BI_QUESTION, ///< Description of what is on offer.
+	WID_BI_SELECT_VEHICLES, ///< Selection widget to hide the list of vehicles.
+	WID_BI_VEHICLES, ///< List of the vehicles on offer.
+	WID_BI_SCROLLBAR, ///< Scrollbar of the list of vehicles.
+	WID_BI_COUNT,    ///< Total number of vehicles on offer.
+	WID_BI_STATUS,   ///< Reserve price, highest bid and time remaining.
+	WID_BI_SELECT,   ///< Selection widget for the bid or cancel button.
+	WID_BI_BID,      ///< Button to make a bid.
+	WID_BI_CANCEL,   ///< Button for the seller to cancel the auction.
+	WID_BI_SELECT_ACCEPT, ///< Selection widget to hide the accept button.
+	WID_BI_ACCEPT,   ///< Button for the seller to accept the highest bid.
+};
+
+/** Widgets of the #SellInfrastructureToolbarWindow class. */
+enum SellInfrastructureToolbarWidgets : WidgetID {
+	WID_SI_BEGIN,                       ///< First toggle button.
+	WID_SI_END = WID_SI_BEGIN + 12,     ///< End of toggle buttons, these are in the order of #InfrastructureSaleType.
+	WID_SI_SELECT_AREA = WID_SI_END,    ///< Button to select the area to offer for sale.
 };
 
 #endif /* WIDGETS_COMPANY_WIDGET_H */

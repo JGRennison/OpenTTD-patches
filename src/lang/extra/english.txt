@@ -2614,3 +2614,86 @@ STR_CONFIG_SETTING_NEWS_CARGO_FLOW                              :Overflowing car
 STR_CONFIG_SETTING_NEWS_CARGO_FLOW_HELPTEXT                     :Warn about stations where cargo is accumulating.{}The detection is based on shape of the cargo history graph, not on specific amount threshold.
 
 STR_STATION_CARGO_OVERFLOW                                      :{WHITE}{CARGO_LIST} overflowing at {STATION}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Allow auctioning infrastructure to other companies: {STRING2}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :When enabled, companies in multiplayer games can auction infrastructure to the other companies, from the company infrastructure window
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Allow auctioning vehicles to other companies: {STRING2}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :When enabled, companies in multiplayer games can auction vehicle groups to the other companies, from the vehicle list window. Infrastructure sharing must be enabled for that type of vehicle
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Allow companies to bid with loaned money: {STRING2}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :When disabled, companies can only bid in infrastructure auctions with money in excess of their loan
+
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Sell infrastructure
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :View auction
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Auction infrastructure to the other companies, or view the current auction
+
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Sell infrastructure
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Drag over an area of the map to auction the selected types of infrastructure. Stations are only sold if the whole station is in the area, and all of its types are selected. Ctrl+Click+Drag to select the area diagonally
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Can only be auctioned if infrastructure sharing is enabled for: {RAW_STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {RAW_STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Do you want to auction this infrastructure? Its estimated value is {CURRENCY_LONG}.{}{}{RAW_STRING}{}{}The highest bid wins if it meets your reserve price. Signal programs and routing restrictions are removed
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Enter the reserve price
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Auction duration in real-time minutes (1 to 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} bought your infrastructure for {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}The infrastructure auction ended without any bids
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}The auction ended because the highest bid was below the reserve price
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}The infrastructure has changed since the auction started
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}The auction was cancelled because infrastructure sharing was disabled
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Cancel auction
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Cancel the auction. This is only possible while there are no bids
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Accept highest bid
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Sell to the highest bidder immediately, even if the bid is below the reserve price
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} is auctioning infrastructure:{}{}{RAW_STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Reserve price: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Highest bid: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}No bids yet
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Time remaining (real time): {RAW_STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Bid
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Make a bid. The money is taken immediately, and is returned if another company bids more or the sale is cancelled. Bids below the reserve price only win if the seller accepts them
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Enter your bid
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}You bought infrastructure from {COMPANY} for {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centre the main view on the infrastructure. Ctrl+Click to open a new viewport on its location
+
+STR_SELL_VEHICLES_BUTTON                                        :Auction vehicles
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Do you want to auction this vehicle group? Its estimated value is {CURRENCY_LONG}.{}{}{RAW_STRING}{}{}The highest bid wins if it meets your reserve price. Orders shared with your other vehicles are copied, and the vehicles are removed from your slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} bought your vehicles for {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}The vehicle auction ended without any bids
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}The vehicle group has changed since the auction started
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} is auctioning a train vehicle group:{}{}{RAW_STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} is auctioning a road vehicle group:{}{}{RAW_STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} is auctioning a ship vehicle group:{}{}{RAW_STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} is auctioning an aircraft vehicle group:{}{}{RAW_STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total vehicles: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :View active auctions
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Active auctions
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} is auctioning infrastructure
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} is auctioning a train vehicle group: {RAW_STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} is auctioning a road vehicle group: {RAW_STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} is auctioning a ship vehicle group: {RAW_STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} is auctioning an aircraft vehicle group: {RAW_STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Auction!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{RAW_STRING} is auctioning infrastructure
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{RAW_STRING} is auctioning a train vehicle group:{}{}{RAW_STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{RAW_STRING} is auctioning a road vehicle group:{}{}{RAW_STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{RAW_STRING} is auctioning a ship vehicle group:{}{}{RAW_STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{RAW_STRING} is auctioning an aircraft vehicle group:{}{}{RAW_STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{RAW_STRING} has bought infrastructure from {RAW_STRING} for {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{RAW_STRING} has bought a vehicle group from {RAW_STRING} for {CURRENCY_LONG}:{}{}{RAW_STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}You bought vehicles from {COMPANY} for {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}View the vehicles
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Can't auction infrastructure...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Can't bid for infrastructure...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Can't auction vehicles...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Can't bid for vehicles...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... there are no vehicles in this group
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Can't cancel auction...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... a company has already made a bid
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Can't accept bid...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... this bid is no longer available
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... only available in multiplayer
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... your previous auction has not ended yet
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... infrastructure sharing is not enabled for the selected types
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... you own no infrastructure of the selected types in this area
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... there are no other companies which could bid
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... this auction has ended
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... the bid must be at least {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... you can't bid with loaned money

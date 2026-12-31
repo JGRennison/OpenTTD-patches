@@ -28,6 +28,7 @@
 #include "tilehighlight_func.h"
 #include "company_base.h"
 #include "company_cmd.h"
+#include "infrastructure_sale_func.h"
 #include "core/geometry_func.hpp"
 #include "object_cmd.h"
 #include "object_type.h"
@@ -1088,7 +1089,7 @@ public:
 				this->BuildGroupList((CompanyID)this->window_number);
 				this->SetRows();
 
-				if (!Group::IsValidID(this->sel.group)) {
+				if (!Group::IsValidID(this->sel.group) || Group::Get(this->sel.group)->owner != this->window_number) {
 					this->sel.group = GroupID::Invalid();
 					if (!this->groups.empty()) this->sel.group = this->groups[0].group->index;
 				}
@@ -1614,6 +1615,9 @@ static constexpr std::initializer_list<NWidgetPart> _nested_company_infrastructu
 			EndContainer(),
 		EndContainer(),
 	EndContainer(),
+	NWidget(NWID_SELECTION, Colours::Invalid, WID_CI_SELECT_SELL),
+		NWidget(WWT_PUSHTXTBTN, Colours::Grey, WID_CI_SELL), SetFill(1, 0), SetStringTip(STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON, STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP),
+	EndContainer(),
 };
 
 /**
@@ -1636,9 +1640,42 @@ struct CompanyInfrastructureWindow : Window
 		this->CreateNestedTree();
 		this->vscroll = this->GetScrollbar(WID_CI_SCROLLBAR);
 		this->vscroll->SetStepSize(GetCharacterHeight(FontSize::Normal));
+		this->GetWidget<NWidgetStacked>(WID_CI_SELECT_SELL)->SetDisplayedPlane(ShouldShowSellButton(window_number) ? 0 : SZSP_NONE);
 		this->FinishInitNested(window_number);
 
 		this->owner = (Owner)this->window_number;
+	}
+
+	/**
+	 * Should the sell infrastructure button be shown?
+	 * This is also shown to the other companies while there is an auction, so that it can be viewed.
+	 * @param company The company of the window.
+	 * @return True if the button should be shown.
+	 */
+	static bool ShouldShowSellButton(CompanyID company)
+	{
+		if (GetInfrastructureSaleOffer(company).IsActive()) return true;
+		return company == _local_company && CanLocalCompanySellInfrastructure();
+	}
+
+	void OnPaint() override
+	{
+		/* The local company may have changed since the window was opened. */
+		if (!this->IsShaded() && this->GetWidget<NWidgetStacked>(WID_CI_SELECT_SELL)->SetDisplayedPlane(ShouldShowSellButton(this->window_number) ? 0 : SZSP_NONE)) {
+			this->ReInit();
+			return;
+		}
+		this->DrawWidgets();
+	}
+
+	void OnClick([[maybe_unused]] Point pt, WidgetID widget, [[maybe_unused]] int click_count) override
+	{
+		if (widget != WID_CI_SELL) return;
+		if (GetInfrastructureSaleOffer(this->window_number).IsActive()) {
+			ShowBuyInfrastructureDialog(this->window_number);
+		} else {
+			ShowSellInfrastructureToolbar();
+		}
 	}
 
 	void UpdateRailRoadTypes()
@@ -1697,6 +1734,9 @@ struct CompanyInfrastructureWindow : Window
 	std::string GetWidgetString(WidgetID widget, StringID stringid) const override
 	{
 		switch (widget) {
+			case WID_CI_SELL:
+				return GetString(GetInfrastructureSaleOffer(this->window_number).IsActive() ? STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON : STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON);
+
 			case WID_CI_CAPTION:
 				return GetString(STR_COMPANY_INFRASTRUCTURE_VIEW_CAPTION, this->window_number);
 

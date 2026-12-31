@@ -113,3 +113,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Εμφά
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Εμφάνιση ρυθμίσεων ΤΝ
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Εμφάνιση ρυθμίσεων σενάριου παιχνιδιού
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Να επιτρέπεται η δημοπρασία υποδομών σε άλλες εταιρίες: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Αν ενεργοποιηθεί, οι εταιρίες σε παιχνίδια πολλών παικτών μπορούν να δημοπρατούν υποδομές στις άλλες εταιρίες, από το παράθυρο υποδομών της εταιρίας
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Να επιτρέπεται η δημοπρασία οχημάτων σε άλλες εταιρίες: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Αν ενεργοποιηθεί, οι εταιρίες σε παιχνίδια πολλών παικτών μπορούν να δημοπρατούν ομάδες οχημάτων στις άλλες εταιρίες, από τη λίστα οχημάτων. Η κοινή χρήση υποδομών πρέπει να είναι ενεργοποιημένη για αυτόν τον τύπο οχήματος
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Να επιτρέπεται στις εταιρίες να κάνουν προσφορές με δανεικά χρήματα: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Αν απενεργοποιηθεί, στις δημοπρασίες υποδομών οι εταιρίες μπορούν να προσφέρουν μόνο χρήματα που υπερβαίνουν το δάνειό τους
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Πώληση υποδομών
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Προβολή δημοπρασίας
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Δημοπρασία υποδομών στις άλλες εταιρίες, ή προβολή της τρέχουσας δημοπρασίας
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Πώληση υποδομών
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Σύρετε πάνω από μια περιοχή του χάρτη για να δημοπρατήσετε τους επιλεγμένους τύπους υποδομών. Οι σταθμοί πωλούνται μόνο αν βρίσκονται ολόκληροι στην περιοχή και όλοι οι τύποι τους είναι επιλεγμένοι. Ctrl+Κλικ για διαγώνια επιλογή
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Μπορεί να δημοπρατηθεί μόνο αν η κοινή χρήση υποδομών είναι ενεργοποιημένη για: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Θέλετε να δημοπρατήσετε αυτές τις υποδομές; Η εκτιμώμενη αξία τους είναι {CURRENCY_LONG}.{}{}{STRING}{}{}Κερδίζει η υψηλότερη προσφορά αν φτάσει την τιμή ασφαλείας. Τα προγράμματα σημάτων και οι περιορισμοί δρομολόγησης αφαιρούνται
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Εισάγετε την τιμή ασφαλείας
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Διάρκεια δημοπρασίας σε πραγματικά λεπτά (1 έως 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}Η {COMPANY} αγόρασε τις υποδομές σας για {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Η δημοπρασία υποδομών έληξε χωρίς προσφορές
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Η δημοπρασία έληξε χωρίς πώληση επειδή η υψηλότερη προσφορά ήταν κάτω από την τιμή ασφαλείας
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Οι υποδομές έχουν αλλάξει από την έναρξη της δημοπρασίας
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Η δημοπρασία ακυρώθηκε επειδή απενεργοποιήθηκε η κοινή χρήση υποδομών
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Ακύρωση δημοπρασίας
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Ακύρωση της δημοπρασίας. Αυτό είναι δυνατό μόνο όσο δεν υπάρχουν προσφορές
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Αποδοχή υψηλότερης προσφοράς
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Άμεση πώληση στον πλειοδότη, ακόμα κι αν η προσφορά είναι κάτω από την τιμή ασφαλείας
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}Η {COMPANY} δημοπρατεί υποδομές:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Τιμή ασφαλείας: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Υψηλότερη προσφορά: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Καμία προσφορά ακόμα
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Χρόνος που απομένει (πραγματικός χρόνος): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Προσφορά
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Κάντε μια προσφορά. Τα χρήματα αφαιρούνται αμέσως και επιστρέφονται αν άλλη εταιρία προσφέρει περισσότερα ή ακυρωθεί η πώληση. Προσφορές κάτω από την τιμή ασφαλείας κερδίζουν μόνο αν τις αποδεχτεί ο πωλητής
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Εισάγετε την προσφορά σας
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Αγοράσατε υποδομές από την {COMPANY} για {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Κεντράρισμα της κύριας προβολής στις υποδομές. Ctrl+Κλικ για νέο παράθυρο προβολής στην τοποθεσία
+
+STR_SELL_VEHICLES_BUTTON                                        :Δημοπρασία οχημάτων
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Θέλετε να δημοπρατήσετε αυτή την ομάδα οχημάτων; Η εκτιμώμενη αξία της είναι {CURRENCY_LONG}.{}{}{STRING}{}{}Κερδίζει η υψηλότερη προσφορά αν φτάσει την τιμή ασφαλείας. Οι κοινές εντολές με τα άλλα οχήματά σας αντιγράφονται και τα οχήματα αφαιρούνται από τα slot σας
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}Η {COMPANY} αγόρασε τα οχήματά σας για {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Η δημοπρασία οχημάτων έληξε χωρίς προσφορές
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Η ομάδα οχημάτων έχει αλλάξει από την έναρξη της δημοπρασίας
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}Η {COMPANY} δημοπρατεί μια ομάδα τρένων:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}Η {COMPANY} δημοπρατεί μια ομάδα οχημάτων δρόμου:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}Η {COMPANY} δημοπρατεί μια ομάδα πλοίων:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}Η {COMPANY} δημοπρατεί μια ομάδα αεροσκαφών:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Σύνολο οχημάτων: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Προβολή ενεργών δημοπρασιών
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Ενεργές δημοπρασίες
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :Η {COMPANY} δημοπρατεί υποδομές
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :Η {COMPANY} δημοπρατεί μια ομάδα τρένων: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :Η {COMPANY} δημοπρατεί μια ομάδα οχημάτων δρόμου: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :Η {COMPANY} δημοπρατεί μια ομάδα πλοίων: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :Η {COMPANY} δημοπρατεί μια ομάδα αεροσκαφών: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Δημοπρασία!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}Η {STRING} δημοπρατεί υποδομές
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}Η {STRING} δημοπρατεί μια ομάδα τρένων:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}Η {STRING} δημοπρατεί μια ομάδα οχημάτων δρόμου:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}Η {STRING} δημοπρατεί μια ομάδα πλοίων:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}Η {STRING} δημοπρατεί μια ομάδα αεροσκαφών:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}Η {STRING} αγόρασε υποδομές από την {STRING} για {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}Η {STRING} αγόρασε μια ομάδα οχημάτων από την {STRING} για {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Αγοράσατε οχήματα από την {COMPANY} για {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Προβολή των οχημάτων
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Αδύνατη η δημοπρασία υποδομών...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Αδύνατη η προσφορά για υποδομές...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Αδύνατη η δημοπρασία οχημάτων...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Αδύνατη η προσφορά για οχήματα...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... δεν υπάρχουν οχήματα σε αυτή την ομάδα
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Αδύνατη η ακύρωση της δημοπρασίας...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... μια εταιρία έχει ήδη κάνει προσφορά
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Αδύνατη η αποδοχή της προσφοράς...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... αυτή η προσφορά δεν είναι πλέον διαθέσιμη
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... διαθέσιμο μόνο σε παιχνίδι πολλών παικτών
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... η προηγούμενη δημοπρασία σας δεν έχει λήξει ακόμα
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... η κοινή χρήση υποδομών δεν είναι ενεργοποιημένη για τους επιλεγμένους τύπους
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... δεν έχετε υποδομές των επιλεγμένων τύπων σε αυτήν την περιοχή
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... δεν υπάρχουν άλλες εταιρίες που να μπορούν να κάνουν προσφορά
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... αυτή η δημοπρασία έχει λήξει
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... η προσφορά πρέπει να είναι τουλάχιστον {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... δεν μπορείτε να κάνετε προσφορά με δανεικά χρήματα

@@ -119,3 +119,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}NewGRF a
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Yapay Zeka ayarlarını göster
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Oyun skripti (betiği) ayarlarını aç
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Altyapının diğer şirketlere açık artırmayla satılmasına izin ver: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Etkinleştirilirse, çok oyunculu oyunlarda şirketler, şirket altyapı penceresinden diğer şirketlere açık artırmayla altyapı satabilir
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Araçların diğer şirketlere açık artırmayla satılmasına izin ver: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Etkinleştirilirse, çok oyunculu oyunlarda şirketler araç listesinden diğer şirketlere açık artırmayla araç grupları satabilir. O araç türü için altyapı paylaşımı etkin olmalıdır
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Şirketlerin borç parayla teklif vermesine izin ver: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Devre dışıysa, şirketler altyapı açık artırmalarında yalnızca kredilerini aşan parayla teklif verebilir
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Altyapı sat
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Açık artırmayı göster
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Diğer şirketlere açık artırmayla altyapı sat veya mevcut açık artırmayı göster
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Altyapı sat
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Seçili altyapı türlerini açık artırmaya çıkarmak için haritada bir alan sürükleyin. İstasyonlar yalnızca tamamı alanın içindeyse ve tüm türleri seçiliyse satılır. Ctrl+Sol tık+fareyi sürüklemek bir alanı köşeden köşeye seçer
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Yalnızca altyapı paylaşımı şunun için etkinse açık artırmaya çıkarılabilir: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Bu altyapı açık artırmaya çıkarılsın mı? Tahmini değeri {CURRENCY_LONG}.{}{}{STRING}{}{}Taban fiyata ulaşırsa en yüksek teklif kazanır. Sinyal programları ve güzergah kısıtlamaları kaldırılır
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Taban fiyatı girin
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Gerçek dakika cinsinden açık artırma süresi (1-10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} altyapınızı {CURRENCY_LONG} karşılığında satın aldı
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Altyapı açık artırması teklif gelmeden sona erdi
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}En yüksek teklif taban fiyatın altında olduğu için açık artırma satış olmadan sona erdi
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Altyapı, açık artırma başladığından beri değişti
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Altyapı paylaşımı devre dışı bırakıldığı için açık artırma iptal edildi
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Açık artırmayı iptal et
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Açık artırmayı iptal et. Bu yalnızca hiç teklif yokken mümkündür
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}En yüksek teklifi kabul et
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Teklif taban fiyatın altında olsa bile en yüksek teklifi verene hemen sat
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} açık artırmayla altyapı satıyor:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Taban fiyat: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}En yüksek teklif: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Henüz teklif yok
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Kalan süre (gerçek zaman): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Teklif ver
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Teklif ver. Para hemen alınır; başka bir şirket daha fazla verirse veya satış iptal edilirse iade edilir. Taban fiyatın altındaki teklifler yalnızca satıcı kabul ederse kazanır
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Teklifinizi girin
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}{COMPANY} şirketinden {CURRENCY_LONG} karşılığında altyapı satın aldınız
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Ana görünümü altyapıya ortala. Ctrl+Tıklama konumda yeni bir görünüm açar
+
+STR_SELL_VEHICLES_BUTTON                                        :Açık artırmaya çıkar
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Bu araç grubu açık artırmaya çıkarılsın mı? Tahmini değeri {CURRENCY_LONG}.{}{}{STRING}{}{}Taban fiyata ulaşırsa en yüksek teklif kazanır. Diğer araçlarınızla paylaşılan talimatlar kopyalanır ve araçlar slotlarınızdan çıkarılır
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} araçlarınızı {CURRENCY_LONG} karşılığında satın aldı
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Araç açık artırması teklif gelmeden sona erdi
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Araç grubu, açık artırma başladığından beri değişti
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} açık artırmayla bir tren grubu satıyor:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} açık artırmayla bir karayolu aracı grubu satıyor:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} açık artırmayla bir gemi grubu satıyor:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} açık artırmayla bir uçak grubu satıyor:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Toplam araç: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Etkin açık artırmaları göster
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Etkin açık artırmalar
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} açık artırmayla altyapı satıyor
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} açık artırmayla bir tren grubu satıyor: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} açık artırmayla bir karayolu aracı grubu satıyor: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} açık artırmayla bir gemi grubu satıyor: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} açık artırmayla bir uçak grubu satıyor: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Açık artırma!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} açık artırmayla altyapı satıyor
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} açık artırmayla bir tren grubu satıyor:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} açık artırmayla bir karayolu aracı grubu satıyor:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} açık artırmayla bir gemi grubu satıyor:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} açık artırmayla bir uçak grubu satıyor:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING}, {STRING} şirketinden {CURRENCY_LONG} karşılığında altyapı satın aldı!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING}, {STRING} şirketinden {CURRENCY_LONG} karşılığında bir araç grubu satın aldı:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}{COMPANY} şirketinden {CURRENCY_LONG} karşılığında araç satın aldınız
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Araçları görüntüle
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Altyapı açık artırmaya çıkarılamıyor...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Altyapı için teklif verilemiyor...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Araçlar açık artırmaya çıkarılamıyor...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Araçlar için teklif verilemiyor...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... bu grupta araç yok
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Açık artırma iptal edilemiyor...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... bir şirket zaten teklif verdi
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Teklif kabul edilemiyor...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... bu teklif artık mevcut değil
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... yalnızca çok oyunculu modda kullanılabilir
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... önceki açık artırmanız henüz bitmedi
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... altyapı paylaşımı seçili türler için etkin değil
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... bu alanda seçili türlerde altyapınız yok
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... teklif verebilecek başka şirket yok
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... bu açık artırma sona erdi
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... teklif en az {CURRENCY_LONG} olmalı
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... borç parayla teklif veremezsiniz

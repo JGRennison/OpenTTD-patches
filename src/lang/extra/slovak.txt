@@ -118,3 +118,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Otvoriť
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Otvoriť nastavenia AI
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Otvoriť nastavenia skriptu
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Povoliť dražbu infraštruktúry ostatným spoločnostiam: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Ak je zapnuté, spoločnosti v hre viacerých hráčov môžu dražiť infraštruktúru ostatným spoločnostiam z okna infraštruktúry spoločnosti
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Povoliť dražbu vozidiel ostatným spoločnostiam: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Ak je zapnuté, spoločnosti v hre viacerých hráčov môžu dražiť skupiny vozidiel ostatným spoločnostiam zo zoznamu vozidiel. Pre daný druh vozidiel musí byť zapnuté zdieľanie infraštruktúry
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Povoliť spoločnostiam prihadzovať s požičanými peniazmi: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Ak je vypnuté, spoločnosti môžu v dražbách infraštruktúry ponúkať len peniaze presahujúce ich pôžičku
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Predať infraštruktúru
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Zobraziť dražbu
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Dražiť infraštruktúru ostatným spoločnostiam alebo zobraziť prebiehajúcu dražbu
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Predať infraštruktúru
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Potiahnutím cez oblasť mapy vydražíte vybrané druhy infraštruktúry. Stanice sa predajú, len ak je celá stanica v oblasti a všetky jej druhy sú vybrané. Ctrl+Klik+Ťah myšou označí oblasť diagonálne
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Možno dražiť, len ak je zdieľanie infraštruktúry zapnuté pre: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Chcete dražiť túto infraštruktúru? Jej odhadovaná hodnota je {CURRENCY_LONG}.{}{}{STRING}{}{}Vyhráva najvyššia ponuka, ak dosiahne vyvolávaciu cenu. Programy návestidiel a obmedzenia trás budú odstránené
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Zadajte vyvolávaciu cenu
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Dĺžka dražby v skutočných minútach (1 až 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} kúpila vašu infraštruktúru za {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Dražba infraštruktúry sa skončila bez ponúk
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Dražba sa skončila bez predaja, pretože najvyššia ponuka bola nižšia ako vyvolávacia cena
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infraštruktúra sa od začiatku dražby zmenila
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Dražba bola zrušená, pretože zdieľanie infraštruktúry bolo vypnuté
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Zrušiť dražbu
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Zrušiť dražbu. To je možné, len kým nie sú žiadne ponuky
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Prijať najvyššiu ponuku
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Okamžite predať tomu, kto ponúkol najviac, aj keď je ponuka nižšia ako vyvolávacia cena
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} draží infraštruktúru:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Vyvolávacia cena: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Najvyššia ponuka: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Zatiaľ žiadne ponuky
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Zostávajúci čas (skutočný čas): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Prihodiť
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Urobiť ponuku. Peniaze sa strhnú ihneď a vrátia sa, ak iná spoločnosť ponúkne viac alebo je predaj zrušený. Ponuky pod vyvolávacou cenou vyhrajú, len ak ich predávajúci prijme
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Zadajte svoju ponuku
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Kúpili ste infraštruktúru od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Vycentrovať hlavný pohľad na infraštruktúru. Ctrl+klik otvorí nový pohľad na toto miesto
+
+STR_SELL_VEHICLES_BUTTON                                        :Dražiť vozidlá
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Chcete dražiť túto skupinu vozidiel? Jej odhadovaná hodnota je {CURRENCY_LONG}.{}{}{STRING}{}{}Vyhráva najvyššia ponuka, ak dosiahne vyvolávaciu cenu. Príkazy zdieľané s vašimi ostatnými vozidlami sa skopírujú a vozidlá sa odstránia z vašich slotov
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} kúpila vaše vozidlá za {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Dražba vozidiel sa skončila bez ponúk
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Skupina vozidiel sa od začiatku dražby zmenila
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} draží skupinu vlakov:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} draží skupinu cestných vozidiel:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} draží skupinu lodí:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} draží skupinu lietadiel:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Vozidiel spolu: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Zobraziť prebiehajúce dražby
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Prebiehajúce dražby
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} draží infraštruktúru
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} draží skupinu vlakov: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} draží skupinu cestných vozidiel: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} draží skupinu lodí: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} draží skupinu lietadiel: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Dražba!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} draží infraštruktúru
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} draží skupinu vlakov:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} draží skupinu cestných vozidiel:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} draží skupinu lodí:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} draží skupinu lietadiel:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} kúpila infraštruktúru od {STRING} za {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} kúpila skupinu vozidiel od {STRING} za {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Kúpili ste vozidlá od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Zobraziť vozidlá
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nie je možné dražiť infraštruktúru...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nie je možné prihadzovať na infraštruktúru...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nie je možné dražiť vozidlá...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nie je možné prihadzovať na vozidlá...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... v tejto skupine nie sú žiadne vozidlá
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Nie je možné zrušiť dražbu...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... niektorá spoločnosť už urobila ponuku
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Nie je možné prijať ponuku...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... táto ponuka už nie je k dispozícii
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... dostupné iba v hre viacerých hráčov
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... vaša predchádzajúca dražba sa ešte neskončila
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... zdieľanie infraštruktúry nie je zapnuté pre vybrané druhy
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... v tejto oblasti nevlastníte infraštruktúru vybraných druhov
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nie sú žiadne iné spoločnosti, ktoré by mohli prihadzovať
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... táto dražba sa skončila
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ponuka musí byť aspoň {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... nemôžete prihadzovať s požičanými peniazmi

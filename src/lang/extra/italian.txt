@@ -119,3 +119,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Apre le 
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Apri impostazioni IA
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Apre le impostazioni dello script di gioco
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permetti di mettere all'asta infrastrutture per le altre compagnie: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Se abilitato, le compagnie nelle partite multigiocatore possono mettere all'asta infrastrutture dalla finestra delle infrastrutture della compagnia
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permetti di mettere all'asta veicoli per le altre compagnie: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Se abilitato, le compagnie nelle partite multigiocatore possono mettere all'asta gruppi di veicoli dalla lista dei veicoli. La condivisione delle infrastrutture deve essere abilitata per quel tipo di veicolo
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permetti alle compagnie di fare offerte con denaro preso in prestito: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Se disabilitato, nelle aste di infrastrutture le compagnie possono offrire solo il denaro che eccede il loro prestito
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vendi infrastrutture
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Vedi asta
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Mette all'asta infrastrutture per le altre compagnie, o mostra l'asta in corso
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vendi infrastrutture
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Trascinare su un'area della mappa per mettere all'asta i tipi di infrastruttura selezionati. Le stazioni sono vendute solo se interamente nell'area e se tutti i loro tipi sono selezionati. Ctrl+Clic+trascinamento per selezionare l'area in diagonale
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Può essere messo all'asta solo se la condivisione delle infrastrutture è abilitata per: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Mettere all'asta queste infrastrutture? Il valore stimato è {CURRENCY_LONG}.{}{}{STRING}{}{}Vince l'offerta più alta se raggiunge il prezzo di riserva. I programmi dei segnali e le restrizioni di percorso vengono rimossi
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Inserire il prezzo di riserva
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Durata dell'asta in minuti reali (da 1 a 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} ha acquistato le tue infrastrutture per {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}L'asta delle infrastrutture è terminata senza offerte
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}L'asta è terminata senza vendita perché l'offerta più alta era inferiore al prezzo di riserva
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Le infrastrutture sono cambiate dall'inizio dell'asta
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}L'asta è stata annullata perché la condivisione delle infrastrutture è stata disabilitata
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Annulla asta
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Annulla l'asta. Possibile solo finché non ci sono offerte
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Accetta l'offerta più alta
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vendi subito al miglior offerente, anche se l'offerta è inferiore al prezzo di riserva
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} mette all'asta infrastrutture:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Prezzo di riserva: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Offerta più alta: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Ancora nessuna offerta
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Tempo rimanente (tempo reale): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Offri
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Fa un'offerta. Il denaro viene prelevato subito e restituito se un'altra compagnia offre di più o se la vendita è annullata. Le offerte inferiori al prezzo di riserva vincono solo se il venditore le accetta
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Inserire la propria offerta
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Hai acquistato infrastrutture da {COMPANY} per {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centra la vista principale sulle infrastrutture. Ctrl+clic per aprire una nuova mini visuale
+
+STR_SELL_VEHICLES_BUTTON                                        :Metti all'asta
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Mettere all'asta questo gruppo di veicoli? Il valore stimato è {CURRENCY_LONG}.{}{}{STRING}{}{}Vince l'offerta più alta se raggiunge il prezzo di riserva. Gli ordini condivisi con altri tuoi veicoli vengono copiati e i veicoli vengono rimossi dai tuoi slot
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} ha acquistato i tuoi veicoli per {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}L'asta dei veicoli è terminata senza offerte
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Il gruppo di veicoli è cambiato dall'inizio dell'asta
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} mette all'asta un gruppo di treni:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} mette all'asta un gruppo di automezzi:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} mette all'asta un gruppo di navi:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} mette all'asta un gruppo di aeromobili:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Veicoli totali: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Mostra aste in corso
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aste in corso
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} mette all'asta infrastrutture
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} mette all'asta un gruppo di treni: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} mette all'asta un gruppo di automezzi: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} mette all'asta un gruppo di navi: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} mette all'asta un gruppo di aeromobili: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Asta!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} mette all'asta infrastrutture
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} mette all'asta un gruppo di treni:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} mette all'asta un gruppo di automezzi:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} mette all'asta un gruppo di navi:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} mette all'asta un gruppo di aeromobili:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} ha acquistato infrastrutture da {STRING} per {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} ha acquistato un gruppo di veicoli da {STRING} per {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Hai acquistato veicoli da {COMPANY} per {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Visualizza i veicoli
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Impossibile mettere all'asta le infrastrutture...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Impossibile fare un'offerta per le infrastrutture...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Impossibile mettere all'asta i veicoli...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Impossibile fare un'offerta per i veicoli...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... non ci sono veicoli in questo gruppo
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Impossibile annullare l'asta...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... una compagnia ha già fatto un'offerta
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Impossibile accettare l'offerta...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... questa offerta non è più disponibile
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... disponibile solo in multigiocatore
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... la tua asta precedente non è ancora terminata
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... la condivisione delle infrastrutture non è abilitata per i tipi selezionati
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... non possiedi infrastrutture dei tipi selezionati in quest'area
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... non ci sono altre compagnie che possano fare offerte
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... quest'asta è terminata
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... l'offerta deve essere di almeno {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... non puoi fare offerte con denaro preso in prestito

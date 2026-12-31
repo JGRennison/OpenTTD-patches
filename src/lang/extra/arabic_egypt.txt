@@ -99,3 +99,84 @@ STR_INTRO_AI_SETTINGS                                           :{BLACK}اعدا
 STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}عرض إعدادات اﻹضافات
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK} اعدادات الOpen AI
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :السماح ببيع البنية التحتية للشركات الأخرى بالمزاد: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :عند التفعيل، يمكن للشركات في اللعب الجماعي بيع البنية التحتية للشركات الأخرى بالمزاد من نافذة البنية التحتية للشركة
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :السماح ببيع المركبات للشركات الأخرى بالمزاد: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :عند التفعيل، يمكن للشركات في اللعب الجماعي بيع مجموعات المركبات للشركات الأخرى بالمزاد من قائمة المركبات. يجب تفعيل مشاركة البنية التحتية لهذا النوع من المركبات
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :السماح للشركات بالمزايدة بأموال مقترضة: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :عند التعطيل، يمكن للشركات في مزادات البنية التحتية المزايدة فقط بالمال الذي يزيد عن قرضها
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}بيع البنية التحتية
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :عرض المزاد
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}بيع البنية التحتية بالمزاد للشركات الأخرى، أو عرض المزاد الحالي
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}بيع البنية التحتية
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}اسحب فوق منطقة من الخريطة لعرض أنواع البنية التحتية المختارة في المزاد. تباع المحطات فقط إذا كانت المحطة كلها داخل المنطقة وكانت جميع أنواعها مختارة. اضغط Ctrl مع السحب لاختيار المنطقة قطريا
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}يمكن بيعها بالمزاد فقط إذا كانت مشاركة البنية التحتية مفعلة لـ: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}هل تريد عرض هذه البنية التحتية في المزاد؟ قيمتها التقديرية {CURRENCY_LONG}.{}{}{STRING}{}{}يفوز أعلى عرض إذا بلغ السعر الأدنى. تزال برامج الإشارات وقيود المسارات
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}أدخل السعر الأدنى
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}مدة المزاد بالدقائق الحقيقية (من 1 إلى 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}اشترت {COMPANY} بنيتك التحتية مقابل {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}انتهى مزاد البنية التحتية بدون أي عروض
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}انتهى المزاد دون بيع لأن أعلى عرض كان أقل من السعر الأدنى
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}تغيرت البنية التحتية منذ بدء المزاد
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}ألغي المزاد لأن مشاركة البنية التحتية عطلت
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}إلغاء المزاد
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}إلغاء المزاد. هذا ممكن فقط ما دامت لا توجد عروض
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}قبول أعلى عرض
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}البيع فورا لصاحب أعلى عرض، حتى لو كان العرض أقل من السعر الأدنى
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} تعرض بنية تحتية في المزاد:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}السعر الأدنى: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}أعلى عرض: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}لا توجد عروض بعد
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}الوقت المتبقي (الوقت الحقيقي): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}زايد
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}قدم عرضا. يخصم المال فورا، ويعاد إذا قدمت شركة أخرى عرضا أعلى أو ألغي البيع. العروض الأقل من السعر الأدنى تفوز فقط إذا قبلها البائع
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}أدخل عرضك
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}اشتريت بنية تحتية من {COMPANY} مقابل {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}توسيط الشاشة الرئيسية على البنية التحتية. اضغط Ctrl+نقر لفتح شاشة عرض جديدة للموقع
+
+STR_SELL_VEHICLES_BUTTON                                        :بيع بالمزاد
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}هل تريد عرض مجموعة المركبات هذه في المزاد؟ قيمتها التقديرية {CURRENCY_LONG}.{}{}{STRING}{}{}يفوز أعلى عرض إذا بلغ السعر الأدنى. تنسخ الأوامر المشتركة مع مركباتك الأخرى، وتزال المركبات من خاناتك
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}اشترت {COMPANY} مركباتك مقابل {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}انتهى مزاد المركبات بدون أي عروض
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}تغيرت مجموعة المركبات منذ بدء المزاد
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} تعرض مجموعة قطارات في المزاد:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} تعرض مجموعة عربات طرق في المزاد:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} تعرض مجموعة سفن في المزاد:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} تعرض مجموعة طائرات في المزاد:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :إجمالي المركبات: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :عرض المزادات الجارية
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}المزادات الجارية
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} تعرض بنية تحتية في المزاد
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} تعرض مجموعة قطارات في المزاد: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} تعرض مجموعة عربات طرق في المزاد: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} تعرض مجموعة سفن في المزاد: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} تعرض مجموعة طائرات في المزاد: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}مزاد!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} تعرض بنية تحتية في المزاد
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} تعرض مجموعة قطارات في المزاد:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} تعرض مجموعة عربات طرق في المزاد:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} تعرض مجموعة سفن في المزاد:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} تعرض مجموعة طائرات في المزاد:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}اشترت {STRING} بنية تحتية من {STRING} مقابل {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}اشترت {STRING} مجموعة مركبات من {STRING} مقابل {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}اشتريت مركبات من {COMPANY} مقابل {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}عرض المركبات
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}لا يمكن عرض البنية التحتية في المزاد...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}لا يمكن المزايدة على البنية التحتية...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}لا يمكن عرض المركبات في المزاد...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}لا يمكن المزايدة على المركبات...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... لا توجد مركبات في هذه المجموعة
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}لا يمكن إلغاء المزاد...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... قدمت إحدى الشركات عرضا بالفعل
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}لا يمكن قبول العرض...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... هذا العرض لم يعد متاحا
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... متاح في اللعب الجماعي فقط
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... لم ينته مزادك السابق بعد
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... مشاركة البنية التحتية غير مفعلة للأنواع المختارة
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... لا تملك بنية تحتية من الأنواع المختارة في هذه المنطقة
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... لا توجد شركات أخرى يمكنها المزايدة
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... انتهى هذا المزاد
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... يجب ألا يقل العرض عن {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... لا يمكنك المزايدة بأموال مقترضة

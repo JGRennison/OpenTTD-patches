@@ -103,3 +103,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Отва
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Отворете ИИ настройки
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Отворете настройките на игровия скрипт
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Разрешаване на търг за инфраструктура с други компании: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Ако е включено, компаниите в мрежова игра могат да предлагат инфраструктура на търг на другите компании от прозореца за инфраструктура на компанията
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Разрешаване на търг за превозни средства с други компании: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Ако е включено, компаниите в мрежова игра могат да предлагат групи превозни средства на търг на другите компании от списъка с превозни средства. Споделянето на инфраструктура трябва да е включено за този вид превозни средства
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Разрешаване на компаниите да наддават със заети пари: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Ако е изключено, на търговете за инфраструктура компаниите могат да наддават само с парите над размера на заема си
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Продажба на инфраструктура
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Преглед на търга
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Предлагане на инфраструктура на търг на другите компании или преглед на текущия търг
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Продажба на инфраструктура
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Изтеглете върху област от картата, за да предложите на търг избраните видове инфраструктура. Станциите се продават само ако цялата станция е в областта и всичките ѝ видове са избрани. Ctrl+Click за маркиране по диагонал
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Може да се предложи на търг само ако споделянето на инфраструктура е включено за: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Да се предложи ли тази инфраструктура на търг? Приблизителната ѝ стойност е {CURRENCY_LONG}.{}{}{STRING}{}{}Печели най-високата оферта, ако достигне минималната цена. Програмите на сигналите и ограниченията на маршрутите се премахват
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Въведете минималната цена
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Продължителност на търга в реални минути (от 1 до 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} купи вашата инфраструктура за {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Търгът за инфраструктура приключи без оферти
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Търгът приключи без продажба, защото най-високата оферта беше под минималната цена
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Инфраструктурата е променена от началото на търга
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Търгът беше отменен, защото споделянето на инфраструктура беше изключено
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Отмяна на търга
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Отмяна на търга. Това е възможно само докато няма оферти
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Приемане на най-високата оферта
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Незабавна продажба на предложилия най-много, дори ако офертата е под минималната цена
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} предлага на търг инфраструктура:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Минимална цена: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Най-висока оферта: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Още няма оферти
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Оставащо време (реално време): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Наддаване
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Направете оферта. Парите се вземат веднага и се връщат, ако друга компания предложи повече или продажбата бъде отменена. Оферти под минималната цена печелят само ако продавачът ги приеме
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Въведете вашата оферта
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Купихте инфраструктура от {COMPANY} за {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Центриране на главния изглед върху инфраструктурата. Ctrl+щракване отваря нов изглед към мястото
+
+STR_SELL_VEHICLES_BUTTON                                        :Продажба на търг
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Да се предложи ли тази група превозни средства на търг? Приблизителната ѝ стойност е {CURRENCY_LONG}.{}{}{STRING}{}{}Печели най-високата оферта, ако достигне минималната цена. Заповедите, споделени с другите ви превозни средства, се копират, а превозните средства се премахват от вашите слотове
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} купи вашите превозни средства за {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Търгът за превозни средства приключи без оферти
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Групата превозни средства е променена от началото на търга
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} предлага на търг група влакове:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} предлага на търг група автомобили:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} предлага на търг група кораби:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} предлага на търг група самолети:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Общо превозни средства: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Преглед на активните търгове
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Активни търгове
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} предлага на търг инфраструктура
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} предлага на търг група влакове: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} предлага на търг група автомобили: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} предлага на търг група кораби: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} предлага на търг група самолети: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Търг!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} предлага на търг инфраструктура
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} предлага на търг група влакове:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} предлага на търг група автомобили:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} предлага на търг група кораби:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} предлага на търг група самолети:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} купи инфраструктура от {STRING} за {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} купи група превозни средства от {STRING} за {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Купихте превозни средства от {COMPANY} за {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Преглед на превозните средства
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Инфраструктурата не може да се предложи на търг...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Не може да се наддава за инфраструктура...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Превозните средства не могат да се предложат на търг...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Не може да се наддава за превозни средства...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... в тази група няма превозни средства
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Търгът не може да се отмени...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... компания вече е направила оферта
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Офертата не може да се приеме...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... тази оферта вече не е налична
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... достъпно само в мрежова игра
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... предишният ви търг още не е приключил
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... споделянето на инфраструктура не е включено за избраните видове
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... не притежавате инфраструктура от избраните видове в тази област
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... няма други компании, които могат да наддават
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... този търг приключи
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... офертата трябва да е поне {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... не можете да наддавате със заети пари

@@ -116,3 +116,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Abrir co
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Abrir configuración de IA
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Abrir configuración de script de juego
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permitir subastar infraestructura a otras empresas: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Si se activa, las empresas en partidas multijugador pueden subastar infraestructura a las demás empresas desde la ventana de infraestructura de la empresa
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permitir subastar vehículos a otras empresas: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Si se activa, las empresas en partidas multijugador pueden subastar grupos de vehículos a las demás empresas desde la lista de vehículos. La infraestructura compartida debe estar activada para ese tipo de vehículo
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permitir a las empresas pujar con dinero prestado: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Si se desactiva, las empresas solo pueden pujar en subastas de infraestructura con el dinero que supere su préstamo
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vender infraestructura
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Ver subasta
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Subastar infraestructura a las demás empresas, o ver la subasta actual
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vender infraestructura
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Arrastrar sobre una zona del mapa para subastar los tipos de infraestructura seleccionados. Las estaciones solo se venden si están enteras en la zona y todos sus tipos están seleccionados. Ctrl selecciona un área en diagonal
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Solo se puede subastar si la infraestructura compartida está activada para: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}¿Quieres subastar esta infraestructura? Su valor estimado es de {CURRENCY_LONG}.{}{}{STRING}{}{}Gana la puja más alta si alcanza el precio de reserva. Se eliminan los programas de señales y las restricciones de ruta
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Introducir el precio de reserva
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Duración de la subasta en minutos reales (1 a 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} ha comprado tu infraestructura por {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}La subasta de infraestructura terminó sin pujas
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}La subasta terminó sin venta porque la puja más alta era inferior al precio de reserva
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}La infraestructura ha cambiado desde que empezó la subasta
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}La subasta se canceló porque se desactivó la infraestructura compartida
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Cancelar subasta
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Cancelar la subasta. Solo es posible mientras no haya pujas
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Aceptar la puja más alta
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vender de inmediato al mejor postor, aunque la puja sea inferior al precio de reserva
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} subasta infraestructura:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Precio de reserva: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Puja más alta: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Aún no hay pujas
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Tiempo restante (tiempo real): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Pujar
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Hacer una puja. El dinero se cobra de inmediato y se devuelve si otra empresa puja más o se cancela la venta. Las pujas inferiores al precio de reserva solo ganan si el vendedor las acepta
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Introducir tu puja
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Has comprado infraestructura de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centrar la vista principal en la infraestructura. Ctrl+Clic para abrir una nueva vista en su ubicación
+
+STR_SELL_VEHICLES_BUTTON                                        :Subastar vehículos
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}¿Quieres subastar este grupo de vehículos? Su valor estimado es de {CURRENCY_LONG}.{}{}{STRING}{}{}Gana la puja más alta si alcanza el precio de reserva. Las órdenes compartidas con tus otros vehículos se copian y los vehículos se retiran de tus slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} ha comprado tus vehículos por {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}La subasta de vehículos terminó sin pujas
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}El grupo de vehículos ha cambiado desde que empezó la subasta
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} subasta un grupo de trenes:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} subasta un grupo de vehículos de carretera:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} subasta un grupo de barcos:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} subasta un grupo de aeronaves:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total de vehículos: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Ver subastas activas
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Subastas activas
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} subasta infraestructura
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} subasta un grupo de trenes: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} subasta un grupo de vehículos de carretera: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} subasta un grupo de barcos: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} subasta un grupo de aeronaves: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}¡Subasta!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} subasta infraestructura
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} subasta un grupo de trenes:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} subasta un grupo de vehículos de carretera:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} subasta un grupo de barcos:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} subasta un grupo de aeronaves:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}¡{STRING} ha comprado infraestructura de {STRING} por {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} ha comprado un grupo de vehículos de {STRING} por {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Has comprado vehículos de {COMPANY} por {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Ver los vehículos
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}No se puede subastar infraestructura...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}No se puede pujar por infraestructura...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}No se pueden subastar vehículos...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}No se puede pujar por vehículos...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... no hay vehículos en este grupo
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}No se puede cancelar la subasta...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... una empresa ya ha pujado
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}No se puede aceptar la puja...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... esta puja ya no está disponible
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... solo disponible en multijugador
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... tu subasta anterior aún no ha terminado
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... la infraestructura compartida no está activada para los tipos seleccionados
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... no posees infraestructura de los tipos seleccionados en esta zona
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... no hay otras empresas que puedan pujar
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... esta subasta ha terminado
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... la puja debe ser de al menos {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... no puedes pujar con dinero prestado

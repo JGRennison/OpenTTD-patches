@@ -151,3 +151,5 @@ STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD 
 
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE                           :Linear maintenance growth: {STRING}
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE_HELPTEXT                  :When enabled, infrastructure maintenance costs grow linearly rather than polynomially
+
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Center the main view on the infrastructure. Ctrl+Click to open a new viewport on its location

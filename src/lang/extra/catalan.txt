@@ -119,3 +119,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Obre la 
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Obre la finestra d'opcions d'IA.
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Obre la finestra de configuració de l'script de partida.
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permet subhastar infraestructura a altres companyies: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Si s'activa, les companyies en partides multijugador poden subhastar infraestructura a les altres companyies des de la finestra d'infraestructura de la companyia
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permet subhastar vehicles a altres companyies: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Si s'activa, les companyies en partides multijugador poden subhastar grups de vehicles a les altres companyies des de la llista de vehicles. La infraestructura compartida ha d'estar activada per a aquest tipus de vehicle
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permet que les companyies facin ofertes amb diners prestats: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Si es desactiva, a les subhastes d'infraestructura les companyies només poden oferir els diners que superin el seu préstec
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Ven infraestructura
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Mostra la subhasta
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Subhasta infraestructura a les altres companyies, o mostra la subhasta actual
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Ven infraestructura
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Arrossega sobre una àrea del mapa per subhastar els tipus d'infraestructura seleccionats. Les estacions només es venen si són senceres dins l'àrea i tots els seus tipus estan seleccionats. Amb Ctrl+clic+arrossega, es seleccionarà l'àrea en diagonal
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Només es pot subhastar si la infraestructura compartida està activada per a: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Vols subhastar aquesta infraestructura? El valor estimat és de {CURRENCY_LONG}.{}{}{STRING}{}{}Guanya l'oferta més alta si arriba al preu de reserva. S'eliminen els programes de senyals i les restriccions de ruta
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Introdueix el preu de reserva
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Durada de la subhasta en minuts reals (1 a 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} ha comprat la teva infraestructura per {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}La subhasta d'infraestructura ha acabat sense ofertes
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}La subhasta ha acabat sense venda perquè l'oferta més alta era inferior al preu de reserva
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}La infraestructura ha canviat des que va començar la subhasta
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}La subhasta s'ha cancel·lat perquè s'ha desactivat la infraestructura compartida
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Cancel·la la subhasta
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Cancel·la la subhasta. Només és possible mentre no hi hagi ofertes
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Accepta l'oferta més alta
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Ven immediatament al millor postor, encara que l'oferta sigui inferior al preu de reserva
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} subhasta infraestructura:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Preu de reserva: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Oferta més alta: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Encara no hi ha ofertes
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Temps restant (temps real): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Oferta
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Fes una oferta. Els diners es cobren immediatament i es retornen si una altra companyia n'ofereix més o es cancel·la la venda. Les ofertes inferiors al preu de reserva només guanyen si el venedor les accepta
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Introdueix la teva oferta
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Has comprat infraestructura de {COMPANY} per {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centra la vista principal en la infraestructura. Ctrl+Clic per obrir una nova vista a la seva ubicació
+
+STR_SELL_VEHICLES_BUTTON                                        :Subhasta vehicles
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Vols subhastar aquest grup de vehicles? El valor estimat és de {CURRENCY_LONG}.{}{}{STRING}{}{}Guanya l'oferta més alta si arriba al preu de reserva. Les ordres compartides amb els teus altres vehicles es copien i els vehicles es treuen dels teus slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} ha comprat els teus vehicles per {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}La subhasta de vehicles ha acabat sense ofertes
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}El grup de vehicles ha canviat des que va començar la subhasta
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} subhasta un grup de trens:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} subhasta un grup de vehicles de carretera:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} subhasta un grup de vaixells:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} subhasta un grup d'aeronaus:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total de vehicles: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Mostra les subhastes actives
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Subhastes actives
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} subhasta infraestructura
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} subhasta un grup de trens: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} subhasta un grup de vehicles de carretera: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} subhasta un grup de vaixells: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} subhasta un grup d'aeronaus: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Subhasta!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} subhasta infraestructura
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} subhasta un grup de trens:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} subhasta un grup de vehicles de carretera:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} subhasta un grup de vaixells:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} subhasta un grup d'aeronaus:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} ha comprat infraestructura de {STRING} per {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} ha comprat un grup de vehicles de {STRING} per {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Has comprat vehicles de {COMPANY} per {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Mostra els vehicles
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}No es pot subhastar infraestructura...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}No es pot fer una oferta per infraestructura...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}No es poden subhastar vehicles...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}No es pot fer una oferta per vehicles...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... no hi ha vehicles en aquest grup
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}No es pot cancel·lar la subhasta...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... una companyia ja ha fet una oferta
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}No es pot acceptar l'oferta...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... aquesta oferta ja no està disponible
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... només disponible en multijugador
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... la teva subhasta anterior encara no ha acabat
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... la infraestructura compartida no està activada per als tipus seleccionats
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... no tens infraestructura dels tipus seleccionats en aquesta àrea
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... no hi ha altres companyies que puguin fer ofertes
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... aquesta subhasta ha acabat
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... l'oferta ha de ser com a mínim de {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... no pots fer ofertes amb diners prestats

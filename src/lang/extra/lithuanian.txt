@@ -110,3 +110,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Atidaryt
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Atidaryti DI nustatymus
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Atidaryti žaidimo scenarijaus nustatymus
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Leisti parduoti infrastruktūrą kitoms įmonėms aukcione: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Jei įjungta, įmonės kelių žaidėjų žaidimuose gali parduoti infrastruktūrą kitoms įmonėms aukcione iš įmonės infrastruktūros lango
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Leisti parduoti transporto priemones kitoms įmonėms aukcione: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Jei įjungta, įmonės kelių žaidėjų žaidimuose gali parduoti transporto priemonių grupes kitoms įmonėms aukcione iš transporto priemonių sąrašo. Tai transporto priemonių rūšiai turi būti įjungtas infrastruktūros dalijimasis
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Leisti įmonėms siūlyti skolintus pinigus: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Jei išjungta, infrastruktūros aukcionuose įmonės gali siūlyti tik jų paskolą viršijančius pinigus
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Parduoti infrastruktūrą
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Rodyti aukcioną
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Parduoti infrastruktūrą kitoms įmonėms aukcione arba rodyti dabartinį aukcioną
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Parduoti infrastruktūrą
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Vilkite per žemėlapio sritį, kad parduotumėte aukcione pasirinktų rūšių infrastruktūrą. Stotys parduodamos tik jei visa stotis yra srityje ir pasirinktos visos jos rūšys. Velkant laikant nuspaudus Ctrl klavišą, plotas bus žymimas įstrižai
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Galima parduoti aukcione tik jei infrastruktūros dalijimasis įjungtas: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Parduoti šią infrastruktūrą aukcione? Jos apytikslė vertė yra {CURRENCY_LONG}.{}{}{STRING}{}{}Laimi didžiausias pasiūlymas, jei jis siekia pradinę kainą. Signalų programos ir maršruto apribojimai pašalinami
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Įveskite pradinę kainą
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Aukciono trukmė realiomis minutėmis (nuo 1 iki 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} nupirko jūsų infrastruktūrą už {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Infrastruktūros aukcionas baigėsi be pasiūlymų
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Aukcionas baigėsi be pardavimo, nes didžiausias pasiūlymas buvo mažesnis už pradinę kainą
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktūra pasikeitė nuo aukciono pradžios
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Aukcionas atšauktas, nes infrastruktūros dalijimasis buvo išjungtas
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Atšaukti aukcioną
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Atšaukti aukcioną. Tai galima tik tol, kol nėra pasiūlymų
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Priimti didžiausią pasiūlymą
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Iškart parduoti daugiausiai pasiūliusiam, net jei pasiūlymas mažesnis už pradinę kainą
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} aukcione parduoda infrastruktūrą:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Pradinė kaina: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Didžiausias pasiūlymas: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Pasiūlymų dar nėra
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Liko laiko (realus laikas): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Siūlyti
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Pateikti pasiūlymą. Pinigai nuskaičiuojami iš karto ir grąžinami, jei kita įmonė pasiūlo daugiau arba pardavimas atšaukiamas. Mažesni už pradinę kainą pasiūlymai laimi tik jei pardavėjas juos priima
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Įveskite savo pasiūlymą
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Nupirkote infrastruktūrą iš {COMPANY} už {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centruoti pagrindinį vaizdą ties infrastruktūra. Ctrl+paspaudimas atveria naują vaizdo langą
+
+STR_SELL_VEHICLES_BUTTON                                        :Parduoti aukcione
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Parduoti šią transporto priemonių grupę aukcione? Jos apytikslė vertė yra {CURRENCY_LONG}.{}{}{STRING}{}{}Laimi didžiausias pasiūlymas, jei jis siekia pradinę kainą. Su kitomis jūsų transporto priemonėmis bendrinamos užduotys nukopijuojamos, o transporto priemonės pašalinamos iš jūsų slotų
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} nupirko jūsų transporto priemones už {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Transporto priemonių aukcionas baigėsi be pasiūlymų
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Transporto priemonių grupė pasikeitė nuo aukciono pradžios
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} aukcione parduoda traukinių grupę:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} aukcione parduoda automobilių grupę:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} aukcione parduoda laivų grupę:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} aukcione parduoda orlaivių grupę:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Iš viso transporto priemonių: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Rodyti vykstančius aukcionus
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Vykstantys aukcionai
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} aukcione parduoda infrastruktūrą
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} aukcione parduoda traukinių grupę: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} aukcione parduoda automobilių grupę: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} aukcione parduoda laivų grupę: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} aukcione parduoda orlaivių grupę: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Aukcionas!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} aukcione parduoda infrastruktūrą
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} aukcione parduoda traukinių grupę:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} aukcione parduoda automobilių grupę:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} aukcione parduoda laivų grupę:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} aukcione parduoda orlaivių grupę:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} nupirko infrastruktūrą iš {STRING} už {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} nupirko transporto priemonių grupę iš {STRING} už {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Nupirkote transporto priemones iš {COMPANY} už {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Peržiūrėti transporto priemones
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Negalima parduoti infrastruktūros aukcione...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Negalima siūlyti kainos už infrastruktūrą...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Negalima parduoti transporto priemonių aukcione...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Negalima siūlyti kainos už transporto priemones...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... šioje grupėje nėra transporto priemonių
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Negalima atšaukti aukciono...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... kažkuri įmonė jau pateikė pasiūlymą
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Negalima priimti pasiūlymo...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... šio pasiūlymo nebėra
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... prieinama tik žaidžiant tinkle
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... jūsų ankstesnis aukcionas dar nesibaigė
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... infrastruktūros dalijimasis neįjungtas pasirinktoms rūšims
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... šioje srityje neturite pasirinktų rūšių infrastruktūros
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nėra kitų įmonių, kurios galėtų siūlyti
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... šis aukcionas baigėsi
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... pasiūlymas turi būti bent {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... negalite siūlyti skolintų pinigų

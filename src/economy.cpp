@@ -9,6 +9,7 @@
 
 #include "stdafx.h"
 #include "company_cmd.h"
+#include "infrastructure_sale_func.h"
 #include "company_func.h"
 #include "command_func.h"
 #include "industry.h"
@@ -362,6 +363,8 @@ void ChangeOwnershipOfCompanyItems(Owner old_owner, Owner new_owner)
 	ClearOrderDestinationRefcountMap();
 
 	assert(old_owner != new_owner);
+
+	RemoveCompanyFromInfrastructureSales(old_owner);
 
 	{
 		uint i;

@@ -113,3 +113,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Prikaži
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Otvori podešavanja VI
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Otvori podešavanja skripte
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Dozvoli licitaciju infrastrukture drugim preduzećima: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Ako je uključeno, preduzeća u igrama sa više igrača mogu da licitiraju infrastrukturu drugim preduzećima iz prozora infrastrukture preduzeća
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Dozvoli licitaciju vozila drugim preduzećima: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Ako je uključeno, preduzeća u igrama sa više igrača mogu da licitiraju grupe vozila drugim preduzećima iz spiska vozila. Deljenje infrastrukture mora biti uključeno za tu vrstu vozila
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Dozvoli preduzećima davanje ponuda pozajmljenim novcem: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Ako je isključeno, preduzeća na licitacijama infrastrukture mogu da ponude samo novac koji premašuje njihov zajam
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Prodaj infrastrukturu
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Prikaži licitaciju
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Ponudi infrastrukturu na licitaciji drugim preduzećima ili prikaži trenutnu licitaciju
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Prodaj infrastrukturu
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Prevuci preko oblasti mape za licitaciju izabranih vrsta infrastrukture. Stanice se prodaju samo ako je cela stanica u oblasti i ako su izabrane sve njene vrste. Ctrl dijagonalno obeležava područje
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Može se licitirati samo ako je deljenje infrastrukture uključeno za: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Želiš li da staviš ovu infrastrukturu na licitaciju? Njena procenjena vrednost je {CURRENCY_LONG}.{}{}{STRING}{}{}Pobeđuje najviša ponuda ako dostigne početnu cenu. Programi signala i ograničenja ruta se uklanjaju
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Unesi početnu cenu
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Trajanje licitacije u stvarnim minutima (1 do 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} je kupilo tvoju infrastrukturu za {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Licitacija infrastrukture je završena bez ponuda
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Licitacija je završena bez prodaje jer je najviša ponuda bila niža od početne cene
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktura se promenila od početka licitacije
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Licitacija je otkazana jer je deljenje infrastrukture isključeno
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Otkaži licitaciju
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Otkaži licitaciju. To je moguće samo dok nema ponuda
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Prihvati najvišu ponudu
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Odmah prodaj najboljem ponuđaču, čak i ako je ponuda niža od početne cene
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} licitira infrastrukturu:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Početna cena: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Najviša ponuda: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Još nema ponuda
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Preostalo vreme (stvarno vreme): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Ponudi
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Daj ponudu. Novac se uzima odmah i vraća se ako drugo preduzeće ponudi više ili se prodaja otkaže. Ponude ispod početne cene pobeđuju samo ako ih prodavac prihvati
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Unesi svoju ponudu
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Kupljena je infrastruktura od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centriraj glavni pogled na infrastrukturu. Ctrl+klik otvara novi pogled na lokaciju
+
+STR_SELL_VEHICLES_BUTTON                                        :Licitiraj vozila
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Želiš li da staviš ovu grupu vozila na licitaciju? Njena procenjena vrednost je {CURRENCY_LONG}.{}{}{STRING}{}{}Pobeđuje najviša ponuda ako dostigne početnu cenu. Naredbe deljene sa tvojim drugim vozilima se kopiraju, a vozila se uklanjaju iz tvojih slotova
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} je kupilo tvoja vozila za {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Licitacija vozila je završena bez ponuda
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Grupa vozila se promenila od početka licitacije
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} licitira grupu vozova:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} licitira grupu drumskih vozila:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} licitira grupu brodova:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} licitira grupu letelica:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Ukupno vozila: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Prikaži aktivne licitacije
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktivne licitacije
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} licitira infrastrukturu
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} licitira grupu vozova: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} licitira grupu drumskih vozila: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} licitira grupu brodova: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} licitira grupu letelica: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Licitacija!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} licitira infrastrukturu
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} licitira grupu vozova:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} licitira grupu drumskih vozila:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} licitira grupu brodova:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} licitira grupu letelica:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} je kupilo infrastrukturu od {STRING} za {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} je kupilo grupu vozila od {STRING} za {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Kupljena su vozila od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Pogledaj vozila
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nije moguće licitirati infrastrukturu...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nije moguće dati ponudu za infrastrukturu...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nije moguće licitirati vozila...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nije moguće dati ponudu za vozila...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... u ovoj grupi nema vozila
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Nije moguće otkazati licitaciju...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... neko preduzeće je već dalo ponudu
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Nije moguće prihvatiti ponudu...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ova ponuda više nije dostupna
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... dostupno samo u igri za više igrača
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... tvoja prethodna licitacija još nije završena
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... deljenje infrastrukture nije uključeno za izabrane vrste
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... ne poseduješ infrastrukturu izabranih vrsta u ovoj oblasti
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nema drugih preduzeća koja bi mogla da daju ponudu
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... ova licitacija je završena
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ponuda mora biti najmanje {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... ne možeš dati ponudu pozajmljenim novcem

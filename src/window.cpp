@@ -1360,6 +1360,7 @@ void CloseCompanyWindows(CompanyID id)
 
 	/* Also delete the company specific windows that don't have a company-colour. */
 	CloseWindowById(WindowClass::BuyCompany, id);
+	CloseWindowById(WindowClass::BuyInfrastructure, id);
 }
 
 /**
@@ -1384,6 +1385,7 @@ void ChangeWindowOwner(Owner old_owner, Owner new_owner)
 			case WindowClass::ShipList:
 			case WindowClass::AircraftList:
 			case WindowClass::BuyCompany:
+			case WindowClass::BuyInfrastructure:
 			case WindowClass::Company:
 			case WindowClass::CompanyInfrastructure:
 			case WindowClass::VehicleOrders: // Changing owner would also require changing WindowDesc, which is not possible; however keeping the old one crashes because of missing widgets etc.. See ShowOrdersWindow().

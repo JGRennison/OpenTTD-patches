@@ -113,3 +113,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Ava NewG
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Ava TI-seaded
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Ava GameScript'i seaded
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Luba taristu müümist oksjonil teistele ettevõtetele: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Kui lubatud, saavad ettevõtted mitmikmängus taristut teistele ettevõtetele oksjonil müüa ettevõtte taristu aknast
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Luba sõidukite müümist oksjonil teistele ettevõtetele: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Kui lubatud, saavad ettevõtted mitmikmängus sõidukirühmi teistele ettevõtetele oksjonil müüa sõidukite nimekirjast. Taristu jagamine peab olema seda liiki sõidukitele lubatud
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Luba ettevõtetel pakkuda laenatud rahaga: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Kui keelatud, saavad ettevõtted taristuoksjonitel pakkuda ainult laenu ületavat raha
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Müü taristut
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Vaata oksjonit
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Pane taristu teistele ettevõtetele oksjonile või vaata käimasolevat oksjonit
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Müü taristut
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Lohista üle kaardi ala, et panna valitud liiki taristu oksjonile. Jaamad müüakse ainult siis, kui kogu jaam on alal ja kõik selle liigid on valitud. Ctrl-klahvi hoides valib ala diagonaalselt
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Saab oksjonile panna ainult siis, kui taristu jagamine on lubatud: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Kas panna see taristu oksjonile? Selle hinnanguline väärtus on {CURRENCY_LONG}.{}{}{STRING}{}{}Võidab kõrgeim pakkumine, kui see ulatub alghinnani. Signaaliprogrammid ja marsruudipiirangud eemaldatakse
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Sisesta alghind
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Oksjoni kestus päris minutites (1 kuni 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} ostis sinu taristu hinnaga {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Taristu oksjon lõppes pakkumisteta
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Oksjon lõppes müügita, sest kõrgeim pakkumine oli alla alghinna
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Taristu on oksjoni algusest saadik muutunud
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Oksjon tühistati, sest taristu jagamine keelati
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Tühista oksjon
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Tühista oksjon. See on võimalik ainult siis, kui pakkumisi pole
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Võta vastu kõrgeim pakkumine
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Müü kohe kõrgeima pakkumise tegijale, isegi kui pakkumine on alla alghinna
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} müüb oksjonil taristut:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Alghind: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Kõrgeim pakkumine: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Pakkumisi veel pole
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Aega jäänud (päris aeg): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Paku
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Tee pakkumine. Raha võetakse kohe ja tagastatakse, kui teine ettevõte pakub rohkem või müük tühistatakse. Alghinnast madalamad pakkumised võidavad ainult siis, kui müüja need vastu võtab
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Sisesta oma pakkumine
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Ostsid taristu ettevõttelt {COMPANY} hinnaga {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Vii põhivaade taristule. Ctrl+klõps avab asukohas uue vaateakna
+
+STR_SELL_VEHICLES_BUTTON                                        :Müü oksjonil
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Kas panna see sõidukirühm oksjonile? Selle hinnanguline väärtus on {CURRENCY_LONG}.{}{}{STRING}{}{}Võidab kõrgeim pakkumine, kui see ulatub alghinnani. Sinu teiste sõidukitega jagatud korraldused kopeeritakse ja sõidukid eemaldatakse sinu slottidest
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} ostis sinu sõidukid hinnaga {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Sõidukite oksjon lõppes pakkumisteta
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Sõidukirühm on oksjoni algusest saadik muutunud
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} müüb oksjonil rongirühma:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} müüb oksjonil mootorsõidukirühma:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} müüb oksjonil laevarühma:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} müüb oksjonil õhusõidukirühma:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Sõidukeid kokku: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Vaata käimasolevaid oksjoneid
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Käimasolevad oksjonid
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} müüb oksjonil taristut
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} müüb oksjonil rongirühma: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} müüb oksjonil mootorsõidukirühma: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} müüb oksjonil laevarühma: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} müüb oksjonil õhusõidukirühma: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Oksjon!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} müüb oksjonil taristut
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} müüb oksjonil rongirühma:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} müüb oksjonil mootorsõidukirühma:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} müüb oksjonil laevarühma:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} müüb oksjonil õhusõidukirühma:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} ostis taristut ettevõttelt {STRING} hinnaga {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} ostis sõidukirühma ettevõttelt {STRING} hinnaga {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Ostsid sõidukeid ettevõttelt {COMPANY} hinnaga {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Vaata sõidukeid
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Taristut ei saa oksjonile panna...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Taristule ei saa pakkumist teha...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Sõidukeid ei saa oksjonile panna...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Sõidukitele ei saa pakkumist teha...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... selles rühmas pole sõidukeid
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Oksjonit ei saa tühistada...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... mõni ettevõte on juba pakkumise teinud
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Pakkumist ei saa vastu võtta...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... see pakkumine pole enam saadaval
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... saadaval ainult mitmikmängus
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... sinu eelmine oksjon pole veel lõppenud
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... taristu jagamine pole valitud liikidele lubatud
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... sul pole sellel alal valitud liiki taristut
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... pole teisi ettevõtteid, kes saaksid pakkuda
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... see oksjon on lõppenud
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... pakkumine peab olema vähemalt {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... sa ei saa pakkuda laenatud rahaga

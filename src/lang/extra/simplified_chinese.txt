@@ -2535,3 +2535,84 @@ STR_CONFIG_SETTING_NEWS_CARGO_FLOW                              :车站货物积
 STR_CONFIG_SETTING_NEWS_CARGO_FLOW_HELPTEXT                     :在车站货物积压时发出警告。{}警告基于过往货物接收发出历史计算发出，不基于某一特定数值
 
 STR_STATION_CARGO_OVERFLOW                                      :{WHITE}{1:STATION}有货物积压：{0:CARGO_LIST}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :允许向其他公司拍卖设施: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :启用后，多人游戏中的公司可以在公司设施窗口中向其他公司拍卖设施
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :允许向其他公司拍卖车辆: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :启用后，多人游戏中的公司可以在车辆列表窗口中向其他公司拍卖车辆组。必须为该类型的车辆启用设施共享
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :允许公司使用贷款资金出价: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :禁用后，公司在设施拍卖中只能使用超出其贷款额的资金出价
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}出售设施
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :查看拍卖
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}向其他公司拍卖设施，或查看当前拍卖
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}出售设施
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}在地图上拖动选择区域，以拍卖选定类型的设施。只有整个车站都在区域内且其所有类型都被选中时，车站才会出售。按住 <Ctrl> 键可沿对角线选择区域
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}仅当为以下类型启用设施共享时才能拍卖：{STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}要拍卖这些设施吗？估计价值为 {CURRENCY_LONG}。{}{}{STRING}{}{}达到底价的最高出价者获胜。信号程序和路由限制将被移除。
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}输入底价
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}拍卖时长（现实时间，1 至 10 分钟）
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} 以 {CURRENCY_LONG} 购买了您的设施
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}设施拍卖结束，无人出价
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}由于最高出价低于底价，拍卖流拍
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}拍卖开始后设施已发生变化
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}由于设施共享被禁用，拍卖已取消
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}取消拍卖
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}取消拍卖。仅在尚无出价时可用
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}接受最高出价
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}立即出售给最高出价者，即使出价低于底价
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} 正在拍卖设施：{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}底价: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}最高出价: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}尚无出价
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}剩余时间（现实时间）：{STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}出价
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}出价。款项会立即扣除，如果其他公司出价更高或出售取消则会退还。低于底价的出价仅在卖方接受时才能获胜
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}输入您的出价
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}您购买了 {COMPANY} 的设施，价格为 {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}将主视角移动到设施所在位置。按住 Ctrl 点击会在新视点中显示
+
+STR_SELL_VEHICLES_BUTTON                                        :拍卖车辆
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}要拍卖此车辆组吗？估计价值为 {CURRENCY_LONG}。{}{}{STRING}{}{}达到底价的最高出价者获胜。与您其他车辆共享的指令将被复制，车辆将从您的槽位中移除。
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} 以 {CURRENCY_LONG} 购买了您的车辆
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}车辆拍卖结束，无人出价
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}拍卖开始后车辆组已发生变化
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} 正在拍卖列车组：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} 正在拍卖汽车组：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} 正在拍卖船只组：{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} 正在拍卖飞机组：{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :车辆总数：{COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :查看进行中的拍卖
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}进行中的拍卖
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} 正在拍卖设施
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} 正在拍卖列车组：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} 正在拍卖汽车组：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} 正在拍卖船只组：{STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} 正在拍卖飞机组：{STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}拍卖！
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} 正在拍卖设施
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} 正在拍卖列车组：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} 正在拍卖汽车组：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} 正在拍卖船只组：{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} 正在拍卖飞机组：{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} 从 {STRING} 以 {CURRENCY_LONG} 购买了设施！
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} 从 {STRING} 以 {CURRENCY_LONG} 购买了车组：{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}您购买了 {COMPANY} 的车辆，价格为 {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}查看车辆
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}无法拍卖设施……
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}无法对设施出价……
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}无法拍卖车辆……
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}无法对车辆出价……
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... 此组中没有车辆
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}无法取消拍卖……
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... 已有公司出价
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}无法接受出价……
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... 该出价已失效
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... 仅在多人游戏中可用
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... 您的上一次拍卖尚未结束
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... 未为选定类型启用设施共享
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... 您在此区域内没有选定类型的设施
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... 没有其他可以出价的公司
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... 此拍卖已结束
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... 出价必须至少为 {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... 您不能使用贷款资金出价

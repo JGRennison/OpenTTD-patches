@@ -2191,6 +2191,24 @@ void SetMouseCursor(CursorID sprite, PaletteID pal)
 }
 
 /**
+ * Assign the normal mouse cursor with an icon next to it, for tools which don't have a cursor sprite of their own.
+ * This has the same layout as the cursor sprites of other tools, and uses the icon of the active base set.
+ * @param icon Sprite of the icon to show.
+ */
+void SetMouseCursorWithIcon(SpriteID icon)
+{
+	/* Offset of the icon, such that it is at the tail of the arrow. */
+	static constexpr int ICON_OFFSET_X = 8;
+	static constexpr int ICON_OFFSET_Y = 9;
+
+	_cursor.animate_timeout = 0;
+	_cursor.sprites.clear();
+	_cursor.sprites.emplace_back(SPR_CURSOR_MOUSE, PAL_NONE, 0, 0);
+	_cursor.sprites.emplace_back(icon, PAL_NONE, ScaleSpriteTrad(ICON_OFFSET_X), ScaleSpriteTrad(ICON_OFFSET_Y));
+	UpdateCursorSize();
+}
+
+/**
  * Assign an animation to the cursor.
  * @param table Array of animation states.
  * @see SetMouseCursor

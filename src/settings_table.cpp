@@ -1202,8 +1202,18 @@ static bool CheckSharingRail(int32_t &new_value)
 	return CheckSharingChangePossible(VehicleType::Train, new_value);
 }
 
+/** Update windows which depend on whether infrastructure or vehicles can be auctioned. */
+static void InvalidateVehicleSaleWindows()
+{
+	SetWindowClassesDirty(WindowClass::SellInfrastructureToolbar);
+	for (WindowClass cls : {WindowClass::TrainList, WindowClass::RoadVehicleList, WindowClass::ShipList, WindowClass::AircraftList}) {
+		InvalidateWindowClassesData(cls);
+	}
+}
+
 static void SharingRailChanged(int32_t new_value)
 {
+	InvalidateVehicleSaleWindows();
 	if (_game_mode == GameMode::Menu) return;
 
 	UpdateAllBlockSignals();

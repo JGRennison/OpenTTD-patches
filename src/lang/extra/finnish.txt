@@ -116,3 +116,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Avaa New
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Avaa tekoälyasetukset
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Avaa peliskriptiasetukset
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Salli infrastruktuurin huutokauppaaminen muille yhtiöille: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Jos käytössä, moninpelien yhtiöt voivat huutokaupata infrastruktuuria muille yhtiöille yhtiön infrastruktuuri-ikkunasta
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Salli kulkuneuvojen huutokauppaaminen muille yhtiöille: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Jos käytössä, moninpelien yhtiöt voivat huutokaupata kulkuneuvoryhmiä muille yhtiöille kulkuneuvoluettelosta. Infrastruktuurin jakamisen on oltava käytössä kyseiselle kulkuneuvotyypille
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Salli yhtiöiden tarjota lainarahalla: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Jos poissa käytöstä, yhtiöt voivat tarjota infrastruktuurihuutokaupoissa vain lainansa ylittävää rahaa
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Myy infrastruktuuria
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Näytä huutokauppa
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Huutokauppaa infrastruktuuria muille yhtiöille tai näytä käynnissä oleva huutokauppa
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Myy infrastruktuuria
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Vedä kartan alueen yli huutokaupataksesi valitut infrastruktuurityypit. Asemat myydään vain, jos koko asema on alueella ja kaikki sen tyypit on valittu. Ctrl+napsautus+veto valitsee alueen vinottain
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Voidaan huutokaupata vain, jos infrastruktuurin jakaminen on käytössä: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Haluatko huutokaupata tämän infrastruktuurin? Sen arvioitu arvo on {CURRENCY_LONG}.{}{}{STRING}{}{}Korkein tarjous voittaa, jos se yltää pohjahintaan. Opastinohjelmat ja reititysrajoitukset poistetaan
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Anna pohjahinta
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Huutokaupan kesto todellisina minuutteina (1-10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} osti infrastruktuurisi hintaan {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Infrastruktuurin huutokauppa päättyi ilman tarjouksia
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Huutokauppa päättyi ilman kauppaa, koska korkein tarjous alitti pohjahinnan
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktuuri on muuttunut huutokaupan alkamisen jälkeen
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Huutokauppa peruttiin, koska infrastruktuurin jakaminen poistettiin käytöstä
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Peru huutokauppa
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Peru huutokauppa. Tämä on mahdollista vain, kun tarjouksia ei ole
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Hyväksy korkein tarjous
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Myy heti korkeimman tarjouksen tehneelle, vaikka tarjous alittaisi pohjahinnan
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} huutokauppaa infrastruktuuria:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Pohjahinta: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Korkein tarjous: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Ei vielä tarjouksia
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Aikaa jäljellä (todellinen aika): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Tarjoa
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Tee tarjous. Rahat veloitetaan heti ja palautetaan, jos toinen yhtiö tarjoaa enemmän tai myynti perutaan. Pohjahinnan alittavat tarjoukset voittavat vain, jos myyjä hyväksyy ne
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Anna tarjouksesi
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Ostit infrastruktuuria yhtiöltä {COMPANY} hintaan {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Keskitä päänäkymä infrastruktuuriin. Ctrl+napsautus avaa uuden näkymäikkunan sijaintiin
+
+STR_SELL_VEHICLES_BUTTON                                        :Huutokauppaa
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Haluatko huutokaupata tämän kulkuneuvoryhmän? Sen arvioitu arvo on {CURRENCY_LONG}.{}{}{STRING}{}{}Korkein tarjous voittaa, jos se yltää pohjahintaan. Muiden kulkuneuvojesi kanssa jaetut käskyt kopioidaan, ja kulkuneuvot poistetaan sloteistasi
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} osti kulkuneuvosi hintaan {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Kulkuneuvojen huutokauppa päättyi ilman tarjouksia
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Kulkuneuvoryhmä on muuttunut huutokaupan alkamisen jälkeen
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} huutokauppaa junaryhmää:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} huutokauppaa ajoneuvoryhmää:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} huutokauppaa laivaryhmää:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} huutokauppaa ilma-alusryhmää:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Kulkuneuvoja yhteensä: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Näytä käynnissä olevat huutokaupat
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Käynnissä olevat huutokaupat
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} huutokauppaa infrastruktuuria
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} huutokauppaa junaryhmää: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} huutokauppaa ajoneuvoryhmää: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} huutokauppaa laivaryhmää: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} huutokauppaa ilma-alusryhmää: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Huutokauppa!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} huutokauppaa infrastruktuuria
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} huutokauppaa junaryhmää:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} huutokauppaa ajoneuvoryhmää:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} huutokauppaa laivaryhmää:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} huutokauppaa ilma-alusryhmää:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} osti infrastruktuuria yhtiöltä {STRING} hintaan {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} osti kulkuneuvoryhmän yhtiöltä {STRING} hintaan {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Ostit kulkuneuvoja yhtiöltä {COMPANY} hintaan {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Näytä kulkuneuvot
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Infrastruktuuria ei voi huutokaupata...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Infrastruktuurista ei voi tehdä tarjousta...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Kulkuneuvoja ei voi huutokaupata...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Kulkuneuvoista ei voi tehdä tarjousta...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... tässä ryhmässä ei ole kulkuneuvoja
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Huutokauppaa ei voi perua...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... jokin yhtiö on jo tehnyt tarjouksen
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Tarjousta ei voi hyväksyä...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... tämä tarjous ei ole enää saatavilla
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... käytettävissä vain moninpelissä
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... edellinen huutokauppasi ei ole vielä päättynyt
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... infrastruktuurin jakaminen ei ole käytössä valituille tyypeille
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... et omista valittujen tyyppien infrastruktuuria tällä alueella
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... muita yhtiöitä, jotka voisivat tarjota, ei ole
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... tämä huutokauppa on päättynyt
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... tarjouksen on oltava vähintään {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... et voi tarjota lainarahalla

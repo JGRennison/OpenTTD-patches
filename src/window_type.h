@@ -671,6 +671,24 @@ enum class WindowClass : uint16_t {
 	BuyCompany,
 
 	/**
+	 * Buy infrastructure offered by another company; %Window numbers:
+	 *   - #CompanyID = #BuyInfrastructureWidgets
+	 */
+	BuyInfrastructure,
+
+	/**
+	 * Sell infrastructure toolbar; %Window numbers:
+	 *   - 0 = #SellInfrastructureToolbarWidgets
+	 */
+	SellInfrastructureToolbar,
+
+	/**
+	 * List of the active auctions of all companies; %Window numbers:
+	 *   - 0 = #ActiveAuctionsWidgets
+	 */
+	ActiveAuctions,
+
+	/**
 	 * Engine preview window; %Window numbers:
 	 *   - 0 = #EnginePreviewWidgets
 	 */

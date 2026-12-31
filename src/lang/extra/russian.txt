@@ -2295,3 +2295,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Откр
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Открыть настройки ИИ
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Открыть настройки игровых скриптов
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Разрешить продажу инфраструктуры другим компаниям с аукциона: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Если включено, компании в сетевой игре могут продавать инфраструктуру другим компаниям с аукциона через окно инфраструктуры компании
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Разрешить продажу транспорта другим компаниям с аукциона: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Если включено, компании в сетевой игре могут продавать группы транспорта другим компаниям с аукциона из списка транспорта. Для этого вида транспорта должно быть включено совместное использование инфраструктуры
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Разрешить компаниям делать ставки заёмными деньгами: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Если отключено, на аукционах инфраструктуры компании могут ставить только деньги сверх суммы своего кредита
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Продать инфраструктуру
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Открыть аукцион
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Выставить инфраструктуру на аукцион для других компаний или посмотреть текущий аукцион
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Продать инфраструктуру
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Выделите область на карте, чтобы выставить на аукцион выбранные виды инфраструктуры. Станции продаются, только если станция целиком находится в области и выбраны все её виды. При нажатом Ctrl - выбор диагональной области
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Можно продать с аукциона, только если совместное использование инфраструктуры включено для: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Выставить эту инфраструктуру на аукцион? Её примерная стоимость - {CURRENCY_LONG}.{}{}{STRING}{}{}Побеждает наибольшая ставка, если она не ниже резервной цены. Программы сигналов и ограничения маршрутов будут удалены
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Введите резервную цену
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Длительность аукциона в минутах реального времени (от 1 до 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} покупает вашу инфраструктуру за {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Аукцион инфраструктуры завершился без ставок
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Аукцион завершился без продажи, так как наибольшая ставка была ниже резервной цены
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Инфраструктура изменилась с начала аукциона
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Аукцион отменён, так как совместное использование инфраструктуры было отключено
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Отменить аукцион
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Отменить аукцион. Это возможно, только пока нет ставок
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Принять высшую ставку
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Немедленно продать предложившему больше всех, даже если ставка ниже резервной цены
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} продаёт с аукциона инфраструктуру:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Резервная цена: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Наибольшая ставка: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Ставок пока нет
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Осталось (реальное время): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Сделать ставку
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Сделать ставку. Деньги списываются сразу и возвращаются, если другая компания предложит больше или продажа будет отменена. Ставки ниже резервной цены выигрывают, только если продавец их примет
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Введите вашу ставку
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Вы купили инфраструктуру у {COMPANY} за {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Показать инфраструктуру в основном окне. Ctrl+щелчок - открыть в дополнительном окне
+
+STR_SELL_VEHICLES_BUTTON                                        :Продать с аукциона
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Выставить эту группу транспорта на аукцион? Её примерная стоимость - {CURRENCY_LONG}.{}{}{STRING}{}{}Побеждает наибольшая ставка, если она не ниже резервной цены. Задания, общие с другим вашим транспортом, будут скопированы, а транспорт удалён из ваших слотов
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} покупает ваш транспорт за {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Аукцион транспорта завершился без ставок
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Группа транспорта изменилась с начала аукциона
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} продаёт с аукциона группу поездов:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} продаёт с аукциона группу автотранспорта:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} продаёт с аукциона группу кораблей:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} продаёт с аукциона группу авиатранспорта:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Всего транспорта: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Просмотр текущих аукционов
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Текущие аукционы
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} продаёт с аукциона инфраструктуру
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} продаёт с аукциона группу поездов: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} продаёт с аукциона группу автотранспорта: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} продаёт с аукциона группу кораблей: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} продаёт с аукциона группу авиатранспорта: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Аукцион!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} продаёт с аукциона инфраструктуру
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} продаёт с аукциона группу поездов:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} продаёт с аукциона группу автотранспорта:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} продаёт с аукциона группу кораблей:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} продаёт с аукциона группу авиатранспорта:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} покупает инфраструктуру у {STRING} за {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} покупает группу транспорта у {STRING} за {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Вы купили транспорт у {COMPANY} за {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Показать транспорт
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Невозможно выставить инфраструктуру на аукцион...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Невозможно сделать ставку...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Невозможно выставить транспорт на аукцион...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Невозможно сделать ставку на транспорт...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... в этой группе нет транспорта
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Невозможно отменить аукцион...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... одна из компаний уже сделала ставку
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Невозможно принять ставку...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... эта ставка больше недоступна
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... доступно только в сетевой игре
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... ваш предыдущий аукцион ещё не завершён
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... совместное использование инфраструктуры не включено для выбранных видов
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... у вас нет инфраструктуры выбранных видов в этой области
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... нет других компаний, которые могут сделать ставку
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... этот аукцион завершён
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ставка должна быть не меньше {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... нельзя делать ставки заёмными деньгами

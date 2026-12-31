@@ -93,3 +93,84 @@ STR_COMPANY_VIEW_SET_PASSWORD                                   :{BLACK}Tetapkan
 STR_INTRO_NEWGRF_SETTINGS                                       :{BLACK}Tetapan NewGRF
 STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Paparkan tetapan NewGRF
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Benarkan melelong infrastruktur kepada syarikat lain: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Jika diaktifkan, syarikat dalam permainan berbilang pemain boleh melelong infrastruktur kepada syarikat lain dari tetingkap infrastruktur syarikat
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Benarkan melelong kenderaan kepada syarikat lain: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Jika diaktifkan, syarikat dalam permainan berbilang pemain boleh melelong kumpulan kenderaan kepada syarikat lain dari senarai kenderaan. Perkongsian infrastruktur mesti diaktifkan untuk jenis kenderaan itu
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Benarkan syarikat membida dengan wang pinjaman: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Jika dinyahaktifkan, dalam lelongan infrastruktur syarikat hanya boleh membida dengan wang yang melebihi pinjamannya
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Jual infrastruktur
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Lihat lelongan
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Lelong infrastruktur kepada syarikat lain, atau lihat lelongan semasa
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Jual infrastruktur
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Seret pada kawasan peta untuk melelong jenis infrastruktur yang dipilih. Stesen hanya dijual jika seluruh stesen berada dalam kawasan dan semua jenisnya dipilih. Ctrl memilih kawasan menyerong
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Hanya boleh dilelong jika perkongsian infrastruktur diaktifkan untuk: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Lelong infrastruktur ini? Anggaran nilainya {CURRENCY_LONG}.{}{}{STRING}{}{}Bidaan tertinggi menang jika mencapai harga rizab. Program isyarat dan sekatan laluan dibuang
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Masukkan harga rizab
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Tempoh lelongan dalam minit sebenar (1 hingga 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} membeli infrastruktur anda dengan harga {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Lelongan infrastruktur tamat tanpa sebarang bidaan
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Lelongan tamat tanpa jualan kerana bidaan tertinggi di bawah harga rizab
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktur telah berubah sejak lelongan bermula
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Lelongan dibatalkan kerana perkongsian infrastruktur dinyahaktifkan
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Batalkan lelongan
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Batalkan lelongan. Ini hanya boleh dilakukan selagi tiada bidaan
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Terima bidaan tertinggi
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Jual serta-merta kepada pembida tertinggi, walaupun bidaan di bawah harga rizab
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} sedang melelong infrastruktur:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Harga rizab: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Bidaan tertinggi: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Belum ada bidaan
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Masa berbaki (masa sebenar): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Bida
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Buat bidaan. Wang diambil serta-merta, dan dipulangkan jika syarikat lain membida lebih tinggi atau jualan dibatalkan. Bidaan di bawah harga rizab hanya menang jika penjual menerimanya
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Masukkan bidaan anda
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Anda membeli infrastruktur daripada {COMPANY} dengan harga {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Pusatkan paparan utama pada infrastruktur. Ctrl+Klik untuk membuka paparan baharu di lokasinya
+
+STR_SELL_VEHICLES_BUTTON                                        :Lelong kenderaan
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Lelong kumpulan kenderaan ini? Anggaran nilainya {CURRENCY_LONG}.{}{}{STRING}{}{}Bidaan tertinggi menang jika mencapai harga rizab. Arahan yang dikongsi dengan kenderaan anda yang lain disalin, dan kenderaan dikeluarkan dari slot anda
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} membeli kenderaan anda dengan harga {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Lelongan kenderaan tamat tanpa sebarang bidaan
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Kumpulan kenderaan telah berubah sejak lelongan bermula
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} sedang melelong kumpulan kereta api:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} sedang melelong kumpulan kenderaan jalan raya:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} sedang melelong kumpulan kapal:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} sedang melelong kumpulan pesawat:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Jumlah kenderaan: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Lihat lelongan aktif
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Lelongan aktif
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} sedang melelong infrastruktur
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} sedang melelong kumpulan kereta api: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} sedang melelong kumpulan kenderaan jalan raya: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} sedang melelong kumpulan kapal: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} sedang melelong kumpulan pesawat: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Lelongan!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} sedang melelong infrastruktur
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} sedang melelong kumpulan kereta api:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} sedang melelong kumpulan kenderaan jalan raya:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} sedang melelong kumpulan kapal:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} sedang melelong kumpulan pesawat:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} telah membeli infrastruktur daripada {STRING} dengan harga {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} telah membeli kumpulan kenderaan daripada {STRING} dengan harga {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Anda membeli kenderaan daripada {COMPANY} dengan harga {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Lihat kenderaan
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Tidak dapat melelong infrastruktur...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Tidak dapat membida infrastruktur...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Tidak dapat melelong kenderaan...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Tidak dapat membida kenderaan...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... tiada kenderaan dalam kumpulan ini
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Tidak dapat membatalkan lelongan...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... sebuah syarikat telah membuat bidaan
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Tidak dapat menerima bidaan...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... bidaan ini tidak lagi tersedia
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... hanya terdapat dalam mod berbilang pemain
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... lelongan anda sebelum ini belum tamat
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... perkongsian infrastruktur tidak diaktifkan untuk jenis yang dipilih
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... anda tidak memiliki infrastruktur daripada jenis yang dipilih di kawasan ini
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... tiada syarikat lain yang boleh membida
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... lelongan ini telah tamat
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... bidaan mestilah sekurang-kurangnya {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... anda tidak boleh membida dengan wang pinjaman

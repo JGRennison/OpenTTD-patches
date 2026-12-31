@@ -117,3 +117,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}NewGRF b
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}MI beállítások megnyitása
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Játékszkript beállítások megnyitása
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Infrastruktúra árverezésének engedélyezése más vállalatoknak: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Ha be van kapcsolva, a vállalatok többjátékos játékban infrastruktúrát árverezhetnek el a többi vállalatnak a vállalat infrastruktúra ablakából
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Járművek árverezésének engedélyezése más vállalatoknak: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Ha be van kapcsolva, a vállalatok többjátékos játékban járműcsoportokat árverezhetnek el a többi vállalatnak a járműlistából. Az infrastruktúra-megosztásnak bekapcsolva kell lennie az adott járműtípushoz
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Vállalatok licitálhatnak kölcsönzött pénzzel: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Ha ki van kapcsolva, a vállalatok az infrastruktúra-árveréseken csak a hitelüket meghaladó pénzükkel licitálhatnak
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Infrastruktúra eladása
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Árverés megtekintése
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Infrastruktúra elárverezése a többi vállalatnak, vagy a jelenlegi árverés megtekintése
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Infrastruktúra eladása
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Jelölj ki egy területet a térképen a kiválasztott típusú infrastruktúra elárverezéséhez. Az állomások csak akkor kerülnek eladásra, ha a teljes állomás a területen van, és minden típusa ki van választva. Ctrl+kattintás+húzással átlós terület jelölhető ki
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Csak akkor árverezhető, ha az infrastruktúra-megosztás be van kapcsolva ehhez: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Elárverezed ezt az infrastruktúrát? Becsült értéke {CURRENCY_LONG}.{}{}{STRING}{}{}A legmagasabb licit nyer, ha eléri a kikiáltási árat. A jelzőprogramok és útvonal-korlátozások törlődnek
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Add meg a kikiáltási árat
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Az árverés hossza valós percben (1-10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} megvette az infrastruktúrádat {CURRENCY_LONG} összegért
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Az infrastruktúra árverése licit nélkül ért véget
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Az árverés eladás nélkül ért véget, mert a legmagasabb licit a kikiáltási ár alatt volt
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Az infrastruktúra megváltozott az árverés kezdete óta
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Az árverés törölve lett, mert az infrastruktúra-megosztást kikapcsolták
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Árverés törlése
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Az árverés törlése. Ez csak addig lehetséges, amíg nincs licit
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Legmagasabb licit elfogadása
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Azonnali eladás a legtöbbet kínálónak, akkor is, ha a licit a kikiáltási ár alatt van
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} infrastruktúrát árverez:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Kikiáltási ár: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Legmagasabb licit: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Még nincs licit
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Hátralévő idő (valós idő): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Licitálás
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Licit tétele. A pénz azonnal levonásra kerül, és visszajár, ha egy másik vállalat többet ajánl vagy az eladás megszakad. A kikiáltási ár alatti licitek csak akkor nyernek, ha az eladó elfogadja őket
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Add meg a licitedet
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Infrastruktúrát vettél tőle: {COMPANY}, ennyiért: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}A fő nézet középpontba állítása az infrastruktúrán. Ctrl+kattintással új látképet nyit a helyszínre
+
+STR_SELL_VEHICLES_BUTTON                                        :Járművek árverezése
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Elárverezed ezt a járműcsoportot? Becsült értéke {CURRENCY_LONG}.{}{}{STRING}{}{}A legmagasabb licit nyer, ha eléri a kikiáltási árat. A többi járműveddel megosztott utasítások átmásolódnak, a járművek pedig kikerülnek a slotjaidból
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} megvette a járműveidet {CURRENCY_LONG} összegért
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}A járművek árverése licit nélkül ért véget
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}A járműcsoport megváltozott az árverés kezdete óta
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} vonatcsoportot árverez:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} közútijármű-csoportot árverez:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} hajócsoportot árverez:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} repülőgép-csoportot árverez:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Összes jármű: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Aktív árverések megtekintése
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktív árverések
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} infrastruktúrát árverez
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} vonatcsoportot árverez: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} közútijármű-csoportot árverez: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} hajócsoportot árverez: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} repülőgép-csoportot árverez: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Árverés!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} infrastruktúrát árverez
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} vonatcsoportot árverez:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} közútijármű-csoportot árverez:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} hajócsoportot árverez:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} repülőgép-csoportot árverez:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} infrastruktúrát vásárolt a következőtől: {STRING}, ennyiért: {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} járműcsoportot vásárolt a következőtől: {STRING}, ennyiért: {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Járműveket vettél tőle: {COMPANY}, ennyiért: {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Járművek megtekintése
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nem lehet infrastruktúrát árverezni...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nem lehet infrastruktúrára licitálni...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nem lehet járműveket árverezni...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nem lehet járművekre licitálni...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... nincs jármű ebben a csoportban
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Az árverést nem lehet törölni...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... egy vállalat már licitált
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}A licitet nem lehet elfogadni...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ez a licit már nem érhető el
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... csak többjátékos módban érhető el
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... az előző árverésed még nem ért véget
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... az infrastruktúra-megosztás nincs bekapcsolva a kiválasztott típusokhoz
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... nincs a kiválasztott típusú infrastruktúrád ezen a területen
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nincs más vállalat, amely licitálhatna
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... ez az árverés véget ért
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... a licitnek legalább {CURRENCY_LONG} összegűnek kell lennie
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... nem licitálhatsz kölcsönzött pénzzel

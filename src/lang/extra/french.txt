@@ -123,3 +123,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Ouvrir l
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Ouvrir la configuration des IAs
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Ouvrir la configuration du script de jeu
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Autoriser la vente aux enchères d'infrastructures aux autres compagnies{NBSP}: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Si activé, les compagnies des parties multijoueurs peuvent vendre des infrastructures aux enchères aux autres compagnies, depuis la fenêtre des infrastructures de la compagnie
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Autoriser la vente aux enchères de véhicules aux autres compagnies{NBSP}: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Si activé, les compagnies des parties multijoueurs peuvent vendre des groupes de véhicules aux enchères aux autres compagnies, depuis la liste des véhicules. Le partage des infrastructures doit être activé pour ce type de véhicule
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Autoriser les compagnies à enchérir avec de l'argent emprunté{NBSP}: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Si désactivé, les compagnies ne peuvent miser dans les enchères d'infrastructures que l'argent dépassant leur emprunt
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vendre des infrastructures
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Voir l'enchère
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Vendre des infrastructures aux enchères aux autres compagnies, ou voir l'enchère en cours
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vendre des infrastructures
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Glisser sur une zone de la carte pour vendre aux enchères les types d'infrastructures sélectionnés. Une station n'est vendue que si elle est entièrement dans la zone et si tous ses types sont sélectionnés. Ctrl pour sélectionner en diagonale
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Ne peut être vendu aux enchères que si le partage des infrastructures est activé pour{NBSP}: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}{NBSP}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Vendre ces infrastructures aux enchères{NBSP}? Leur valeur estimée est de {CURRENCY_LONG}.{}{}{STRING}{}{}L'offre la plus élevée l'emporte si elle atteint le prix de réserve. Les programmes de signaux et les restrictions de routage sont supprimés
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Saisir le prix de réserve
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Durée de l'enchère en minutes réelles (1 à 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} a acheté vos infrastructures pour {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}L'enchère des infrastructures s'est terminée sans aucune offre
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}L'enchère s'est terminée sans vente car la meilleure offre était inférieure au prix de réserve
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Les infrastructures ont changé depuis le début de l'enchère
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}L'enchère a été annulée car le partage des infrastructures a été désactivé
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Annuler l'enchère
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Annuler l'enchère. Possible uniquement tant qu'il n'y a aucune offre
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Accepter la meilleure offre
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vendre immédiatement au plus offrant, même si l'offre est inférieure au prix de réserve
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} vend des infrastructures aux enchères{NBSP}:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Prix de réserve{NBSP}: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Meilleure offre{NBSP}: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Aucune offre pour l'instant
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Temps restant (temps réel){NBSP}: {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Enchérir
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Faire une offre. L'argent est prélevé immédiatement, et rendu si une autre compagnie offre plus ou si la vente est annulée. Les offres inférieures au prix de réserve ne l'emportent que si le vendeur les accepte
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Saisir votre offre
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Vous avez acheté des infrastructures à {COMPANY} pour {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centrer la vue principale sur les infrastructures. Ctrl-clic pour ouvrir une nouvelle vue à cet endroit
+
+STR_SELL_VEHICLES_BUTTON                                        :Vendre aux enchères
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Vendre ce groupe de véhicules aux enchères{NBSP}? Sa valeur estimée est de {CURRENCY_LONG}.{}{}{STRING}{}{}L'offre la plus élevée l'emporte si elle atteint le prix de réserve. Les ordres partagés avec vos autres véhicules sont copiés, et les véhicules sont retirés de vos slots
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} a acheté vos véhicules pour {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}L'enchère des véhicules s'est terminée sans aucune offre
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Le groupe de véhicules a changé depuis le début de l'enchère
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} vend un groupe de trains aux enchères{NBSP}:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} vend un groupe de véhicules routiers aux enchères{NBSP}:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} vend un groupe de navires aux enchères{NBSP}:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} vend un groupe d'aéronefs aux enchères{NBSP}:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total des véhicules{NBSP}: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Voir les enchères en cours
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Enchères en cours
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} vend des infrastructures aux enchères
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} vend un groupe de trains aux enchères{NBSP}: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} vend un groupe de véhicules routiers aux enchères{NBSP}: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} vend un groupe de navires aux enchères{NBSP}: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} vend un groupe d'aéronefs aux enchères{NBSP}: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Vente aux enchères{NBSP}!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} vend des infrastructures aux enchères
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} vend un groupe de trains aux enchères{NBSP}:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} vend un groupe de véhicules routiers aux enchères{NBSP}:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} vend un groupe de navires aux enchères{NBSP}:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} vend un groupe d'aéronefs aux enchères{NBSP}:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} a acheté des infrastructures à {STRING} pour {CURRENCY_LONG}{NBSP}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} a acheté un groupe de véhicules à {STRING} pour {CURRENCY_LONG}{NBSP}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Vous avez acheté des véhicules à {COMPANY} pour {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Voir les véhicules
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Impossible de vendre des infrastructures aux enchères...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Impossible d'enchérir pour des infrastructures...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Impossible de vendre des véhicules aux enchères...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Impossible d'enchérir pour des véhicules...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... ce groupe ne contient aucun véhicule
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Impossible d'annuler l'enchère...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... une compagnie a déjà fait une offre
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Impossible d'accepter l'offre...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... cette offre n'est plus disponible
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... disponible uniquement en multijoueur
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... votre enchère précédente n'est pas terminée
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... le partage des infrastructures n'est pas activé pour les types sélectionnés
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... vous ne possédez aucune infrastructure des types sélectionnés dans cette zone
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... aucune autre compagnie ne peut enchérir
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... cette enchère est terminée
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... l'offre doit être d'au moins {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... vous ne pouvez pas enchérir avec de l'argent emprunté

@@ -114,3 +114,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Atvērt 
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Atvērt MI iestatījumus
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Atvērt spēles skripta iestatījumi
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Atļaut izsolīt infrastruktūru citiem uzņēmumiem: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Ja ieslēgts, uzņēmumi daudzspēlētāju spēlēs var izsolīt infrastruktūru citiem uzņēmumiem no uzņēmuma infrastruktūras loga
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Atļaut izsolīt transportlīdzekļus citiem uzņēmumiem: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Ja ieslēgts, uzņēmumi daudzspēlētāju spēlēs var izsolīt transportlīdzekļu grupas citiem uzņēmumiem no transportlīdzekļu saraksta. Šim transportlīdzekļu veidam jābūt ieslēgtai infrastruktūras koplietošanai
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Atļaut uzņēmumiem solīt aizņemtu naudu: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Ja izslēgts, infrastruktūras izsolēs uzņēmumi var solīt tikai naudu, kas pārsniedz to aizdevumu
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Pārdot infrastruktūru
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Skatīt izsoli
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Izsolīt infrastruktūru citiem uzņēmumiem vai skatīt pašreizējo izsoli
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Pārdot infrastruktūru
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Velciet pāri kartes apgabalam, lai izsolītu izvēlētos infrastruktūras veidus. Stacijas tiek pārdotas tikai tad, ja visa stacija ir apgabalā un ir izvēlēti visi tās veidi. Velkot Ctrl+klikšķis iezīmē diagonālu laukumu
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Var izsolīt tikai tad, ja infrastruktūras koplietošana ir ieslēgta: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Vai izsolīt šo infrastruktūru? Tās aptuvenā vērtība ir {CURRENCY_LONG}.{}{}{STRING}{}{}Uzvar augstākais solījums, ja tas sasniedz sākumcenu. Signālu programmas un maršruta ierobežojumi tiek noņemti
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Ievadiet sākumcenu
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Izsoles ilgums reālās minūtēs (no 1 līdz 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} nopirka jūsu infrastruktūru par {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Infrastruktūras izsole beidzās bez solījumiem
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Izsole beidzās bez pārdošanas, jo augstākais solījums bija zem sākumcenas
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktūra ir mainījusies kopš izsoles sākuma
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Izsole tika atcelta, jo infrastruktūras koplietošana tika izslēgta
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Atcelt izsoli
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Atcelt izsoli. Tas ir iespējams tikai tad, ja nav solījumu
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Pieņemt augstāko solījumu
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Nekavējoties pārdot augstākajam solītājam, pat ja solījums ir zem sākumcenas
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} izsola infrastruktūru:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Sākumcena: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Augstākais solījums: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Vēl nav solījumu
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Atlikušais laiks (reālais laiks): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Solīt
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Izdarīt solījumu. Nauda tiek noņemta uzreiz un atgriezta, ja cits uzņēmums sola vairāk vai pārdošana tiek atcelta. Solījumi zem sākumcenas uzvar tikai tad, ja pārdevējs tos pieņem
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Ievadiet savu solījumu
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Jūs nopirkāt infrastruktūru no {COMPANY} par {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centrēt galveno skatu uz infrastruktūru. Ctrl+klikšķis atver jaunu skatvietu
+
+STR_SELL_VEHICLES_BUTTON                                        :Izsolīt
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Vai izsolīt šo transportlīdzekļu grupu? Tās aptuvenā vērtība ir {CURRENCY_LONG}.{}{}{STRING}{}{}Uzvar augstākais solījums, ja tas sasniedz sākumcenu. Ar citiem jūsu transportlīdzekļiem koplietotie rīkojumi tiek kopēti, un transportlīdzekļi tiek izņemti no jūsu slotiem
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} nopirka jūsu transportlīdzekļus par {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Transportlīdzekļu izsole beidzās bez solījumiem
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Transportlīdzekļu grupa ir mainījusies kopš izsoles sākuma
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} izsola vilcienu grupu:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} izsola autotransporta grupu:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} izsola kuģu grupu:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} izsola lidaparātu grupu:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Transportlīdzekļi kopā: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Skatīt aktīvās izsoles
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktīvās izsoles
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} izsola infrastruktūru
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} izsola vilcienu grupu: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} izsola autotransporta grupu: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} izsola kuģu grupu: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} izsola lidaparātu grupu: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Izsole!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} izsola infrastruktūru
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} izsola vilcienu grupu:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} izsola autotransporta grupu:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} izsola kuģu grupu:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} izsola lidaparātu grupu:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} nopirka infrastruktūru no {STRING} par {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} nopirka transportlīdzekļu grupu no {STRING} par {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Jūs nopirkāt transportlīdzekļus no {COMPANY} par {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Skatīt transportlīdzekļus
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nevar izsolīt infrastruktūru...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nevar solīt par infrastruktūru...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nevar izsolīt transportlīdzekļus...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nevar solīt par transportlīdzekļiem...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... šajā grupā nav transportlīdzekļu
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Nevar atcelt izsoli...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... kāds uzņēmums jau ir izdarījis solījumu
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Nevar pieņemt solījumu...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... šis solījums vairs nav pieejams
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... pieejams tikai daudzspēlētāju režīmā
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... jūsu iepriekšējā izsole vēl nav beigusies
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... infrastruktūras koplietošana nav ieslēgta izvēlētajiem veidiem
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... jums šajā apgabalā nepieder izvēlēto veidu infrastruktūra
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nav citu uzņēmumu, kas varētu solīt
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... šī izsole ir beigusies
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... solījumam jābūt vismaz {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... jūs nevarat solīt aizņemtu naudu

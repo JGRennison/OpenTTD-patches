@@ -95,3 +95,84 @@ STR_COMPANY_VIEW_SET_PASSWORD                                   :{BLACK}Nastavi 
 STR_INTRO_NEWGRF_SETTINGS                                       :{BLACK}NewGRF nastavitve
 STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Prikaži nastavitve NewGRF
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Dovoli dražbo infrastrukture drugim podjetjem: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Če je omogočeno, lahko podjetja v večigralskih igrah dražijo infrastrukturo drugim podjetjem iz okna infrastrukture podjetja
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Dovoli dražbo vozil drugim podjetjem: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Če je omogočeno, lahko podjetja v večigralskih igrah dražijo skupine vozil drugim podjetjem s seznama vozil. Za to vrsto vozil mora biti omogočena skupna raba infrastrukture
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Dovoli podjetjem ponujanje z izposojenim denarjem: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Če je onemogočeno, lahko podjetja na dražbah infrastrukture ponujajo le denar, ki presega njihovo posojilo
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Prodaj infrastrukturo
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Prikaži dražbo
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Draži infrastrukturo drugim podjetjem ali prikaži trenutno dražbo
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Prodaj infrastrukturo
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Povlecite čez območje zemljevida za dražbo izbranih vrst infrastrukture. Postaje se prodajo le, če je celotna postaja na območju in so izbrane vse njene vrste. Ctrl izbere diagonalno območje
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Dražba je mogoča le, če je skupna raba infrastrukture omogočena za: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Želite dražiti to infrastrukturo? Njena ocenjena vrednost je {CURRENCY_LONG}.{}{}{STRING}{}{}Zmaga najvišja ponudba, če doseže izklicno ceno. Programi signalov in omejitve poti se odstranijo
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Vnesite izklicno ceno
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Trajanje dražbe v dejanskih minutah (1 do 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} je kupilo vašo infrastrukturo za {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Dražba infrastrukture se je končala brez ponudb
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Dražba se je končala brez prodaje, ker je bila najvišja ponudba nižja od izklicne cene
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktura se je od začetka dražbe spremenila
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Dražba je bila preklicana, ker je bila skupna raba infrastrukture onemogočena
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Prekliči dražbo
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Prekliči dražbo. To je mogoče le, dokler ni ponudb
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Sprejmi najvišjo ponudbo
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Takoj prodaj najvišjemu ponudniku, tudi če je ponudba nižja od izklicne cene
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} draži infrastrukturo:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Izklicna cena: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Najvišja ponudba: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Še ni ponudb
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Preostali čas (dejanski čas): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Ponudi
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Oddajte ponudbo. Denar se odšteje takoj in se vrne, če drugo podjetje ponudi več ali je prodaja preklicana. Ponudbe pod izklicno ceno zmagajo le, če jih prodajalec sprejme
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Vnesite svojo ponudbo
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Kupili ste infrastrukturo od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Usredini glavni pogled na infrastrukturo. Ctrl+klik odpre nov pogled na lokacijo
+
+STR_SELL_VEHICLES_BUTTON                                        :Draži vozila
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Želite dražiti to skupino vozil? Njena ocenjena vrednost je {CURRENCY_LONG}.{}{}{STRING}{}{}Zmaga najvišja ponudba, če doseže izklicno ceno. Ukazi v skupni rabi z drugimi vašimi vozili se kopirajo, vozila pa se odstranijo iz vaših slotov
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} je kupilo vaša vozila za {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Dražba vozil se je končala brez ponudb
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Skupina vozil se je od začetka dražbe spremenila
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} draži skupino vlakov:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} draži skupino cestnih vozil:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} draži skupino ladij:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} draži skupino letal:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Skupaj vozil: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Prikaži aktivne dražbe
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Aktivne dražbe
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} draži infrastrukturo
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} draži skupino vlakov: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} draži skupino cestnih vozil: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} draži skupino ladij: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} draži skupino letal: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Dražba!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} draži infrastrukturo
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} draži skupino vlakov:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} draži skupino cestnih vozil:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} draži skupino ladij:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} draži skupino letal:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} je kupilo infrastrukturo od {STRING} za {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} je kupilo skupino vozil od {STRING} za {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Kupili ste vozila od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Prikaži vozila
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Infrastrukture ni mogoče dražiti...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Za infrastrukturo ni mogoče ponujati...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Vozil ni mogoče dražiti...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Za vozila ni mogoče ponujati...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... v tej skupini ni vozil
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Dražbe ni mogoče preklicati...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... neko podjetje je že oddalo ponudbo
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Ponudbe ni mogoče sprejeti...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ta ponudba ni več na voljo
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... na voljo samo v večigralskem načinu
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... vaša prejšnja dražba se še ni končala
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... skupna raba infrastrukture ni omogočena za izbrane vrste
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... na tem območju nimate infrastrukture izbranih vrst
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... ni drugih podjetij, ki bi lahko ponujala
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... ta dražba se je končala
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... ponudba mora biti vsaj {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... ne morete ponujati z izposojenim denarjem

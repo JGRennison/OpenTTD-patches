@@ -122,3 +122,84 @@ STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD 
 
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE                           :Liniowy wzrost kosztu utrzymania: {STRING}
 STR_CONFIG_SETTING_LINEAR_MAINTENANCE_HELPTEXT                  :Po włączeniu, koszty utrzymania infrastruktury rosną liniowo zamiast wielomianowo
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Zezwalaj na licytowanie infrastruktury innym firmom: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Gdy włączone, firmy w grach wieloosobowych mogą wystawiać infrastrukturę na licytację innym firmom z okna infrastruktury firmy
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Zezwalaj na licytowanie pojazdów innym firmom: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Gdy włączone, firmy w grach wieloosobowych mogą wystawiać grupy pojazdów na licytację innym firmom z listy pojazdów. Współdzielenie infrastruktury musi być włączone dla tego rodzaju pojazdów
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Zezwalaj firmom na licytowanie za pożyczone pieniądze: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Gdy wyłączone, w licytacjach infrastruktury firmy mogą oferować tylko pieniądze przekraczające ich pożyczkę
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Sprzedaj infrastrukturę
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Pokaż licytację
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Wystaw infrastrukturę na licytację innym firmom lub pokaż bieżącą licytację
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Sprzedaj infrastrukturę
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Przeciągnij po obszarze mapy, aby wystawić na licytację wybrane rodzaje infrastruktury. Stacje są sprzedawane tylko, gdy cała stacja jest w obszarze i wszystkie jej rodzaje są wybrane. Przeciągnij z użyciem Ctrl, aby zaznaczyć obszar po przekątnej
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Można licytować tylko, gdy współdzielenie infrastruktury jest włączone dla: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Wystawić tę infrastrukturę na licytację? Jej szacowana wartość to {CURRENCY_LONG}.{}{}{STRING}{}{}Wygrywa najwyższa oferta, jeśli osiągnie cenę minimalną. Programy sygnalizatorów i ograniczenia tras zostaną usunięte
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Podaj cenę minimalną
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Czas trwania licytacji w rzeczywistych minutach (od 1 do 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} kupuje twoją infrastrukturę za {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Licytacja infrastruktury zakończyła się bez ofert
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Licytacja zakończyła się bez sprzedaży, ponieważ najwyższa oferta była niższa od ceny minimalnej
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastruktura zmieniła się od rozpoczęcia licytacji
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Licytację anulowano, ponieważ wyłączono współdzielenie infrastruktury
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Anuluj licytację
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Anuluj licytację. Jest to możliwe tylko, dopóki nie ma ofert
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Przyjmij najwyższą ofertę
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Sprzedaj natychmiast oferującemu najwięcej, nawet jeśli oferta jest niższa od ceny minimalnej
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} licytuje infrastrukturę:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Cena minimalna: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Najwyższa oferta: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Brak ofert
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Pozostały czas (czas rzeczywisty): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Licytuj
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Złóż ofertę. Pieniądze są pobierane od razu i zwracane, jeśli inna firma zaoferuje więcej lub sprzedaż zostanie anulowana. Oferty poniżej ceny minimalnej wygrywają tylko, jeśli sprzedawca je przyjmie
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Podaj swoją ofertę
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Kupiono infrastrukturę od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Wyśrodkuj główny widok na infrastrukturze. Ctrl+klik otwiera nowy podgląd tego miejsca
+
+STR_SELL_VEHICLES_BUTTON                                        :Licytuj pojazdy
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Wystawić tę grupę pojazdów na licytację? Jej szacowana wartość to {CURRENCY_LONG}.{}{}{STRING}{}{}Wygrywa najwyższa oferta, jeśli osiągnie cenę minimalną. Polecenia współdzielone z innymi twoimi pojazdami zostaną skopiowane, a pojazdy usunięte z twoich slotów
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} kupuje twoje pojazdy za {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Licytacja pojazdów zakończyła się bez ofert
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Grupa pojazdów zmieniła się od rozpoczęcia licytacji
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} licytuje grupę pociągów:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} licytuje grupę pojazdów drogowych:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} licytuje grupę statków:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} licytuje grupę samolotów:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Łącznie pojazdów: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Pokaż trwające licytacje
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Trwające licytacje
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} licytuje infrastrukturę
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} licytuje grupę pociągów: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} licytuje grupę pojazdów drogowych: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} licytuje grupę statków: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} licytuje grupę samolotów: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Licytacja!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} licytuje infrastrukturę
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} licytuje grupę pociągów:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} licytuje grupę pojazdów drogowych:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} licytuje grupę statków:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} licytuje grupę samolotów:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} kupuje infrastrukturę od {STRING} za {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} kupuje grupę pojazdów od {STRING} za {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Kupiono pojazdy od {COMPANY} za {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Zobacz pojazdy
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nie można wystawić infrastruktury na licytację...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nie można licytować infrastruktury...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nie można wystawić pojazdów na licytację...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nie można licytować pojazdów...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... w tej grupie nie ma pojazdów
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Nie można anulować licytacji...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... jakaś firma złożyła już ofertę
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Nie można przyjąć oferty...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... ta oferta nie jest już dostępna
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... dostępne tylko w grze wieloosobowej
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... twoja poprzednia licytacja jeszcze się nie zakończyła
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... współdzielenie infrastruktury nie jest włączone dla wybranych rodzajów
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... nie posiadasz infrastruktury wybranych rodzajów na tym obszarze
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nie ma innych firm, które mogłyby licytować
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... ta licytacja się zakończyła
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... oferta musi wynosić co najmniej {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... nie możesz licytować za pożyczone pieniądze

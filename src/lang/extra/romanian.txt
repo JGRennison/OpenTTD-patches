@@ -114,3 +114,84 @@ STR_INTRO_TOOLTIP_NEWGRF_SETTINGS                               :{BLACK}Afișeaz
 STR_INTRO_TOOLTIP_AI_SETTINGS                                   :{BLACK}Afișează setările AI
 STR_INTRO_TOOLTIP_GAMESCRIPT_SETTINGS                           :{BLACK}Afișează setările scriptului de joc
 STR_INTRO_CAPTION_TRADITIONAL                                   :{WHITE}OpenTTD {REV}
+
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE                          :Permite licitarea infrastructurii către alte companii: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_HELPTEXT                 :Dacă este activat, companiile din jocurile multiplayer pot scoate la licitație infrastructură din fereastra de infrastructură a companiei
+STR_CONFIG_SETTING_VEHICLE_SALE                                 :Permite licitarea vehiculelor către alte companii: {STRING}
+STR_CONFIG_SETTING_VEHICLE_SALE_HELPTEXT                        :Dacă este activat, companiile din jocurile multiplayer pot scoate la licitație grupuri de vehicule din lista de vehicule. Partajarea infrastructurii trebuie să fie activată pentru acel tip de vehicul
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY             :Permite companiilor să liciteze cu bani împrumutați: {STRING}
+STR_CONFIG_SETTING_INFRASTRUCTURE_SALE_LOANED_MONEY_HELPTEXT    :Dacă este dezactivat, companiile pot licita pentru infrastructură doar cu banii care depășesc împrumutul lor
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_BUTTON                     :{BLACK}Vinde infrastructură
+STR_COMPANY_INFRASTRUCTURE_VIEW_AUCTION_BUTTON                  :Vezi licitația
+STR_COMPANY_INFRASTRUCTURE_VIEW_SELL_TOOLTIP                    :{BLACK}Scoate la licitație infrastructură pentru celelalte companii sau vezi licitația curentă
+STR_SELL_INFRASTRUCTURE_CAPTION                                 :{WHITE}Vinde infrastructură
+STR_SELL_INFRASTRUCTURE_AREA_TOOLTIP                            :{BLACK}Trage peste o zonă a hărții pentru a licita tipurile de infrastructură selectate. Stațiile se vând doar dacă sunt în întregime în zonă și toate tipurile lor sunt selectate. Ctrl+Click+Drag pentru a selecta zona în diagonală
+STR_SELL_INFRASTRUCTURE_NEEDS_SHARING_TOOLTIP                   :{BLACK}{STRING}{}Poate fi licitat doar dacă partajarea infrastructurii este activată pentru: {STRING}
+STR_SELL_INFRASTRUCTURE_ITEM                                    :{STRING}: {STRING}
+STR_SELL_INFRASTRUCTURE_QUERY_TEXT                              :{WHITE}Scoți la licitație această infrastructură? Valoarea estimată este {CURRENCY_LONG}.{}{}{STRING}{}{}Câștigă cea mai mare ofertă dacă atinge prețul de rezervă. Programele semnalelor și restricțiile de rutare sunt eliminate
+STR_SELL_INFRASTRUCTURE_RESERVE_CAPTION                         :{WHITE}Introdu prețul de rezervă
+STR_SELL_INFRASTRUCTURE_DURATION_CAPTION                        :{WHITE}Durata licitației în minute reale (1 - 10)
+STR_SELL_INFRASTRUCTURE_SOLD                                    :{WHITE}{COMPANY} a cumpărat infrastructura ta pentru {CURRENCY_LONG}
+STR_SELL_INFRASTRUCTURE_NO_BUYER                                :{WHITE}Licitația infrastructurii s-a încheiat fără oferte
+STR_SELL_INFRASTRUCTURE_RESERVE_NOT_MET                         :{WHITE}Licitația s-a încheiat fără vânzare deoarece cea mai mare ofertă era sub prețul de rezervă
+STR_SELL_INFRASTRUCTURE_CHANGED                                 :{WHITE}Infrastructura s-a schimbat de la începutul licitației
+STR_SELL_INFRASTRUCTURE_SHARING_DISABLED                        :{WHITE}Licitația a fost anulată deoarece partajarea infrastructurii a fost dezactivată
+STR_SELL_INFRASTRUCTURE_CANCEL_BUTTON                           :{BLACK}Anulează licitația
+STR_SELL_INFRASTRUCTURE_CANCEL_TOOLTIP                          :{BLACK}Anulează licitația. Este posibil doar cât timp nu există oferte
+STR_SELL_INFRASTRUCTURE_ACCEPT_BUTTON                           :{BLACK}Acceptă cea mai mare ofertă
+STR_SELL_INFRASTRUCTURE_ACCEPT_TOOLTIP                          :{BLACK}Vinde imediat celui mai bun ofertant, chiar dacă oferta este sub prețul de rezervă
+STR_BUY_INFRASTRUCTURE_MESSAGE                                  :{WHITE}{COMPANY} licitează infrastructură:{}{}{STRING}
+STR_BUY_INFRASTRUCTURE_RESERVE                                  :{WHITE}Preț de rezervă: {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_HIGHEST_BID                              :{WHITE}Cea mai mare ofertă: {CURRENCY_LONG} ({COMPANY})
+STR_BUY_INFRASTRUCTURE_NO_BIDS                                  :{WHITE}Nicio ofertă încă
+STR_BUY_INFRASTRUCTURE_TIME                                     :{WHITE}Timp rămas (timp real): {STRING}
+STR_BUY_INFRASTRUCTURE_BID_BUTTON                               :{BLACK}Licitează
+STR_BUY_INFRASTRUCTURE_BID_TOOLTIP                              :{BLACK}Fă o ofertă. Banii sunt luați imediat și returnați dacă altă companie oferă mai mult sau vânzarea este anulată. Ofertele sub prețul de rezervă câștigă doar dacă vânzătorul le acceptă
+STR_BUY_INFRASTRUCTURE_BID_CAPTION                              :{WHITE}Introdu oferta ta
+STR_BUY_INFRASTRUCTURE_WON                                      :{WHITE}Ai cumpărat infrastructură de la {COMPANY} pentru {CURRENCY_LONG}
+STR_BUY_INFRASTRUCTURE_LOCATION_TOOLTIP                         :{BLACK}Centrează vederea principală pe infrastructură. Ctrl+Clic pentru a deschide o nouă fereastră cu locația
+
+STR_SELL_VEHICLES_BUTTON                                        :Licitează vehicule
+STR_SELL_VEHICLES_QUERY_TEXT                                    :{WHITE}Scoți la licitație acest grup de vehicule? Valoarea estimată este {CURRENCY_LONG}.{}{}{STRING}{}{}Câștigă cea mai mare ofertă dacă atinge prețul de rezervă. Comenzile partajate cu celelalte vehicule ale tale sunt copiate, iar vehiculele sunt scoase din sloturile tale
+STR_SELL_VEHICLES_SOLD                                          :{WHITE}{COMPANY} a cumpărat vehiculele tale pentru {CURRENCY_LONG}
+STR_SELL_VEHICLES_NO_BUYER                                      :{WHITE}Licitația de vehicule s-a încheiat fără oferte
+STR_SELL_VEHICLES_CHANGED                                       :{WHITE}Grupul de vehicule s-a schimbat de la începutul licitației
+STR_BUY_VEHICLES_MESSAGE_TRAIN                                  :{WHITE}{COMPANY} licitează un grup de trenuri:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_ROAD_VEHICLE                           :{WHITE}{COMPANY} licitează un grup de autovehicule:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_SHIP                                   :{WHITE}{COMPANY} licitează un grup de nave:{}{}{STRING}
+STR_BUY_VEHICLES_MESSAGE_AIRCRAFT                               :{WHITE}{COMPANY} licitează un grup de aeronave:{}{}{STRING}
+STR_BUY_VEHICLES_COUNT                                          :Total vehicule: {COMMA}
+STR_NETWORK_COMPANY_LIST_VIEW_AUCTIONS                          :Vezi licitațiile active
+STR_ACTIVE_AUCTIONS_CAPTION                                     :{WHITE}Licitații active
+STR_ACTIVE_AUCTIONS_INFRASTRUCTURE                              :{COMPANY} licitează infrastructură
+STR_ACTIVE_AUCTIONS_VEHICLES_TRAIN                              :{COMPANY} licitează un grup de trenuri: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_ROAD_VEHICLE                       :{COMPANY} licitează un grup de autovehicule: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_SHIP                               :{COMPANY} licitează un grup de nave: {STRING}
+STR_ACTIVE_AUCTIONS_VEHICLES_AIRCRAFT                           :{COMPANY} licitează un grup de aeronave: {STRING}
+STR_NEWS_AUCTION_TITLE                                          :{BIG_FONT}{BLACK}Licitație!
+STR_NEWS_AUCTION_INFRASTRUCTURE                                 :{BIG_FONT}{BLACK}{STRING} licitează infrastructură
+STR_NEWS_AUCTION_VEHICLES_TRAIN                                 :{BIG_FONT}{BLACK}{STRING} licitează un grup de trenuri:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_ROAD_VEHICLE                          :{BIG_FONT}{BLACK}{STRING} licitează un grup de autovehicule:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_SHIP                                  :{BIG_FONT}{BLACK}{STRING} licitează un grup de nave:{}{}{STRING}
+STR_NEWS_AUCTION_VEHICLES_AIRCRAFT                              :{BIG_FONT}{BLACK}{STRING} licitează un grup de aeronave:{}{}{STRING}
+STR_NEWS_AUCTION_INFRASTRUCTURE_SOLD                            :{BIG_FONT}{BLACK}{STRING} a cumpărat infrastructură de la {STRING} pentru {CURRENCY_LONG}!
+STR_NEWS_AUCTION_VEHICLES_SOLD                                  :{BIG_FONT}{BLACK}{STRING} a cumpărat un grup de vehicule de la {STRING} pentru {CURRENCY_LONG}:{}{}{STRING}
+STR_BUY_VEHICLES_WON                                            :{WHITE}Ai cumpărat vehicule de la {COMPANY} pentru {CURRENCY_LONG}
+STR_BUY_VEHICLES_VIEW_TOOLTIP                                   :{BLACK}Vezi vehiculele
+STR_ERROR_CAN_T_SELL_INFRASTRUCTURE                             :{WHITE}Nu se poate licita infrastructura...
+STR_ERROR_CAN_T_BUY_INFRASTRUCTURE                              :{WHITE}Nu se poate face o ofertă pentru infrastructură...
+STR_ERROR_CAN_T_SELL_VEHICLES                                   :{WHITE}Nu se pot licita vehicule...
+STR_ERROR_CAN_T_BUY_VEHICLES                                    :{WHITE}Nu se poate face o ofertă pentru vehicule...
+STR_ERROR_SELL_VEHICLES_NOTHING                                 :{WHITE}... nu există vehicule în acest grup
+STR_ERROR_CAN_T_CANCEL_INFRASTRUCTURE_SALE                      :{WHITE}Nu se poate anula licitația...
+STR_ERROR_CANCEL_INFRASTRUCTURE_SALE_HAS_BID                    :{WHITE}... o companie a făcut deja o ofertă
+STR_ERROR_CAN_T_ACCEPT_INFRASTRUCTURE_BID                       :{WHITE}Nu se poate accepta oferta...
+STR_ERROR_ACCEPT_INFRASTRUCTURE_BID_GONE                        :{WHITE}... această ofertă nu mai este disponibilă
+STR_ERROR_SELL_INFRASTRUCTURE_MULTIPLAYER_ONLY                  :{WHITE}... disponibil numai în modul multiplayer
+STR_ERROR_SELL_INFRASTRUCTURE_ALREADY_OFFERED                   :{WHITE}... licitația ta anterioară nu s-a încheiat încă
+STR_ERROR_SELL_INFRASTRUCTURE_NEEDS_SHARING                     :{WHITE}... partajarea infrastructurii nu este activată pentru tipurile selectate
+STR_ERROR_SELL_INFRASTRUCTURE_NOTHING                           :{WHITE}... nu deții infrastructură de tipurile selectate în această zonă
+STR_ERROR_SELL_INFRASTRUCTURE_NO_COMPANIES                      :{WHITE}... nu există alte companii care ar putea licita
+STR_ERROR_BUY_INFRASTRUCTURE_NO_LONGER_OFFERED                  :{WHITE}... această licitație s-a încheiat
+STR_ERROR_BUY_INFRASTRUCTURE_BID_TOO_LOW                        :{WHITE}... oferta trebuie să fie de cel puțin {CURRENCY_LONG}
+STR_ERROR_BUY_INFRASTRUCTURE_LOANED_MONEY                       :{WHITE}... nu poți licita cu bani împrumutați

@@ -898,6 +898,9 @@ struct EconomySettings {
 	bool     fund_buildings;                 ///< allow funding new buildings
 	bool     fund_roads;                     ///< allow funding local road reconstruction
 	bool     give_money;                     ///< allow giving other companies money
+	bool     infrastructure_sale;            ///< allow offering infrastructure for sale to other companies in multiplayer
+	bool     vehicle_sale;                   ///< allow auctioning groups of vehicles to other companies in multiplayer
+	bool     infrastructure_sale_loaned_money; ///< allow companies to bid in auctions with loaned money (switch off to prevent MP exploits)
 	bool     mod_road_rebuild;               ///< roadworks remove unnecessary RoadBits
 	bool     multiple_industry_per_town;     ///< allow many industries of the same type per town
 	bool     spawn_primary_industry_only;    ///< only spawn primary industried

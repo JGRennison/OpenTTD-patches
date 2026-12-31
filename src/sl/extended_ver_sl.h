@@ -149,6 +149,7 @@ enum SlXvFeatureIndex {
 	XSLFI_ORDER_VECTOR,                           ///< Use std::vector for order lists
 	XSLFI_ERNC_CHUNK,                             ///< ERNC chunk
 	XSLFI_STATION_CARGO_TRUNCATE,                 ///< Station cargo truncation setting
+	XSLFI_INFRASTRUCTURE_SALE,                    ///< Offers of infrastructure for sale to other companies
 
 	XSLFI_SCRIPT_INT64,                           ///< See: SLV_SCRIPT_INT64
 	XSLFI_U64_TICK_COUNTER,                       ///< See: SLV_U64_TICK_COUNTER
